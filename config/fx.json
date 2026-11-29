@@ -1,0 +1,14 @@
+{
+  "_nota": "Tasas de respaldo (unidades por 1 USD). Solo se usan si open.er-api.com falla; el panel lo indica. Actualízalas a mano si quedan viejas.",
+  "date": "2026-11-29 (respaldo manual, aproximado)",
+  "rates": {
+    "USD": 1.0,
+    "COP": 3900.0,
+    "EUR": 0.92,
+    "GBP": 0.78,
+    "CAD": 1.38,
+    "CHF": 0.88,
+    "BRL": 5.4,
+    "MXN": 18.5
+  }
+}

@@ -1,0 +1,86 @@
+name: Escanear
+
+# Matriz de agentes por grupo de fuentes (en paralelo); dentro de cada job las
+# descargas también van en paralelo. El job final deduplica, normaliza monedas,
+# corre el LLM opcional y las reglas, y hace commit de site/data (Vercel redespliega).
+
+on:
+  schedule:
+    - cron: "23 11 * * *"   # 06:23 en Bogotá
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Usar también fuentes que fallaron en 'Probar fuentes'"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    name: Agentes · ${{ matrix.group }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [apis, colombia, fundaciones, corporativos]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Caché HTTP (baja frecuencia a los sitios)
+        uses: actions/cache@v4
+        with:
+          path: .cache/http
+          key: http-${{ matrix.group }}-${{ github.run_id }}
+          restore-keys: http-${{ matrix.group }}-
+      - name: Recolectar
+        run: python -m agents.collect --group ${{ matrix.group }} --out out ${{ inputs.force && '--force' || '' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: raw-${{ matrix.group }}
+          path: out/raw_${{ matrix.group }}.json
+          retention-days: 7
+
+  consolidate:
+    name: Consolidar, reglas y publicar
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    concurrency:
+      group: repo-write
+      cancel-in-progress: false
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL || 'claude-haiku-5-5' }}
+      LLM_MAX_ITEMS: ${{ vars.LLM_MAX_ITEMS || '40' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Caché del agente LLM
+        uses: actions/cache@v4
+        with:
+          path: .cache/llm
+          key: llm-${{ github.run_id }}
+          restore-keys: llm-
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: raw-*
+          path: out
+          merge-multiple: true
+      - name: Consolidar (escribe el resumen en el Step Summary)
+        run: python -m agents.consolidate --in out --site site/data
+      - name: Commit de los datos (Vercel redespliega)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data config/funder_history.json
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "datos: escaneo $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

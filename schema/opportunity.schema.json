@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/EdwinPuertas/ai-funding-scanner/schema/opportunity.schema.json",
+  "title": "Oportunidad de financiación",
+  "type": "object",
+  "required": ["id", "funder", "program", "type", "status", "url", "source", "verification"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "minLength": 3},
+    "funder": {"type": "string", "minLength": 2},
+    "program": {"type": "string", "minLength": 2},
+    "title": {"type": ["string", "null"]},
+    "cycle": {"type": ["string", "null"]},
+    "type": {"enum": ["grant", "premio", "beca", "creditos_nube", "fondo_semilla", "convocatoria_publica", "otro"]},
+    "status": {"enum": ["abierta", "proxima", "cerrada", "permanente", "desconocido"]},
+    "description": {"type": ["string", "null"]},
+    "topics": {"type": "array", "items": {"type": "string"}},
+    "amount": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "min": {"type": ["number", "null"], "minimum": 0},
+        "max": {"type": ["number", "null"], "minimum": 0},
+        "currency": {"type": ["string", "null"], "pattern": "^[A-Z]{3}$"},
+        "usd_min": {"type": ["number", "null"]},
+        "usd_max": {"type": ["number", "null"]},
+        "cop_min": {"type": ["number", "null"]},
+        "cop_max": {"type": ["number", "null"]},
+        "fx_date": {"type": ["string", "null"]},
+        "fx_source": {"type": ["string", "null"]}
+      }
+    },
+    "deadline": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "local": {"type": ["string", "null"], "description": "Fecha y hora de cierre tal como la publica el financiador, sin zona (YYYY-MM-DDTHH:MM)"},
+        "tz": {"type": ["string", "null"], "description": "Zona IANA original, p. ej. America/New_York"},
+        "utc": {"type": ["string", "null"]},
+        "colombia": {"type": ["string", "null"]},
+        "gmt": {"type": ["string", "null"]},
+        "time_assumed": {"type": "boolean"},
+        "rolling": {"type": "boolean"}
+      }
+    },
+    "eligibility": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "countries": {"type": "array", "items": {"type": "string"}},
+        "excluded_countries": {"type": "array", "items": {"type": "string"}},
+        "institution_types": {"type": "array", "items": {"type": "string"}},
+        "stage": {"type": "array", "items": {"type": "string"}},
+        "confidence": {"enum": ["explicita", "inferida", "desconocida"]},
+        "notes": {"type": ["string", "null"]}
+      }
+    },
+    "requirements": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "partner": {"enum": ["ninguno", "local", "extranjero", "cualquiera", "desconocido"]},
+        "cofunding": {"type": ["boolean", "null"]},
+        "cofunding_pct": {"type": ["number", "null"]},
+        "languages": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "url": {"type": "string", "pattern": "^https://"},
+    "source": {
+      "type": "object",
+      "required": ["connector", "group"],
+      "additionalProperties": false,
+      "properties": {
+        "connector": {"type": "string"},
+        "cfg_id": {"type": ["string", "null"]},
+        "group": {"type": "string"},
+        "source_id": {"type": ["string", "null"]},
+        "fetched_url": {"type": ["string", "null"]}
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": ["status"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"enum": ["verificada", "no_verificada"]},
+        "verified_at": {"type": ["string", "null"]},
+        "method": {"type": ["string", "null"]},
+        "http_status": {"type": ["integer", "null"]}
+      }
+    },
+    "raw_text": {"type": ["string", "null"]},
+    "funder_history": {"type": ["object", "null"]},
+    "llm": {"type": ["object", "null"]}
+  }
+}

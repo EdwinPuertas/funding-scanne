@@ -1,0 +1,1 @@
+{"generated_at": null, "kpis": {"total": 0, "duplicates_removed": 0, "carried_over": 0, "APLICAR YA": 0, "PREPARAR": 0, "VIGILAR": 0, "DESCARTAR": 0}, "fx": null, "llm": {"enabled": false, "model": null}, "agents": [], "alerts": [{"level": "info", "source": "setup", "message": "Aún no hay corridas. Ejecuta Actions → Probar fuentes y luego Actions → Escanear."}]}

@@ -1,0 +1,12 @@
+.cache
+out
+tests
+examples
+agents
+connectors
+core
+rules
+config
+schema
+docs
+*.py

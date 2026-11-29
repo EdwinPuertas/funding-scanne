@@ -1,0 +1,50 @@
+{
+  "_descripcion": "Tema ajeno al perfil y datos incompletos → DESCARTAR",
+  "ref": "2026-12-01T12:00:00Z",
+  "expected": {
+    "verdict": "DESCARTAR"
+  },
+  "item": {
+    "id": "ejemplo-baja-afinidad",
+    "funder": "Fundación Ejemplo",
+    "program": "Programa baja-afinidad",
+    "title": null,
+    "cycle": "2027",
+    "type": "grant",
+    "status": "desconocido",
+    "description": "Grants for coral reef restoration and marine biodiversity field surveys in the Pacific.",
+    "topics": [],
+    "amount": null,
+    "deadline": null,
+    "eligibility": {
+      "countries": [],
+      "excluded_countries": [],
+      "institution_types": [],
+      "stage": [],
+      "confidence": "desconocida",
+      "notes": null
+    },
+    "requirements": {
+      "partner": "desconocido",
+      "cofunding": null,
+      "cofunding_pct": null,
+      "languages": []
+    },
+    "url": "https://example.org/baja-afinidad",
+    "source": {
+      "connector": "ejemplo",
+      "group": "ejemplos",
+      "source_id": "baja-afinidad",
+      "fetched_url": null
+    },
+    "verification": {
+      "status": "verificada",
+      "verified_at": "2026-11-30T10:00:00Z",
+      "method": "ejemplo",
+      "http_status": 200
+    },
+    "raw_text": null,
+    "funder_history": null,
+    "llm": null
+  }
+}

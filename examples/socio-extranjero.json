@@ -1,0 +1,78 @@
+{
+  "_descripcion": "Muy buena, pero exige consorcio europeo → tope PREPARAR",
+  "ref": "2026-12-01T12:00:00Z",
+  "expected": {
+    "verdict": "PREPARAR",
+    "flags_include": [
+      "REQUIERE_SOCIO_EXTRANJERO"
+    ]
+  },
+  "item": {
+    "id": "ejemplo-socio-extranjero",
+    "funder": "Fundación Ejemplo",
+    "program": "Programa socio-extranjero",
+    "title": null,
+    "cycle": "2027",
+    "type": "grant",
+    "status": "abierta",
+    "description": "Convocatoria para universidades de América Latina: procesamiento de lenguaje natural, modelos de lenguaje multilingües y computación afectiva aplicados a la educación superior. Natural language processing and AI in education for low-resource languages.",
+    "topics": [],
+    "amount": {
+      "min": null,
+      "max": 150000,
+      "currency": "USD",
+      "usd_min": null,
+      "usd_max": 150000,
+      "cop_min": null,
+      "cop_max": 585000000,
+      "fx_date": "ejemplo",
+      "fx_source": "ejemplo"
+    },
+    "deadline": {
+      "local": "2027-01-15T23:59",
+      "tz": "America/Bogota",
+      "utc": "2027-01-16T04:59:00Z",
+      "colombia": "2027-01-15 23:59 (COT, UTC-5)",
+      "gmt": "2027-01-16 04:59 GMT",
+      "time_assumed": false,
+      "rolling": false
+    },
+    "eligibility": {
+      "countries": [
+        "CO",
+        "LATAM"
+      ],
+      "excluded_countries": [],
+      "institution_types": [
+        "higher_education"
+      ],
+      "stage": [],
+      "confidence": "explicita",
+      "notes": null
+    },
+    "requirements": {
+      "partner": "extranjero",
+      "cofunding": null,
+      "cofunding_pct": null,
+      "languages": [
+        "en"
+      ]
+    },
+    "url": "https://example.org/socio-extranjero",
+    "source": {
+      "connector": "ejemplo",
+      "group": "ejemplos",
+      "source_id": "socio-extranjero",
+      "fetched_url": null
+    },
+    "verification": {
+      "status": "verificada",
+      "verified_at": "2026-11-30T10:00:00Z",
+      "method": "ejemplo",
+      "http_status": 200
+    },
+    "raw_text": null,
+    "funder_history": null,
+    "llm": null
+  }
+}

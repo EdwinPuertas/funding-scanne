@@ -1,0 +1,78 @@
+{
+  "_descripcion": "Elegible y afín, pero cierra en 4 días → aviso",
+  "ref": "2026-12-01T12:00:00Z",
+  "expected": {
+    "flags_include": [
+      "CIERRA_EN_MENOS_DE_7_DIAS"
+    ]
+  },
+  "item": {
+    "id": "ejemplo-cierra-pronto",
+    "funder": "Fundación Ejemplo",
+    "program": "Programa cierra-pronto",
+    "title": null,
+    "cycle": "2027",
+    "type": "grant",
+    "status": "abierta",
+    "description": "Convocatoria para universidades de América Latina: procesamiento de lenguaje natural, modelos de lenguaje multilingües y computación afectiva aplicados a la educación superior. Natural language processing and AI in education for low-resource languages.",
+    "topics": [],
+    "amount": {
+      "min": null,
+      "max": 150000,
+      "currency": "USD",
+      "usd_min": null,
+      "usd_max": 150000,
+      "cop_min": null,
+      "cop_max": 585000000,
+      "fx_date": "ejemplo",
+      "fx_source": "ejemplo"
+    },
+    "deadline": {
+      "local": "2026-12-05T23:59",
+      "tz": "America/Bogota",
+      "utc": "2026-12-06T04:59:00Z",
+      "colombia": "2026-12-05 23:59 (COT, UTC-5)",
+      "gmt": "2026-12-06 04:59 GMT",
+      "time_assumed": false,
+      "rolling": false
+    },
+    "eligibility": {
+      "countries": [
+        "CO",
+        "LATAM"
+      ],
+      "excluded_countries": [],
+      "institution_types": [
+        "higher_education"
+      ],
+      "stage": [],
+      "confidence": "explicita",
+      "notes": null
+    },
+    "requirements": {
+      "partner": "ninguno",
+      "cofunding": false,
+      "cofunding_pct": null,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    "url": "https://example.org/cierra-pronto",
+    "source": {
+      "connector": "ejemplo",
+      "group": "ejemplos",
+      "source_id": "cierra-pronto",
+      "fetched_url": null
+    },
+    "verification": {
+      "status": "verificada",
+      "verified_at": "2026-11-30T10:00:00Z",
+      "method": "ejemplo",
+      "http_status": 200
+    },
+    "raw_text": null,
+    "funder_history": null,
+    "llm": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "applicant": {
+    "name": "Edwin Puertas",
+    "role": "Profesor y director de programa",
+    "institution": "Universidad Tecnológica de Bolívar (UTB)",
+    "city": "Cartagena",
+    "country": "CO",
+    "units": [
+      "CIIAA – Centro de Investigación de Inteligencia Artificial Aplicada",
+      "VerbaNex AI Lab"
+    ]
+  },
+  "institution_type": "higher_education",
+  "accepted_institution_types": ["higher_education", "university", "research_institute", "any"],
+  "regions": ["CO", "LATAM", "GLOBAL_SOUTH", "LMIC", "GLOBAL", "ANY"],
+  "languages": ["es", "en"],
+  "can_get_foreign_partner": true,
+  "can_get_local_partner": true,
+  "cofunding_capacity_pct": 20,
+  "timezone": "America/Bogota",
+  "topics": {
+    "nlp": {
+      "weight": 1.0,
+      "terms": ["natural language processing", "nlp", "procesamiento de lenguaje natural", "language model", "modelos de lenguaje", "llm", "large language model", "text mining", "minería de texto", "speech", "machine translation", "traducción automática", "multilingual", "multilingüe", "low-resource languages", "lenguas de bajos recursos"]
+    },
+    "computacion_afectiva": {
+      "weight": 1.0,
+      "terms": ["affective computing", "computación afectiva", "emotion recognition", "reconocimiento de emociones", "sentiment analysis", "análisis de sentimiento", "emotion", "emociones", "mental health", "salud mental", "wellbeing"]
+    },
+    "lenguaje_entre_culturas": {
+      "weight": 1.0,
+      "terms": ["cross-cultural", "intercultural", "entre culturas", "cultural", "indigenous languages", "lenguas indígenas", "language diversity", "diversidad lingüística", "inclusion", "inclusión", "equity", "global south", "sur global"]
+    },
+    "ia_educacion": {
+      "weight": 1.0,
+      "terms": ["ai in education", "ia en educación", "education", "educación", "learning", "aprendizaje", "edtech", "teachers", "docentes", "students", "estudiantes", "ai literacy", "alfabetización en ia", "curriculum", "higher education"]
+    },
+    "ia_industria": {
+      "weight": 1.0,
+      "terms": ["industry 4.0", "industria 4.0", "industry 5.0", "industria 5.0", "energy", "energía", "power grid", "red eléctrica", "metalworking", "metalmecánica", "manufacturing", "manufactura", "naval", "shipbuilding", "astillero", "maritime", "marítimo", "predictive maintenance", "mantenimiento predictivo", "smes", "pymes", "digital twin", "gemelo digital"]
+    },
+    "ia_general": {
+      "weight": 0.6,
+      "terms": ["artificial intelligence", "inteligencia artificial", "machine learning", "aprendizaje automático", "deep learning", "aprendizaje profundo", "responsible ai", "ia responsable", "ai for good", "ai safety", "compute", "gpu", "cloud credits", "créditos de nube"]
+    }
+  },
+  "search_keywords": {
+    "en": ["artificial intelligence", "natural language processing", "affective computing", "machine learning education", "AI industry energy"],
+    "es": ["inteligencia artificial", "procesamiento de lenguaje", "ciencia tecnología innovación", "transformación digital"]
+  },
+  "notes": "UTB no tiene laboratorio HPC/GPU propio: los créditos de nube y cómputo son relevantes."
+}

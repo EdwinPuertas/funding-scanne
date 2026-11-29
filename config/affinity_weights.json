@@ -1,0 +1,14 @@
+{
+  "updated_at": null,
+  "n_labels": 0,
+  "auc_before": null,
+  "auc_cv": null,
+  "weights": {
+    "nlp": 1.0,
+    "computacion_afectiva": 1.0,
+    "lenguaje_entre_culturas": 1.0,
+    "ia_educacion": 1.0,
+    "ia_industria": 1.0,
+    "ia_general": 0.6
+  }
+}

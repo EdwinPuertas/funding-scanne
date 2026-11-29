@@ -1,0 +1,40 @@
+name: Entrenar
+
+# Ajusta los pesos de afinidad con tus marcas del panel (site/data/marks.json).
+# Solo guarda pesos nuevos si pasan el quality gate (ver agents/train.py).
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 23 * * 0"   # domingo 18:41 en Bogotá
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pruebas antes de entrenar
+        run: python -m unittest discover -s tests -t .
+      - id: train
+        name: Entrenar con quality gate
+        run: python -m agents.train
+      - name: Guardar pesos aceptados
+        if: steps.train.outputs.accepted == 'true'
+        run: |
+          python -m rules.cli examples/*.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/affinity_weights.json
+          git commit -m "entrenar: pesos de afinidad $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "checks": {
+    "elegibilidad_geo":  {"enabled": true, "weight": 20, "params": {"inferred_other": 0.15, "unknown": 0.5}},
+    "elegibilidad_inst": {"enabled": true, "weight": 15, "params": {"unknown": 0.5}},
+    "afinidad":          {"enabled": true, "weight": 25, "params": {"full": 0.30, "zero": 0.03}},
+    "monto_esfuerzo":    {"enabled": true, "weight": 10, "params": {"full_usd": 250000, "unknown": 0.4,
+                          "effort": {"creditos_nube": 0.3, "premio": 0.6, "beca": 0.7, "fondo_semilla": 0.6, "grant": 1.0, "convocatoria_publica": 1.2, "otro": 1.0}}},
+    "tiempo_cierre":     {"enabled": true, "weight": 10, "params": {"too_tight": 7, "tight": 21, "ideal_max": 120, "rolling": 0.8, "unknown": 0.4}},
+    "historial_latam":   {"enabled": true, "weight": 10, "params": {"unknown": 0.5}},
+    "idioma":            {"enabled": true, "weight": 5,  "params": {"other": 0.3}},
+    "socio":             {"enabled": true, "weight": 5,  "params": {"ninguno": 1.0, "local": 0.8, "cualquiera": 0.7, "extranjero": 0.4, "desconocido": 0.6}}
+  },
+  "flags": {
+    "NO_ELEGIBLE":               {"enabled": true, "action": "force", "verdict": "DESCARTAR", "params": {}},
+    "CONVOCATORIA_CERRADA":      {"enabled": true, "action": "force", "verdict": "DESCARTAR", "params": {}},
+    "SOLO_ONG":                  {"enabled": true, "action": "force", "verdict": "DESCARTAR", "params": {}},
+    "FUENTE_NO_VERIFICADA":      {"enabled": true, "action": "cap",   "verdict": "VIGILAR",   "params": {"max_age_days": 14}},
+    "REQUIERE_SOCIO_EXTRANJERO": {"enabled": true, "action": "cap",   "verdict": "PREPARAR",  "params": {}},
+    "CIERRA_EN_MENOS_DE_7_DIAS": {"enabled": true, "action": "warn",  "verdict": null,        "params": {"days": 7}}
+  },
+  "verdicts": [[75, "APLICAR YA"], [60, "PREPARAR"], [45, "VIGILAR"], [0, "DESCARTAR"]]
+}

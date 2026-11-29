@@ -1,0 +1,65 @@
+{
+  "_descripcion": "Créditos de nube, permanente, academia → al menos PREPARAR",
+  "ref": "2026-12-01T12:00:00Z",
+  "expected": {
+    "verdict_at_least": "PREPARAR"
+  },
+  "item": {
+    "id": "ejemplo-nube",
+    "funder": "Fundación Ejemplo",
+    "program": "Programa nube",
+    "title": null,
+    "cycle": "2027",
+    "type": "creditos_nube",
+    "status": "permanente",
+    "description": "Cloud credits for academic researchers in machine learning, deep learning and natural language processing. Applications accepted on a rolling basis.",
+    "topics": [],
+    "amount": null,
+    "deadline": {
+      "local": null,
+      "tz": null,
+      "utc": null,
+      "colombia": null,
+      "gmt": null,
+      "time_assumed": false,
+      "rolling": true
+    },
+    "eligibility": {
+      "countries": [
+        "GLOBAL"
+      ],
+      "excluded_countries": [],
+      "institution_types": [
+        "higher_education"
+      ],
+      "stage": [],
+      "confidence": "explicita",
+      "notes": null
+    },
+    "requirements": {
+      "partner": "ninguno",
+      "cofunding": false,
+      "cofunding_pct": null,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    "url": "https://example.org/nube",
+    "source": {
+      "connector": "ejemplo",
+      "group": "ejemplos",
+      "source_id": "nube",
+      "fetched_url": null
+    },
+    "verification": {
+      "status": "verificada",
+      "verified_at": "2026-11-30T10:00:00Z",
+      "method": "ejemplo",
+      "http_status": 200
+    },
+    "raw_text": null,
+    "funder_history": null,
+    "llm": null
+  }
+}

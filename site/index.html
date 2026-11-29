@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scanner de financiación IA · CIIAA UTB</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --panel:#fff; --ink:#14202e; --muted:#5d6b7a; --line:#e2e6ec; --accent:#0b5cad;
+    --ya:#0f7a3e; --ya-bg:#e3f4ea; --prep:#0b5cad; --prep-bg:#e4eefa; --vig:#946200; --vig-bg:#fbf1dc; --des:#6b7280; --des-bg:#eef0f3;
+    --err:#b42318; --err-bg:#fdecea; --radius:10px;
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg);
+  }
+  *{box-sizing:border-box} body{margin:0} a{color:var(--accent)}
+  header{background:#0e2540; color:#fff; padding:18px 24px 0}
+  header h1{margin:0; font-size:20px; font-weight:650; letter-spacing:.2px}
+  header .sub{color:#b9c7d8; font-size:13px; margin:4px 0 14px}
+  .kpis{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px}
+  .kpi{background:rgba(255,255,255,.08); border-radius:8px; padding:8px 12px; min-width:110px; cursor:pointer; border:1px solid transparent}
+  .kpi b{display:block; font-size:22px} .kpi span{font-size:12px; color:#c8d4e3}
+  .kpi.on{border-color:#fff}
+  nav{display:flex; gap:4px} nav button{background:none; border:0; color:#c8d4e3; padding:10px 14px; font:inherit; cursor:pointer; border-bottom:3px solid transparent}
+  nav button.on{color:#fff; border-bottom-color:#5fb3ff}
+  main{padding:18px 24px 60px; max-width:1400px; margin:0 auto}
+  .alerts{margin-bottom:14px; display:grid; gap:6px}
+  .alert{padding:8px 12px; border-radius:8px; font-size:13px; background:var(--vig-bg); color:#5c3d00}
+  .alert.error{background:var(--err-bg); color:var(--err)} .alert.info{background:var(--prep-bg); color:#0a3f78}
+  .filters{display:flex; gap:10px; flex-wrap:wrap; align-items:end; background:var(--panel); padding:12px; border:1px solid var(--line); border-radius:var(--radius); margin-bottom:12px}
+  .filters label{display:flex; flex-direction:column; font-size:12px; color:var(--muted); gap:4px}
+  input,select,textarea{font:inherit; padding:7px 9px; border:1px solid var(--line); border-radius:7px; background:#fff; color:var(--ink)}
+  .btn{font:inherit; padding:7px 12px; border-radius:7px; border:1px solid var(--line); background:#fff; cursor:pointer}
+  .btn.primary{background:var(--accent); border-color:var(--accent); color:#fff}
+  .btn:disabled{opacity:.5; cursor:default}
+  .filters .btn{font-size:13px}
+  table{width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden}
+  th,td{padding:9px 10px; border-bottom:1px solid var(--line); text-align:left; font-size:13.5px; vertical-align:top}
+  th{background:#f0f3f7; font-weight:600; color:#3a4757; cursor:pointer; user-select:none; white-space:nowrap}
+  tbody tr:hover{background:#f7faff; cursor:pointer}
+  .v{display:inline-block; padding:2px 8px; border-radius:20px; font-size:12px; font-weight:650; white-space:nowrap}
+  .v-APLICAR{background:var(--ya-bg); color:var(--ya)} .v-PREPARAR{background:var(--prep-bg); color:var(--prep)}
+  .v-VIGILAR{background:var(--vig-bg); color:var(--vig)} .v-DESCARTAR{background:var(--des-bg); color:var(--des)}
+  .flag{display:inline-block; font-size:11px; padding:1px 6px; margin:1px; border-radius:4px; background:#f1f3f6; color:#455}
+  .flag.warn{background:#fff1d6; color:#7a4f00} .flag.bad{background:var(--err-bg); color:var(--err)}
+  .muted{color:var(--muted)} .small{font-size:12px} .nowrap{white-space:nowrap}
+  .empty{padding:40px; text-align:center; color:var(--muted); background:var(--panel); border:1px dashed var(--line); border-radius:var(--radius)}
+  .drawer{position:fixed; inset:0 0 0 auto; width:min(640px,100%); background:#fff; box-shadow:-8px 0 30px rgba(0,0,0,.15); transform:translateX(100%); transition:transform .2s; overflow:auto; z-index:10}
+  .drawer.open{transform:none} .drawer .in{padding:22px}
+  .drawer h2{margin:4px 0 2px; font-size:19px}
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 0}
+  .box{border:1px solid var(--line); border-radius:8px; padding:10px; font-size:13px}
+  .box h4{margin:0 0 6px; font-size:12px; text-transform:uppercase; letter-spacing:.4px; color:var(--muted)}
+  .bar{height:7px; background:#eef1f5; border-radius:4px; overflow:hidden; margin-top:3px} .bar i{display:block; height:100%; background:var(--accent)}
+  .check{margin:7px 0; font-size:13px}
+  .marks{display:flex; gap:8px; flex-wrap:wrap; margin:14px 0}
+  .cal{display:grid; grid-template-columns:repeat(7,1fr); gap:4px}
+  .cal .dow{font-size:12px; color:var(--muted); text-align:center; padding:4px}
+  .cal .day{background:#fff; border:1px solid var(--line); border-radius:7px; min-height:92px; padding:5px; font-size:12px}
+  .cal .day.out{opacity:.45} .cal .day.today{outline:2px solid var(--accent)}
+  .cal .ev{display:block; margin-top:3px; padding:2px 4px; border-radius:4px; font-size:11px; cursor:pointer; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .row{display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:10px}
+  pre{white-space:pre-wrap; background:#fff; border:1px solid var(--line); padding:12px; border-radius:8px; font-size:12.5px}
+  .spark{display:flex; align-items:end; gap:2px; height:60px; background:#fff; border:1px solid var(--line); border-radius:8px; padding:6px}
+  .spark i{flex:1; max-width:28px; background:var(--accent); opacity:.75; min-height:2px}
+  .hidden{display:none}
+  @media (max-width:800px){ .grid2{grid-template-columns:1fr} main{padding:12px} td:nth-child(4),th:nth-child(4){display:none} }
+</style>
+</head>
+<body>
+<header>
+  <h1>Scanner de oportunidades de financiación · IA</h1>
+  <div class="sub" id="sub">Edwin Puertas · CIIAA y VerbaNex AI Lab · Universidad Tecnológica de Bolívar</div>
+  <div class="kpis" id="kpis"></div>
+  <nav id="tabs">
+    <button data-tab="opps" class="on">Oportunidades</button>
+    <button data-tab="cal">Calendario de cierres</button>
+    <button data-tab="track">Seguimiento</button>
+    <button data-tab="agents">Agentes y fuentes</button>
+  </nav>
+</header>
+<main>
+  <div class="alerts" id="alerts"></div>
+
+  <section id="opps">
+    <div class="filters">
+      <label>Buscar<input id="f-q" placeholder="financiador, programa, texto…"></label>
+      <label>Tema<select id="f-topic"><option value="">Todos</option></select></label>
+      <label>Veredicto<select id="f-verdict"><option value="">Todos menos DESCARTAR</option><option>APLICAR YA</option><option>PREPARAR</option><option>VIGILAR</option><option>DESCARTAR</option><option value="*">Todos</option></select></label>
+      <label>Tipo<select id="f-type"><option value="">Todos</option></select></label>
+      <label>País / región<select id="f-country"><option value="">Todos</option></select></label>
+      <label>Monto mín. (USD)<input id="f-min" type="number" min="0" step="1000" style="width:120px"></label>
+      <label style="flex-direction:row;align-items:center;gap:6px"><input id="f-ver" type="checkbox"> Solo verificadas</label>
+      <span style="flex:1"></span>
+      <button class="btn" id="exp-csv">Exportar CSV</button>
+      <button class="btn" id="exp-ics">Exportar ICS</button>
+    </div>
+    <div class="small muted" id="count" style="margin:0 0 8px"></div>
+    <div id="table"></div>
+  </section>
+
+  <section id="cal" class="hidden">
+    <div class="row"><button class="btn" id="cal-prev">←</button><b id="cal-title"></b><button class="btn" id="cal-next">→</button>
+      <span class="small muted">Se muestran las oportunidades que no están en DESCARTAR, en hora de Colombia.</span></div>
+    <div class="cal" id="cal-grid"></div>
+  </section>
+
+  <section id="track" class="hidden">
+    <div class="row"><span class="small muted">Se crea una fila cuando marcas «Aplicaré». Guarda los cambios con la clave del panel.</span></div>
+    <div id="track-table"></div>
+  </section>
+
+  <section id="agents" class="hidden">
+    <div class="row" id="agents-meta"></div>
+    <div id="agents-table"></div>
+    <h3>Corridas (oportunidades por corrida)</h3>
+    <div class="spark" id="spark"></div>
+    <h3>Resumen semanal</h3>
+    <pre id="weekly"></pre>
+  </section>
+</main>
+
+<aside class="drawer" id="drawer"><div class="in" id="drawer-in"></div></aside>
+
+<script>
+const S = { items: [], status: null, runs: [], marks: [], apps: [], weekly: "", sort: null, calMonth: null, apiOk: false };
+const VERDICTS = ["APLICAR YA", "PREPARAR", "VIGILAR", "DESCARTAR"];
+const FLAG_CLASS = { NO_ELEGIBLE: "bad", CONVOCATORIA_CERRADA: "bad", SOLO_ONG: "bad", FUENTE_NO_VERIFICADA: "warn", REQUIERE_SOCIO_EXTRANJERO: "warn", CIERRA_EN_MENOS_DE_7_DIAS: "warn" };
+const TYPES = { grant: "Grant", premio: "Premio", beca: "Beca", creditos_nube: "Créditos de nube", fondo_semilla: "Fondo semilla", convocatoria_publica: "Convocatoria pública", otro: "Otro" };
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const vbadge = (v) => `<span class="v v-${v.split(" ")[0]}">${v}</span>`;
+const money = (n, cur) => n == null ? "—" : `${cur} ${Math.round(n).toLocaleString("es-CO")}`;
+const daysLeft = (it) => { const u = it.deadline?.utc; return u ? (new Date(u) - new Date()) / 864e5 : null; };
+const closeLabel = (it) => it.deadline?.rolling ? "Permanente" : (it.deadline?.colombia ? it.deadline.colombia.replace(" (COT, UTC-5)", "") : "Sin fecha");
+
+async function getJSON(url, fallback) { try { const r = await fetch(url, { cache: "no-store" }); if (!r.ok) throw 0; return await r.json(); } catch { return fallback; } }
+
+async function load() {
+  const [opp, status, runs, marks, apps, weekly] = await Promise.all([
+    getJSON("data/opportunities.json", { items: [] }), getJSON("data/status.json", null), getJSON("data/runs.json", []),
+    getJSON("data/marks.json", { marks: [] }), getJSON("data/applications.json", { applications: [] }),
+    fetch("data/weekly.md", { cache: "no-store" }).then((r) => r.ok ? r.text() : "").catch(() => "")]);
+  Object.assign(S, { items: opp.items || [], status, runs, marks: marks.marks || [], apps: apps.applications || [], weekly });
+  const live = await getJSON("/api/feedback", null);
+  if (live && live.marks) { S.marks = live.marks; S.apps = live.applications; S.apiOk = true; }
+  $("#sub").textContent += status?.generated_at ? ` · Última corrida: ${new Date(status.generated_at).toLocaleString("es-CO", { timeZone: "America/Bogota" })} (Colombia)` : " · Sin corridas aún";
+  fillFilters(); renderAll();
+}
+
+function fillFilters() {
+  const topics = new Set(), types = new Set(), countries = new Set();
+  S.items.forEach((it) => { (it.topics || []).forEach((t) => topics.add(t)); types.add(it.type); (it.eligibility?.countries || []).forEach((c) => countries.add(c)); });
+  for (const t of [...topics].sort()) $("#f-topic").insertAdjacentHTML("beforeend", `<option>${esc(t)}</option>`);
+  for (const t of [...types].sort()) $("#f-type").insertAdjacentHTML("beforeend", `<option value="${esc(t)}">${esc(TYPES[t] || t)}</option>`);
+  for (const c of [...countries].sort()) $("#f-country").insertAdjacentHTML("beforeend", `<option>${esc(c)}</option>`);
+}
+
+function lastMark(id) { let m = null; for (const x of S.marks) if (x.id === id) m = x; return m; }
+
+function filtered() {
+  const q = $("#f-q").value.toLowerCase(), topic = $("#f-topic").value, v = $("#f-verdict").value, type = $("#f-type").value,
+    country = $("#f-country").value, min = +$("#f-min").value || 0, onlyVer = $("#f-ver").checked;
+  let out = S.items.filter((it) => {
+    const e = it.evaluation;
+    if (v === "" && e.verdict === "DESCARTAR") return false;
+    if (v && v !== "*" && e.verdict !== v) return false;
+    if (topic && !(it.topics || []).includes(topic)) return false;
+    if (type && it.type !== type) return false;
+    if (country && !(it.eligibility?.countries || []).includes(country)) return false;
+    if (min && !((it.amount?.usd_max || it.amount?.usd_min || 0) >= min)) return false;
+    if (onlyVer && it.verification.status !== "verificada") return false;
+    if (q && !`${it.funder} ${it.program} ${it.title || ""} ${it.description || ""}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  if (S.sort) {
+    const [k, dir] = S.sort, val = { score: (i) => i.evaluation.score, close: (i) => daysLeft(i) ?? 1e9, amount: (i) => i.amount?.usd_max ?? -1,
+      funder: (i) => i.funder.toLowerCase(), verdict: (i) => VERDICTS.indexOf(i.evaluation.verdict) }[k];
+    out.sort((a, b) => (val(a) > val(b) ? 1 : val(a) < val(b) ? -1 : 0) * dir);
+  }
+  return out;
+}
+
+function renderKpis() {
+  const k = S.status?.kpis || {};
+  $("#kpis").innerHTML = VERDICTS.map((v) => `<div class="kpi ${$("#f-verdict").value === v ? "on" : ""}" data-v="${v}"><b>${k[v] ?? 0}</b><span>${v}</span></div>`).join("")
+    + `<div class="kpi" data-v="*"><b>${k.total ?? 0}</b><span>Total · ${k.duplicates_removed ?? 0} duplicados quitados</span></div>`;
+  document.querySelectorAll(".kpi").forEach((el) => el.onclick = () => { $("#f-verdict").value = el.dataset.v; show("opps"); renderAll(); });
+}
+
+function renderAlerts() {
+  const al = S.status?.alerts || [];
+  const pending = JSON.parse(localStorage.getItem("pendingMarks") || "[]");
+  let html = al.slice(0, 8).map((a) => `<div class="alert ${a.level}">${esc(a.message)}</div>`).join("");
+  if (al.length > 8) html += `<div class="alert">… y ${al.length - 8} avisos más en «Agentes y fuentes».</div>`;
+  if (pending.length) html += `<div class="alert error">${pending.length} marcas sin guardar en el repositorio (la API no respondió). <a href="#" id="dl-pending">Descargar</a></div>`;
+  $("#alerts").innerHTML = html;
+  const dl = $("#dl-pending"); if (dl) dl.onclick = (e) => { e.preventDefault(); download("marcas-pendientes.json", JSON.stringify(pending, null, 1), "application/json"); };
+}
+
+function renderTable() {
+  const rows = filtered();
+  $("#count").textContent = `${rows.length} de ${S.items.length} oportunidades`;
+  if (!S.items.length) { $("#table").innerHTML = `<div class="empty">Todavía no hay oportunidades. En GitHub: <b>Actions → Probar fuentes</b> y luego <b>Actions → Escanear</b>.</div>`; return; }
+  if (!rows.length) { $("#table").innerHTML = `<div class="empty">Ningún resultado con estos filtros.</div>`; return; }
+  const th = (k, t) => `<th data-k="${k}">${t}${S.sort?.[0] === k ? (S.sort[1] > 0 ? " ▲" : " ▼") : ""}</th>`;
+  $("#table").innerHTML = `<table><thead><tr>${th("verdict", "Veredicto")}${th("score", "Puntaje")}${th("funder", "Oportunidad")}<th>Tipo</th>${th("amount", "Monto")}${th("close", "Cierre (Colombia)")}<th>Banderas</th></tr></thead><tbody>${rows.map((it) => {
+    const e = it.evaluation, d = daysLeft(it), m = lastMark(it.id);
+    return `<tr data-id="${esc(it.id)}"><td>${vbadge(e.verdict)}${m ? `<div class="small muted">${{ aplicare: "✔ aplicaré", no_aplica: "✖ no aplica", datos_incorrectos: "⚠ datos incorrectos" }[m.mark]}</div>` : ""}</td>
+      <td><b>${e.score}</b></td>
+      <td><b>${esc(it.funder)}</b><div>${esc(it.program)}</div>${it.title && it.title !== it.program ? `<div class="small muted">${esc(it.title)}</div>` : ""}</td>
+      <td class="small">${esc(TYPES[it.type] || it.type)}</td>
+      <td class="nowrap">${money(it.amount?.usd_max, "USD")}<div class="small muted">${money(it.amount?.cop_max, "COP")}</div></td>
+      <td class="nowrap">${esc(closeLabel(it))}${d != null ? `<div class="small muted">${d < 0 ? "cerrada" : `en ${Math.ceil(d)} días`}</div>` : ""}</td>
+      <td>${e.flags.map((f) => `<span class="flag ${FLAG_CLASS[f] || ""}">${f}</span>`).join("")}</td></tr>`;
+  }).join("")}</tbody></table>`;
+  document.querySelectorAll("#table th[data-k]").forEach((el) => el.onclick = () => { const k = el.dataset.k; S.sort = S.sort?.[0] === k ? [k, -S.sort[1]] : [k, k === "score" ? -1 : 1]; renderTable(); });
+  document.querySelectorAll("#table tbody tr").forEach((el) => el.onclick = () => openItem(el.dataset.id));
+}
+
+function openItem(id) {
+  const it = S.items.find((x) => x.id === id); if (!it) return;
+  const e = it.evaluation, dl = it.deadline || {}, el = it.eligibility || {}, rq = it.requirements || {}, am = it.amount || {}, m = lastMark(id);
+  $("#drawer-in").innerHTML = `
+    <button class="btn" onclick="closeDrawer()" style="float:right">Cerrar ✕</button>
+    ${vbadge(e.verdict)} <b style="margin-left:6px">${e.score}/100</b>
+    <h2>${esc(it.funder)} – ${esc(it.program)}</h2>
+    ${it.title ? `<div class="muted">${esc(it.title)}</div>` : ""}
+    <p><a href="${esc(it.url)}" target="_blank" rel="noopener">Abrir la fuente oficial ↗</a>
+      <span class="small muted"> · ${it.verification.status === "verificada" ? `verificada el ${esc(it.verification.verified_at?.slice(0, 10))} (${esc(it.verification.method)})` : "NO verificada en la fuente oficial"}${it.carried_over ? " · la fuente falló hoy: datos de la corrida anterior" : ""}</span></p>
+    ${e.flags.length ? `<div>${e.flags.map((f) => `<span class="flag ${FLAG_CLASS[f] || ""}">${f}</span>`).join("")}</div>` : ""}
+    ${it.llm?.summary ? `<div class="box" style="margin-top:12px"><h4>Por qué encaja o no (agente LLM · ${esc(it.llm.model)})</h4>${esc(it.llm.summary).replace(/\n/g, "<br>")}${it.llm.filled?.length ? `<div class="small muted" style="margin-top:6px">Campos extraídos del texto oficial por el LLM: ${esc(it.llm.filled.join(", "))}. Verifica antes de aplicar.</div>` : ""}</div>` : ""}
+    <div class="grid2">
+      <div class="box"><h4>Cierre</h4>${dl.rolling ? "Postulación permanente" : dl.local ? `
+        <div>Original: <b>${esc(dl.local.replace("T", " "))}</b> <span class="muted">${esc(dl.tz)}</span></div>
+        <div>Colombia: <b>${esc(dl.colombia)}</b></div><div>GMT: <b>${esc(dl.gmt)}</b></div>
+        ${dl.time_assumed ? `<div class="small muted">Hora asumida (la fuente solo publica la fecha).</div>` : ""}` : "No publicada"}</div>
+      <div class="box"><h4>Monto</h4>${am.max != null || am.min != null ? `
+        <div>Original: <b>${am.min != null ? money(am.min, am.currency) + " – " : ""}${money(am.max, am.currency)}</b></div>
+        <div>USD: ${money(am.usd_max, "USD")} · COP: ${money(am.cop_max, "COP")}</div>
+        <div class="small muted">Tasa: ${esc(am.fx_source)} (${esc(am.fx_date)})</div>` : "No publicado"}</div>
+      <div class="box"><h4>Elegibilidad (${esc(el.confidence || "desconocida")})</h4>
+        <div>Países: ${esc((el.countries || []).join(", ") || "no indicados")}</div>
+        ${(el.excluded_countries || []).length ? `<div>Excluye: ${esc(el.excluded_countries.join(", "))}</div>` : ""}
+        <div>Instituciones: ${esc((el.institution_types || []).join(", ") || "no indicadas")}</div>
+        ${el.notes ? `<div class="small muted">${esc(el.notes)}</div>` : ""}</div>
+      <div class="box"><h4>Requisitos</h4>
+        <div>Socio: ${esc(rq.partner || "desconocido")}</div>
+        <div>Contrapartida: ${rq.cofunding == null ? "no indicada" : rq.cofunding ? `sí${rq.cofunding_pct ? ` (${rq.cofunding_pct} %)` : ""}` : "no"}</div>
+        <div>Idioma: ${esc((rq.languages || []).join(", ") || "no indicado")}</div>
+        <div>Tipo: ${esc(TYPES[it.type] || it.type)} · Estado: ${esc(it.status)}</div></div>
+    </div>
+    <div class="box"><h4>Desglose de chequeos (reglas ${esc(e.rules_version)})</h4>
+      ${e.checks.map((c) => `<div class="check"><div style="display:flex;justify-content:space-between"><span>${esc(c.check)}</span><b>${c.points}/${c.max}</b></div><div class="bar"><i style="width:${(100 * c.points / c.max).toFixed(0)}%"></i></div><div class="small muted">${esc(c.detail)}</div></div>`).join("")}
+      ${it.funder_history ? `<div class="small muted">Historial del financiador: ${esc(it.funder_history.evidence || "")}</div>` : ""}</div>
+    ${it.description ? `<div class="box" style="margin-top:10px"><h4>Texto de la fuente</h4><div class="small" style="white-space:pre-wrap">${esc(it.description)}</div></div>` : ""}
+    <h4 style="margin:16px 0 4px">Tu decisión ${m ? `<span class="small muted">(última: ${esc(m.mark)} · ${esc(m.at.slice(0, 10))})</span>` : ""}</h4>
+    <div class="marks">
+      <button class="btn primary" onclick="mark('${esc(id)}','aplicare')">✔ Aplicaré</button>
+      <button class="btn" onclick="mark('${esc(id)}','no_aplica')">✖ No aplica</button>
+      <button class="btn" onclick="mark('${esc(id)}','datos_incorrectos')">⚠ Datos incorrectos</button>
+    </div>
+    <div class="small muted">Las marcas ajustan los pesos de afinidad en el workflow «Entrenar» (con quality gate). El veredicto siempre lo deciden las reglas.</div>`;
+  $("#drawer").classList.add("open");
+}
+function closeDrawer() { $("#drawer").classList.remove("open"); }
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDrawer(); });
+
+function token() {
+  let t = localStorage.getItem("panelToken");
+  if (!t) { t = prompt("Clave del panel (PANEL_TOKEN en Vercel):"); if (t) localStorage.setItem("panelToken", t); }
+  return t;
+}
+async function post(body) {
+  const t = token(); if (!t) throw new Error("sin clave");
+  const r = await fetch("/api/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...body, token: t }) });
+  const j = await r.json().catch(() => ({}));
+  if (r.status === 401) localStorage.removeItem("panelToken");
+  if (!r.ok) throw new Error(j.error || `HTTP ${r.status}`);
+  return j;
+}
+async function mark(id, kind) {
+  const it = S.items.find((x) => x.id === id);
+  const entry = { id, mark: kind, at: new Date().toISOString(), snapshot: { funder: it.funder, program: it.program, url: it.url, text: `${it.title || ""} ${it.description || ""}`.slice(0, 3000) } };
+  S.marks.push(entry);
+  if (kind === "aplicare" && !S.apps.some((a) => a.id === id)) S.apps.push({ id, funder: it.funder, program: it.program, url: it.url, status: "preparando", submitted_at: null, result: null, notes: null });
+  try { await post({ action: "mark", ...entry }); }
+  catch (e) { const p = JSON.parse(localStorage.getItem("pendingMarks") || "[]"); p.push(entry); localStorage.setItem("pendingMarks", JSON.stringify(p)); alert(`No se pudo guardar en el repositorio: ${e.message}. Quedó pendiente en este navegador.`); }
+  openItem(id); renderAll();
+}
+
+function renderCal() {
+  const base = S.calMonth || new Date(new Date().getFullYear(), new Date().getMonth(), 1); S.calMonth = base;
+  $("#cal-title").textContent = base.toLocaleDateString("es-CO", { month: "long", year: "numeric" });
+  const start = new Date(base); start.setDate(1 - ((base.getDay() + 6) % 7));
+  const byDay = {};
+  S.items.filter((it) => it.deadline?.utc && it.evaluation.verdict !== "DESCARTAR").forEach((it) => {
+    const k = new Date(it.deadline.utc).toLocaleDateString("en-CA", { timeZone: "America/Bogota" }); (byDay[k] ||= []).push(it); });
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Bogota" });
+  let html = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"].map((d) => `<div class="dow">${d}</div>`).join("");
+  for (let i = 0; i < 42; i++) {
+    const d = new Date(start); d.setDate(start.getDate() + i); const k = d.toLocaleDateString("en-CA");
+    html += `<div class="day ${d.getMonth() !== base.getMonth() ? "out" : ""} ${k === today ? "today" : ""}"><b>${d.getDate()}</b>${(byDay[k] || []).map((it) =>
+      `<span class="ev v-${it.evaluation.verdict.split(" ")[0]}" data-id="${esc(it.id)}" title="${esc(it.funder + " – " + it.program + " · " + it.deadline.colombia)}">${esc(it.funder)}</span>`).join("")}</div>`;
+  }
+  $("#cal-grid").innerHTML = html;
+  document.querySelectorAll("#cal-grid .ev").forEach((el) => el.onclick = () => openItem(el.dataset.id));
+}
+$("#cal-prev").onclick = () => { S.calMonth = new Date(S.calMonth.getFullYear(), S.calMonth.getMonth() - 1, 1); renderCal(); };
+$("#cal-next").onclick = () => { S.calMonth = new Date(S.calMonth.getFullYear(), S.calMonth.getMonth() + 1, 1); renderCal(); };
+
+const STATES = { preparando: "Preparando", enviada: "Enviada", en_evaluacion: "En evaluación", aprobada: "Aprobada", rechazada: "Rechazada", desistida: "Desistida" };
+function renderTrack() {
+  if (!S.apps.length) { $("#track-table").innerHTML = `<div class="empty">Aún no hay aplicaciones. Marca una oportunidad como «Aplicaré».</div>`; return; }
+  $("#track-table").innerHTML = `<table><thead><tr><th>Oportunidad</th><th>Cierre</th><th>Estado</th><th>Fecha de envío</th><th>Resultado</th><th>Notas</th><th></th></tr></thead><tbody>${S.apps.map((a, i) => {
+    const it = S.items.find((x) => x.id === a.id);
+    return `<tr><td><b>${esc(a.funder)}</b><div>${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.program)}</a>` : esc(a.program)}</div></td>
+      <td class="nowrap small">${it ? esc(closeLabel(it)) : "—"}</td>
+      <td><select data-i="${i}" data-f="status">${Object.entries(STATES).map(([k, v]) => `<option value="${k}" ${a.status === k ? "selected" : ""}>${v}</option>`).join("")}</select></td>
+      <td><input type="date" data-i="${i}" data-f="submitted_at" value="${esc(a.submitted_at || "")}"></td>
+      <td><input data-i="${i}" data-f="result" value="${esc(a.result || "")}" placeholder="monto, comentarios…"></td>
+      <td><input data-i="${i}" data-f="notes" value="${esc(a.notes || "")}"></td>
+      <td><button class="btn" data-save="${i}">Guardar</button></td></tr>`; }).join("")}</tbody></table>`;
+  document.querySelectorAll("#track-table [data-f]").forEach((el) => el.onchange = () => { S.apps[+el.dataset.i][el.dataset.f] = el.value || null; });
+  document.querySelectorAll("#track-table [data-save]").forEach((el) => el.onclick = async () => {
+    el.disabled = true; try { await post({ action: "application", application: S.apps[+el.dataset.save] }); el.textContent = "Guardado ✓"; } catch (e) { alert(e.message); el.disabled = false; } });
+}
+
+function renderAgents() {
+  const st = S.status;
+  if (!st) { $("#agents-table").innerHTML = `<div class="empty">Sin datos de agentes.</div>`; return; }
+  $("#agents-meta").innerHTML = `<span class="small muted">Corrida ${esc(st.generated_at || "—")} · ${st.seconds ?? "—"} s · reglas ${esc(st.rules_version || "—")} · tasas: ${esc(st.fx?.source || "—")} (1 USD = ${st.fx?.COP ? Math.round(st.fx.COP).toLocaleString("es-CO") : "—"} COP) · LLM: ${st.llm?.enabled ? esc(st.llm.model) : "desactivado"} · API del panel: ${S.apiOk ? "conectada" : "no configurada"}</span>`;
+  const icon = { ok: "🟢", vacía: "🟡", parcial: "🟡", omitida: "⚪", error: "🔴" };
+  $("#agents-table").innerHTML = (st.agents || []).length ? `<table><thead><tr><th>Fuente</th><th>Grupo</th><th>Estado</th><th>Ítems</th><th>Inválidos</th><th>Segundos</th><th>Detalle</th></tr></thead><tbody>${st.agents.map((a) =>
+    `<tr><td><b>${esc(a.id)}</b><div class="small muted">${esc(a.connector)}${a.role && a.role !== "items" ? " · " + esc(a.role) : ""}</div></td><td>${esc(a.group)}</td><td class="nowrap">${icon[a.status] || ""} ${esc(a.status)}</td><td>${a.records}</td><td>${a.invalid || 0}</td><td>${a.seconds}</td><td class="small">${esc(a.detail)}</td></tr>`).join("")}</tbody></table>`
+    : `<div class="empty">Aún no corre ningún agente.</div>`;
+  const max = Math.max(1, ...S.runs.map((r) => r.total || 0));
+  $("#spark").innerHTML = S.runs.map((r) => `<i style="height:${(100 * (r.total || 0) / max).toFixed(0)}%" title="${esc(r.at)}: ${r.total} oportunidades, ${r.errors} errores"></i>`).join("") || `<span class="small muted">Sin corridas</span>`;
+  $("#weekly").textContent = S.weekly || "—";
+}
+
+function actionable() { return S.items.filter((it) => ["APLICAR YA", "PREPARAR"].includes(it.evaluation.verdict)); }
+function download(name, text, type) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); URL.revokeObjectURL(a.href); }
+$("#exp-csv").onclick = () => {
+  const cols = ["veredicto", "puntaje", "financiador", "programa", "tipo", "cierre_original", "zona", "cierre_colombia", "cierre_gmt", "monto_usd", "monto_cop", "paises", "socio", "banderas", "url", "verificada_el"];
+  const q = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const rows = actionable().map((it) => [it.evaluation.verdict, it.evaluation.score, it.funder, it.program, it.type, it.deadline?.local, it.deadline?.tz, it.deadline?.colombia,
+    it.deadline?.gmt, it.amount?.usd_max, it.amount?.cop_max, (it.eligibility?.countries || []).join(" "), it.requirements?.partner, it.evaluation.flags.join(" "), it.url, it.verification.verified_at].map(q).join(","));
+  download("oportunidades-aplicar-preparar.csv", "﻿" + [cols.join(","), ...rows].join("\r\n"), "text/csv;charset=utf-8");
+};
+$("#exp-ics").onclick = () => {
+  const ics = (s) => String(s ?? "").replace(/[\\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
+  const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+  const ev = actionable().filter((it) => it.deadline?.utc).map((it) => {
+    const t = it.deadline.utc.replace(/[-:]/g, "");
+    return ["BEGIN:VEVENT", `UID:${it.id}@ai-funding-scanner`, `DTSTAMP:${stamp}`, `DTSTART:${t}`, `DTEND:${t}`,
+      `SUMMARY:${ics(`[${it.evaluation.verdict}] Cierre: ${it.funder} – ${it.program}`)}`,
+      `DESCRIPTION:${ics(`Colombia: ${it.deadline.colombia}\nGMT: ${it.deadline.gmt}\nOriginal: ${it.deadline.local} ${it.deadline.tz}\n${it.url}`)}`,
+      `URL:${it.url}`, "BEGIN:VALARM", "TRIGGER:-P7D", "ACTION:DISPLAY", "DESCRIPTION:Cierra en 7 días", "END:VALARM", "END:VEVENT"].join("\r\n");
+  });
+  download("cierres-aplicar-preparar.ics", ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//CIIAA UTB//ai-funding-scanner//ES", "CALSCALE:GREGORIAN", ...ev, "END:VCALENDAR"].join("\r\n"), "text/calendar");
+};
+
+function show(tab) { document.querySelectorAll("main > section").forEach((s) => s.classList.toggle("hidden", s.id !== tab)); document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === tab)); }
+document.querySelectorAll("#tabs button").forEach((b) => b.onclick = () => { show(b.dataset.tab); renderAll(); });
+["#f-q", "#f-topic", "#f-verdict", "#f-type", "#f-country", "#f-min", "#f-ver"].forEach((s) => $(s).addEventListener("input", () => { renderKpis(); renderTable(); }));
+function renderAll() { renderKpis(); renderAlerts(); renderTable(); renderCal(); renderTrack(); renderAgents(); }
+load();
+</script>
+</body>
+</html>
