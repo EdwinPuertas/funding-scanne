@@ -1,12 +1,50 @@
 {
-  "_nota": "Historial del financiador en América Latina, 0 a 1. Solo se llenan valores con evidencia (mandato oficial o datos de NSF/CORDIS). Lo que no está aquí vale 0.5 (desconocido). El agente de historial agrega 'auto' con los conteos de NSF y CORDIS.",
-  "manual": {
-    "minciencias":            {"score": 1.0, "evidence": "Ministerio colombiano; financia entidades en Colombia por mandato."},
-    "sgr asignacion ctei":    {"score": 1.0, "evidence": "Asignación CTeI del Sistema General de Regalías de Colombia."},
-    "innpulsa colombia":      {"score": 1.0, "evidence": "Agencia del Gobierno de Colombia."},
-    "idrc canada":            {"score": 0.9, "evidence": "Mandato: investigación para el desarrollo en el Sur Global, incluida ALC. https://idrc-crdi.ca/en"},
-    "idb lab bid lab":        {"score": 1.0, "evidence": "Laboratorio de innovación del Grupo BID, opera solo en ALC."},
-    "caf banco de desarrollo de america latina y el caribe": {"score": 1.0, "evidence": "Banco de desarrollo regional de ALC."}
+ "_nota": "Historial del financiador en América Latina, 0 a 1. Solo se llenan valores con evidencia (mandato oficial o datos de NSF/CORDIS). Lo que no está aquí vale 0.5 (desconocido). El agente de historial agrega 'auto' con los conteos de NSF y CORDIS.",
+ "manual": {
+  "minciencias": {
+   "score": 1.0,
+   "evidence": "Ministerio colombiano; financia entidades en Colombia por mandato."
   },
-  "auto": {}
+  "sgr asignacion ctei": {
+   "score": 1.0,
+   "evidence": "Asignación CTeI del Sistema General de Regalías de Colombia."
+  },
+  "innpulsa colombia": {
+   "score": 1.0,
+   "evidence": "Agencia del Gobierno de Colombia."
+  },
+  "idrc canada": {
+   "score": 0.9,
+   "evidence": "Mandato: investigación para el desarrollo en el Sur Global, incluida ALC. https://idrc-crdi.ca/en"
+  },
+  "idb lab bid lab": {
+   "score": 1.0,
+   "evidence": "Laboratorio de innovación del Grupo BID, opera solo en ALC."
+  },
+  "caf banco de desarrollo de america latina y el caribe": {
+   "score": 1.0,
+   "evidence": "Banco de desarrollo regional de ALC."
+  }
+ },
+ "auto": {
+  "national science foundation": {
+   "score": 1.0,
+   "evidence": "NSF Award Search, premios IA con mención LatAm: {'Colombia': 25, 'Brazil': 25, 'Mexico': 25, 'Chile': 25, 'Argentina': 25, 'Peru': 25}",
+   "counts": {
+    "Colombia": 25,
+    "Brazil": 25,
+    "Mexico": 25,
+    "Chile": 25,
+    "Argentina": 25,
+    "Peru": 25
+   }
+  },
+  "comision europea": {
+   "score": 0.3,
+   "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia",
+   "counts": {
+    "CO": 0
+   }
+  }
+ }
 }

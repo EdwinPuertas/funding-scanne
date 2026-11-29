@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "at": "2026-11-29T22:50:49Z",
+  "total": 293,
+  "duplicates_removed": 91,
+  "carried_over": 0,
+  "APLICAR YA": 2,
+  "PREPARAR": 11,
+  "VIGILAR": 79,
+  "DESCARTAR": 201,
+  "errors": 2
+ }
+]

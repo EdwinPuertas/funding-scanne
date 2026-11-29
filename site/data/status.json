@@ -1,1 +1,373 @@
-{"generated_at": null, "kpis": {"total": 0, "duplicates_removed": 0, "carried_over": 0, "APLICAR YA": 0, "PREPARAR": 0, "VIGILAR": 0, "DESCARTAR": 0}, "fx": null, "llm": {"enabled": false, "model": null}, "agents": [], "alerts": [{"level": "info", "source": "setup", "message": "Aún no hay corridas. Ejecuta Actions → Probar fuentes y luego Actions → Escanear."}]}
+{
+ "generated_at": "2026-11-29T22:50:49Z",
+ "seconds": 0.6,
+ "rules_version": "0.1.0",
+ "kpis": {
+  "total": 293,
+  "duplicates_removed": 91,
+  "carried_over": 0,
+  "APLICAR YA": 2,
+  "PREPARAR": 11,
+  "VIGILAR": 79,
+  "DESCARTAR": 201
+ },
+ "fx": {
+  "source": "open.er-api.com",
+  "date": "Sun, 29 Nov 2026 00:02:31 +0000",
+  "COP": 3574.686737,
+  "EUR": 0.913638
+ },
+ "llm": {
+  "enabled": false,
+  "model": null
+ },
+ "agents": [
+  {
+   "id": "grants_gov",
+   "group": "apis",
+   "connector": "grants_gov",
+   "role": "items",
+   "status": "ok",
+   "records": 175,
+   "invalid": 0,
+   "seconds": 12.2,
+   "detail": ""
+  },
+  {
+   "id": "grants_gov_rss",
+   "group": "apis",
+   "connector": "rss",
+   "role": "items",
+   "status": "omitida",
+   "records": 0,
+   "invalid": 0,
+   "seconds": 0.0,
+   "detail": "no respondió en 'Probar fuentes': robots.txt no lo permite"
+  },
+  {
+   "id": "eu_sedia",
+   "group": "apis",
+   "connector": "eu_sedia",
+   "role": "items",
+   "status": "ok",
+   "records": 195,
+   "invalid": 0,
+   "seconds": 12.94,
+   "detail": ""
+  },
+  {
+   "id": "nsf_awards",
+   "group": "apis",
+   "connector": "nsf_awards",
+   "role": "historial",
+   "status": "ok",
+   "records": 1,
+   "invalid": 0,
+   "seconds": 15.42,
+   "detail": ""
+  },
+  {
+   "id": "cordis",
+   "group": "apis",
+   "connector": "cordis",
+   "role": "historial",
+   "status": "ok",
+   "records": 1,
+   "invalid": 0,
+   "seconds": 0.51,
+   "detail": ""
+  },
+  {
+   "id": "minciencias",
+   "group": "colombia",
+   "connector": "minciencias",
+   "role": "items",
+   "status": "ok",
+   "records": 3,
+   "invalid": 0,
+   "seconds": 19.54,
+   "detail": ""
+  },
+  {
+   "id": "sgr",
+   "group": "colombia",
+   "connector": "minciencias",
+   "role": "items",
+   "status": "ok",
+   "records": 2,
+   "invalid": 0,
+   "seconds": 16.52,
+   "detail": ""
+  },
+  {
+   "id": "innpulsa",
+   "group": "colombia",
+   "connector": "innpulsa",
+   "role": "items",
+   "status": "omitida",
+   "records": 0,
+   "invalid": 0,
+   "seconds": 0.0,
+   "detail": "no respondió en 'Probar fuentes': HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
+  },
+  {
+   "id": "aws_research",
+   "group": "corporativos",
+   "connector": "official_page",
+   "role": "items",
+   "status": "error",
+   "records": 0,
+   "invalid": 0,
+   "seconds": 0.28,
+   "detail": "TypeError: 'NoneType' object is not subscriptable"
+  },
+  {
+   "id": "gcp_research",
+   "group": "corporativos",
+   "connector": "official_page",
+   "role": "items",
+   "status": "ok",
+   "records": 1,
+   "invalid": 0,
+   "seconds": 0.46,
+   "detail": ""
+  },
+  {
+   "id": "msft_afmr",
+   "group": "corporativos",
+   "connector": "official_page",
+   "role": "items",
+   "status": "omitida",
+   "records": 0,
+   "invalid": 0,
+   "seconds": 0.0,
+   "detail": "no respondió en 'Probar fuentes': HTTP 400 en https://www.microsoft.com/en-us/research/collaboration/accelerating-foundation-models-research/"
+  },
+  {
+   "id": "nvidia_academic",
+   "group": "corporativos",
+   "connector": "official_page",
+   "role": "items",
+   "status": "ok",
+   "records": 1,
+   "invalid": 0,
+   "seconds": 0.4,
+   "detail": ""
+  },
+  {
+   "id": "schmidt_ai2050",
+   "group": "fundaciones",
+   "connector": "official_page",
+   "role": "items",
+   "status": "ok",
+   "records": 1,
+   "invalid": 0,
+   "seconds": 2.43,
+   "detail": ""
+  },
+  {
+   "id": "google_org",
+   "group": "fundaciones",
+   "connector": "official_page",
+   "role": "items",
+   "status": "ok",
+   "records": 1,
+   "invalid": 0,
+   "seconds": 0.47,
+   "detail": ""
+  },
+  {
+   "id": "mcgovern",
+   "group": "fundaciones",
+   "connector": "official_page",
+   "role": "items",
+   "status": "ok",
+   "records": 1,
+   "invalid": 0,
+   "seconds": 0.42,
+   "detail": ""
+  },
+  {
+   "id": "mozilla",
+   "group": "fundaciones",
+   "connector": "official_page",
+   "role": "items",
+   "status": "omitida",
+   "records": 0,
+   "invalid": 0,
+   "seconds": 0.0,
+   "detail": "no respondió en 'Probar fuentes': HTTP 403 en https://www.mozillafoundation.org/en/"
+  },
+  {
+   "id": "gates_gc",
+   "group": "fundaciones",
+   "connector": "official_page",
+   "role": "items",
+   "status": "omitida",
+   "records": 0,
+   "invalid": 0,
+   "seconds": 0.0,
+   "detail": "no respondió en 'Probar fuentes': HTTP 403 en https://gcgh.grandchallenges.org/"
+  },
+  {
+   "id": "coefficient",
+   "group": "fundaciones",
+   "connector": "official_page",
+   "role": "items",
+   "status": "ok",
+   "records": 1,
+   "invalid": 0,
+   "seconds": 0.5,
+   "detail": ""
+  },
+  {
+   "id": "wellcome",
+   "group": "fundaciones",
+   "connector": "official_page",
+   "role": "items",
+   "status": "error",
+   "records": 0,
+   "invalid": 0,
+   "seconds": 0.32,
+   "detail": "TypeError: 'NoneType' object is not subscriptable"
+  },
+  {
+   "id": "idrc",
+   "group": "fundaciones",
+   "connector": "official_page",
+   "role": "items",
+   "status": "ok",
+   "records": 1,
+   "invalid": 0,
+   "seconds": 0.4,
+   "detail": ""
+  },
+  {
+   "id": "botin",
+   "group": "fundaciones",
+   "connector": "official_page",
+   "role": "items",
+   "status": "ok",
+   "records": 1,
+   "invalid": 0,
+   "seconds": 4.53,
+   "detail": ""
+  },
+  {
+   "id": "fbbva",
+   "group": "fundaciones",
+   "connector": "official_page",
+   "role": "items",
+   "status": "ok",
+   "records": 1,
+   "invalid": 0,
+   "seconds": 0.43,
+   "detail": ""
+  },
+  {
+   "id": "caf",
+   "group": "fundaciones",
+   "connector": "official_page",
+   "role": "items",
+   "status": "omitida",
+   "records": 0,
+   "invalid": 0,
+   "seconds": 0.0,
+   "detail": "no respondió en 'Probar fuentes': robots.txt no lo permite"
+  },
+  {
+   "id": "idb_lab",
+   "group": "fundaciones",
+   "connector": "official_page",
+   "role": "items",
+   "status": "omitida",
+   "records": 0,
+   "invalid": 0,
+   "seconds": 0.0,
+   "detail": "no respondió en 'Probar fuentes': HTTP 403 en https://bidlab.org/es"
+  },
+  {
+   "id": "llm_extractor",
+   "group": "consolidar",
+   "connector": "anthropic",
+   "role": "enriquecer",
+   "status": "omitida",
+   "records": 0,
+   "invalid": 0,
+   "seconds": 0.0,
+   "detail": "sin ANTHROPIC_API_KEY: se usan solo datos de la fuente"
+  }
+ ],
+ "alerts": [
+  {
+   "level": "warn",
+   "source": "grants_gov_rss",
+   "message": "grants_gov_rss: omitida – no respondió en 'Probar fuentes': robots.txt no lo permite"
+  },
+  {
+   "level": "warn",
+   "source": "innpulsa",
+   "message": "innpulsa: omitida – no respondió en 'Probar fuentes': HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
+  },
+  {
+   "level": "error",
+   "source": "aws_research",
+   "message": "aws_research: error – TypeError: 'NoneType' object is not subscriptable"
+  },
+  {
+   "level": "warn",
+   "source": "msft_afmr",
+   "message": "msft_afmr: omitida – no respondió en 'Probar fuentes': HTTP 400 en https://www.microsoft.com/en-us/research/collaboration/accelerating-foundation-models-research/"
+  },
+  {
+   "level": "warn",
+   "source": "mozilla",
+   "message": "mozilla: omitida – no respondió en 'Probar fuentes': HTTP 403 en https://www.mozillafoundation.org/en/"
+  },
+  {
+   "level": "warn",
+   "source": "gates_gc",
+   "message": "gates_gc: omitida – no respondió en 'Probar fuentes': HTTP 403 en https://gcgh.grandchallenges.org/"
+  },
+  {
+   "level": "error",
+   "source": "wellcome",
+   "message": "wellcome: error – TypeError: 'NoneType' object is not subscriptable"
+  },
+  {
+   "level": "warn",
+   "source": "caf",
+   "message": "caf: omitida – no respondió en 'Probar fuentes': robots.txt no lo permite"
+  },
+  {
+   "level": "warn",
+   "source": "idb_lab",
+   "message": "idb_lab: omitida – no respondió en 'Probar fuentes': HTTP 403 en https://bidlab.org/es"
+  },
+  {
+   "level": "info",
+   "source": "idrc-canada-d13d856f6c",
+   "message": "Cierra pronto: IDRC (Canadá) – Funding opportunities (2026-11-30 23:59 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
+   "source": "doi-usgs1-ee-uu-6eb325c5ac",
+   "message": "Cierra pronto: DOI-USGS1 (EE. UU.) – G27AS00044 (2026-11-30 23:59 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
+   "source": "doi-usgs1-ee-uu-93afb0202c",
+   "message": "Cierra pronto: DOI-USGS1 (EE. UU.) – G27AS00040 (2026-12-02 23:59 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
+   "source": "usdoj-ojp-bja-ee-uu-69e99a55c1",
+   "message": "Cierra pronto: USDOJ-OJP-BJA (EE. UU.) – O-BJA-2026-172716 (2026-12-02 23:59 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
+   "source": "nasa-hq-ee-uu-d0f8913854",
+   "message": "Cierra pronto: NASA-HQ (EE. UU.) – NNH25ZDA001N-ATMOS (2026-12-02 23:59 (COT, UTC-5))"
+  }
+ ]
+}
