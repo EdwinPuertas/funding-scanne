@@ -9,5 +9,16 @@
   "VIGILAR": 79,
   "DESCARTAR": 201,
   "errors": 2
+ },
+ {
+  "at": "2026-11-29T22:53:44Z",
+  "total": 295,
+  "duplicates_removed": 91,
+  "carried_over": 0,
+  "APLICAR YA": 0,
+  "PREPARAR": 8,
+  "VIGILAR": 61,
+  "DESCARTAR": 226,
+  "errors": 0
  }
 ]

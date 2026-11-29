@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-29T22:50:49Z",
+ "generated_at": "2026-11-29T22:53:44Z",
  "seconds": 0.6,
- "rules_version": "0.1.0",
+ "rules_version": "0.2.0",
  "kpis": {
-  "total": 293,
+  "total": 295,
   "duplicates_removed": 91,
   "carried_over": 0,
-  "APLICAR YA": 2,
-  "PREPARAR": 11,
-  "VIGILAR": 79,
-  "DESCARTAR": 201
+  "APLICAR YA": 0,
+  "PREPARAR": 8,
+  "VIGILAR": 61,
+  "DESCARTAR": 226
  },
  "fx": {
   "source": "open.er-api.com",
@@ -30,7 +30,7 @@
    "status": "ok",
    "records": 175,
    "invalid": 0,
-   "seconds": 12.2,
+   "seconds": 0.03,
    "detail": ""
   },
   {
@@ -52,7 +52,7 @@
    "status": "ok",
    "records": 195,
    "invalid": 0,
-   "seconds": 12.94,
+   "seconds": 13.21,
    "detail": ""
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 15.42,
+   "seconds": 0.01,
    "detail": ""
   },
   {
@@ -74,7 +74,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.51,
+   "seconds": 0.0,
    "detail": ""
   },
   {
@@ -85,7 +85,7 @@
    "status": "ok",
    "records": 3,
    "invalid": 0,
-   "seconds": 19.54,
+   "seconds": 0.56,
    "detail": ""
   },
   {
@@ -96,7 +96,7 @@
    "status": "ok",
    "records": 2,
    "invalid": 0,
-   "seconds": 16.52,
+   "seconds": 0.6,
    "detail": ""
   },
   {
@@ -115,11 +115,11 @@
    "group": "corporativos",
    "connector": "official_page",
    "role": "items",
-   "status": "error",
-   "records": 0,
+   "status": "ok",
+   "records": 1,
    "invalid": 0,
-   "seconds": 0.28,
-   "detail": "TypeError: 'NoneType' object is not subscriptable"
+   "seconds": 0.27,
+   "detail": ""
   },
   {
    "id": "gcp_research",
@@ -129,7 +129,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.46,
+   "seconds": 0.24,
    "detail": ""
   },
   {
@@ -151,7 +151,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.4,
+   "seconds": 0.16,
    "detail": ""
   },
   {
@@ -162,7 +162,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 2.43,
+   "seconds": 0.82,
    "detail": ""
   },
   {
@@ -173,7 +173,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.47,
+   "seconds": 0.14,
    "detail": ""
   },
   {
@@ -184,7 +184,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.42,
+   "seconds": 0.19,
    "detail": ""
   },
   {
@@ -217,7 +217,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.5,
+   "seconds": 0.26,
    "detail": ""
   },
   {
@@ -225,11 +225,11 @@
    "group": "fundaciones",
    "connector": "official_page",
    "role": "items",
-   "status": "error",
-   "records": 0,
+   "status": "ok",
+   "records": 1,
    "invalid": 0,
-   "seconds": 0.32,
-   "detail": "TypeError: 'NoneType' object is not subscriptable"
+   "seconds": 0.14,
+   "detail": ""
   },
   {
    "id": "idrc",
@@ -239,7 +239,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.4,
+   "seconds": 0.35,
    "detail": ""
   },
   {
@@ -250,7 +250,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 4.53,
+   "seconds": 0.73,
    "detail": ""
   },
   {
@@ -261,7 +261,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.43,
+   "seconds": 0.31,
    "detail": ""
   },
   {
@@ -310,11 +310,6 @@
    "message": "innpulsa: omitida – no respondió en 'Probar fuentes': HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
   },
   {
-   "level": "error",
-   "source": "aws_research",
-   "message": "aws_research: error – TypeError: 'NoneType' object is not subscriptable"
-  },
-  {
    "level": "warn",
    "source": "msft_afmr",
    "message": "msft_afmr: omitida – no respondió en 'Probar fuentes': HTTP 400 en https://www.microsoft.com/en-us/research/collaboration/accelerating-foundation-models-research/"
@@ -328,11 +323,6 @@
    "level": "warn",
    "source": "gates_gc",
    "message": "gates_gc: omitida – no respondió en 'Probar fuentes': HTTP 403 en https://gcgh.grandchallenges.org/"
-  },
-  {
-   "level": "error",
-   "source": "wellcome",
-   "message": "wellcome: error – TypeError: 'NoneType' object is not subscriptable"
   },
   {
    "level": "warn",
