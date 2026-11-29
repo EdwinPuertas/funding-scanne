@@ -76,6 +76,7 @@ class Minciencias(Connector):
                 requirements={"partner": "local" if re.search(r"alianza", detail_text, re.I) else "desconocido",
                               "cofunding": True if re.search(r"contrapartida", detail_text, re.I) else None,
                               "cofunding_pct": None, "languages": ["es"]},
-                method="scrape", http_status=http_status, raw_text=text,
+                method="scrape", http_status=http_status,
+                raw_text=text + "\n" + htmltext.snippet_around(detail_text, ["cronograma", "cierre de la convocatoria"], 4000),
             ))
         return items
