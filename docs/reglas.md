@@ -8,7 +8,7 @@ Todo está en `rules/config.json`. El puntaje se normaliza solo:
 
 | Chequeo | Peso | Qué mide | Fracción |
 |---|---|---|---|
-| `elegibilidad_geo` | 20 | ¿Colombia puede aplicar? | CO = 1 · LATAM/Sur Global/global = 0.9 · no indicado = 0.5 · otro país inferido = 0.15 · otro país explícito = 0 |
+| `elegibilidad_geo` | 20 | ¿Colombia puede aplicar? | CO = 1 · LATAM/Sur Global/global = 0.9 · no indicado = 0.5 · otro país inferido = 0 · otro país explícito = 0 |
 | `elegibilidad_inst` | 15 | ¿Una universidad puede aplicar? | admite educación superior = 1 · no indicado = 0.5 · otro tipo = 0.1 |
 | `afinidad` | 25 | TF-IDF bilingüe contra los temas del perfil | lineal entre 0.03 (0) y 0.30 (1); pesos por tema en `config/affinity_weights.json` |
 | `monto_esfuerzo` | 10 | Monto en USD frente al esfuerzo de aplicar | log10(USD)/log10(250 000) × 0.8 ÷ esfuerzo del tipo; créditos de nube sin monto = 0.7 |
@@ -26,6 +26,7 @@ Todo está en `rules/config.json`. El puntaje se normaliza solo:
 | `SOLO_ONG` | force **DESCARTAR** | solo organizaciones sin ánimo de lucro |
 | `FUENTE_NO_VERIFICADA` | cap **VIGILAR** | no se confirmó en la página oficial o la verificación tiene más de 14 días |
 | `REQUIERE_SOCIO_EXTRANJERO` | cap **PREPARAR** | exige socio o consorcio fuera de Colombia |
+| `SIN_FECHA_DE_CIERRE` | cap **PREPARAR** | la fuente no publica una fecha de cierre legible (sin fecha no hay «aplicar ya») |
 | `CIERRA_EN_MENOS_DE_7_DIAS` | aviso | cierra en menos de 7 días (no cambia el veredicto) |
 
 `force` fija el veredicto, `cap` lo limita como máximo, `warn` solo avisa. Un `force` a DESCARTAR siempre gana.
@@ -50,7 +51,7 @@ En el panel marcas cada oportunidad como **aplicaré**, **no aplica** o **datos 
 
 ## Ejemplos
 
-`examples/*.json` trae 9 casos con el veredicto esperado; CI falla si alguno cambia:
+`examples/*.json` trae 10 casos con el veredicto esperado; CI falla si alguno cambia:
 
 ```bash
 python -m rules.cli examples/*.json

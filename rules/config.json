@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "checks": {
-    "elegibilidad_geo":  {"enabled": true, "weight": 20, "params": {"inferred_other": 0.15, "unknown": 0.5}},
+    "elegibilidad_geo":  {"enabled": true, "weight": 20, "params": {"inferred_other": 0.0, "unknown": 0.5}},
     "elegibilidad_inst": {"enabled": true, "weight": 15, "params": {"unknown": 0.5}},
     "afinidad":          {"enabled": true, "weight": 25, "params": {"full": 0.30, "zero": 0.03}},
     "monto_esfuerzo":    {"enabled": true, "weight": 10, "params": {"full_usd": 250000, "unknown": 0.4,
@@ -17,6 +17,7 @@
     "SOLO_ONG":                  {"enabled": true, "action": "force", "verdict": "DESCARTAR", "params": {}},
     "FUENTE_NO_VERIFICADA":      {"enabled": true, "action": "cap",   "verdict": "VIGILAR",   "params": {"max_age_days": 14}},
     "REQUIERE_SOCIO_EXTRANJERO": {"enabled": true, "action": "cap",   "verdict": "PREPARAR",  "params": {}},
+    "SIN_FECHA_DE_CIERRE":       {"enabled": true, "action": "cap",   "verdict": "PREPARAR",  "params": {}},
     "CIERRA_EN_MENOS_DE_7_DIAS": {"enabled": true, "action": "warn",  "verdict": null,        "params": {"days": 7}}
   },
   "verdicts": [[75, "APLICAR YA"], [60, "PREPARAR"], [45, "VIGILAR"], [0, "DESCARTAR"]]

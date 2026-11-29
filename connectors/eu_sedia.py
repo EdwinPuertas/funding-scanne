@@ -73,7 +73,7 @@ class EuSedia(Connector):
                 items.append(new_item(
                     source, program=_first(meta, "callIdentifier") or ident, title=title,
                     url=TOPIC.format(id=ident.lower()), type_="grant", status=st, deadline=dl,
-                    cycle=(dl or {}).get("local", "")[:4] or None, source_id=ident, description=desc or title,
+                    cycle=((dl or {}).get("local") or "")[:4] or None, source_id=ident, description=desc or title,
                     eligibility={"countries": ["EU", "ASSOCIATED"], "excluded_countries": [], "institution_types": ["any"],
                                  "stage": [], "confidence": "inferida",
                                  "notes": "Colombia: revisar Anexo General B (países con financiación automática) y si el tema exige consorcio europeo."},

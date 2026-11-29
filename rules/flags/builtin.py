@@ -51,3 +51,9 @@ def socio_extranjero(ctx, p):
 def cierra_pronto(ctx, p):
     d = ctx["days_left"]
     return d is not None and 0 <= d < p.get("days", 7)
+
+
+@FLAGS.register("SIN_FECHA_DE_CIERRE", description="No se pudo leer la fecha de cierre: no puede ser APLICAR YA")
+def sin_fecha(ctx, p):
+    dl = ctx["item"].get("deadline") or {}
+    return not dl.get("rolling") and not dl.get("utc")

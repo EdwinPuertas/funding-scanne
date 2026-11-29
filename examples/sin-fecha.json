@@ -1,0 +1,71 @@
+{
+  "_descripcion": "Muy afín y elegible, pero la fuente no publica fecha de cierre → tope PREPARAR",
+  "ref": "2026-12-01T12:00:00Z",
+  "expected": {
+    "verdict": "PREPARAR",
+    "flags_include": [
+      "SIN_FECHA_DE_CIERRE"
+    ]
+  },
+  "item": {
+    "id": "ejemplo-sin-fecha",
+    "funder": "Fundación Ejemplo",
+    "program": "Programa sin-fecha",
+    "title": null,
+    "cycle": "2027",
+    "type": "grant",
+    "status": "desconocido",
+    "description": "Convocatoria para universidades de América Latina: procesamiento de lenguaje natural, modelos de lenguaje multilingües y computación afectiva aplicados a la educación superior. Natural language processing and AI in education for low-resource languages.",
+    "topics": [],
+    "amount": {
+      "min": null,
+      "max": 150000,
+      "currency": "USD",
+      "usd_min": null,
+      "usd_max": 150000,
+      "cop_min": null,
+      "cop_max": 585000000,
+      "fx_date": "ejemplo",
+      "fx_source": "ejemplo"
+    },
+    "deadline": null,
+    "eligibility": {
+      "countries": [
+        "CO",
+        "LATAM"
+      ],
+      "excluded_countries": [],
+      "institution_types": [
+        "higher_education"
+      ],
+      "stage": [],
+      "confidence": "explicita",
+      "notes": null
+    },
+    "requirements": {
+      "partner": "ninguno",
+      "cofunding": false,
+      "cofunding_pct": null,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    "url": "https://example.org/sin-fecha",
+    "source": {
+      "connector": "ejemplo",
+      "group": "ejemplos",
+      "source_id": "sin-fecha",
+      "fetched_url": null
+    },
+    "verification": {
+      "status": "verificada",
+      "verified_at": "2026-11-30T10:00:00Z",
+      "method": "ejemplo",
+      "http_status": 200
+    },
+    "raw_text": null,
+    "funder_history": null,
+    "llm": null
+  }
+}

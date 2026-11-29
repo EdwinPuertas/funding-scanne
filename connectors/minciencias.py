@@ -66,9 +66,10 @@ class Minciencias(Connector):
             items.append(new_item(
                 source, program=f"Convocatoria {r['number']}".strip() if r["number"] else r["title"][:80],
                 title=r["title"], url=r["href"], type_="convocatoria_publica",
-                status=status_from_deadline(dl) if dl else ("abierta" if r["opened"] and r["opened"] <= today else "desconocido"),
+                status=status_from_deadline(dl) if dl else "desconocido",
                 cycle=str((r["opened"] or today).year), deadline=dl, source_id=r["number"] or r["href"],
-                description=(r["description"] or r["title"]) + (f" · Evidencia de cierre: «{evidence}»" if evidence else ""),
+                description=(r["description"] or r["title"]) + (f" · Evidencia de cierre: «{evidence}»" if evidence else
+                    f" · Sin fecha de cierre legible en la página (revisar términos de referencia). Fragmento: «{htmltext.snippet_around(detail_text, ['cierre', 'cronograma'], 300)}»"),
                 amount=_amount(r["resources"]),
                 eligibility={"countries": ["CO"], "excluded_countries": [], "institution_types": inst, "stage": [],
                              "confidence": "explicita" if inst else "inferida", "notes": None},

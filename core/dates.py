@@ -20,6 +20,7 @@ MONTHS = {m: i + 1 for i, m in enumerate(
      "september", "october", "november", "december"])}
 MONTHS.update({m[:3]: i for m, i in list(MONTHS.items())})
 MONTHS["sept"] = 9
+MONTHS.update({m[:3]: i for m, i in MESES.items()})
 
 
 def now_utc() -> datetime:
@@ -91,6 +92,12 @@ def parse_date_text(s: str) -> date | None:
     m = re.search(r"(\d{1,2})(?:st|nd|rd|th)?\s+([a-z]{3,10})\.?,?\s+(\d{4})", s)
     if m and _month(m.group(2)):
         return _safe(int(m.group(3)), _month(m.group(2)), int(m.group(1)))
+    m = re.search(r"([a-záéíóú]{3,10})\s+(\d{1,2})\s+de\s+(\d{4})", s)
+    if m and _month(m.group(1)):
+        return _safe(int(m.group(3)), _month(m.group(1)), int(m.group(2)))
+    m = re.search(r"(\d{1,2})[-/ ]([a-z]{3})[a-z]*\.?[-/ ](\d{4})", s)
+    if m and _month(m.group(2)):
+        return _safe(int(m.group(3)), _month(m.group(2)), int(m.group(1)))
     m = re.search(r"(\d{4})-(\d{2})-(\d{2})", s)
     if m:
         return _safe(int(m.group(1)), int(m.group(2)), int(m.group(3)))
@@ -112,7 +119,7 @@ def _safe(y, mo, d):
 
 
 DEADLINE_CUES = re.compile(
-    r"(fecha\s+(de\s+)?cierre|cierre\s+de\s+(la\s+)?convocatoria|cierra|cierre|fecha\s+l[ií]mite|"
+    r"(radicaci[oó]n\s+de\s+(los\s+)?proyectos|cierre\s+de\s+(la\s+)?(recepci[oó]n|inscripci[oó]n|postulaci[oó]n)|fecha\s+(de\s+)?cierre|cierre\s+de\s+(la\s+)?convocatoria|cierra|cierre|fecha\s+l[ií]mite|"
     r"hasta\s+el|deadline|closes?|closing\s+date|due\s+date|applications?\s+due|submit\s+by)", re.I)
 ROLLING_CUES = re.compile(
     r"(rolling basis|on a rolling|accepted year[- ]round|open year[- ]round|ongoing|"

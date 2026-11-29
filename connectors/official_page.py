@@ -47,7 +47,7 @@ class OfficialPage(Connector):
         return [new_item(
             source, program=source["program"], title=parsed["title"] or source["program"], url=url,
             type_=source.get("type"), status=status_from_deadline(dl), deadline=dl,
-            cycle=(dl or {}).get("local", "")[:4] or None, source_id=source["id"],
+            cycle=((dl or {}).get("local") or "")[:4] or None, source_id=source["id"],
             description=desc, verified=verified, method="pagina_oficial", http_status=http_status,
             raw_text=text,
         )]

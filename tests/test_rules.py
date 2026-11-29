@@ -12,7 +12,7 @@ class TestRules(unittest.TestCase):
 
     def test_examples_match_expected_verdict(self):
         paths = sorted(glob.glob("examples/*.json"))
-        self.assertGreaterEqual(len(paths), 8)
+        self.assertGreaterEqual(len(paths), 10)
         for p in paths:
             r = run(p)
             self.assertTrue(r["matches_expected"], f"{p}: {r['verdict']} {r['flags']} esperado {r['expected']}")

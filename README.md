@@ -25,7 +25,7 @@ Cada oportunidad recibe un **puntaje de 0 a 100** y un **veredicto**: **APLICAR 
   Entrenar (train.yml): marks.json → pesos de afinidad, con quality gate
 ```
 
-- **Reglas transparentes** (`rules/config.json`): 8 chequeos con peso y 6 banderas. Ver [docs/reglas.md](docs/reglas.md).
+- **Reglas transparentes** (`rules/config.json`): 8 chequeos con peso y 7 banderas. Ver [docs/reglas.md](docs/reglas.md).
 - **Plugins**: un chequeo, una bandera o una fuente nueva = un archivo + una línea de configuración. Ver [docs/plugins.md](docs/plugins.md).
 - **Fuentes**: qué es cada una y qué limitaciones tiene en [docs/fuentes.md](docs/fuentes.md).
 - **Fechas**: el cierre se guarda con su zona horaria original y se muestra en Colombia (UTC-5) y en GMT. 23:59 en Colombia = 04:59 GMT del día siguiente.
@@ -69,7 +69,7 @@ config/      profile.json, sources.json, source_status.json, funder_history.json
 schema/      opportunity.schema.json
 site/        panel (index.html) y data/
 api/         feedback.js (marcas y seguimiento → commit en el repo)
-examples/    9 oportunidades de ejemplo con el veredicto esperado
+examples/    10 oportunidades de ejemplo con el veredicto esperado
 tests/       pruebas sin red (respuestas grabadas)
 ```
 

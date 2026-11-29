@@ -123,7 +123,7 @@
 <script>
 const S = { items: [], status: null, runs: [], marks: [], apps: [], weekly: "", sort: null, calMonth: null, apiOk: false };
 const VERDICTS = ["APLICAR YA", "PREPARAR", "VIGILAR", "DESCARTAR"];
-const FLAG_CLASS = { NO_ELEGIBLE: "bad", CONVOCATORIA_CERRADA: "bad", SOLO_ONG: "bad", FUENTE_NO_VERIFICADA: "warn", REQUIERE_SOCIO_EXTRANJERO: "warn", CIERRA_EN_MENOS_DE_7_DIAS: "warn" };
+const FLAG_CLASS = { NO_ELEGIBLE: "bad", CONVOCATORIA_CERRADA: "bad", SOLO_ONG: "bad", FUENTE_NO_VERIFICADA: "warn", REQUIERE_SOCIO_EXTRANJERO: "warn", CIERRA_EN_MENOS_DE_7_DIAS: "warn", SIN_FECHA_DE_CIERRE: "warn" };
 const TYPES = { grant: "Grant", premio: "Premio", beca: "Beca", creditos_nube: "Créditos de nube", fondo_semilla: "Fondo semilla", convocatoria_publica: "Convocatoria pública", otro: "Otro" };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
