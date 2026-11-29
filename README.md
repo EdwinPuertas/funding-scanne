@@ -33,10 +33,10 @@ Cada oportunidad recibe un **puntaje de 0 a 100** y un **veredicto**: **APLICAR 
 
 ## Puesta en marcha
 
-1. **Vercel**: Add New → Project → Import `EdwinPuertas/ai-funding-scanner`. Framework Preset: **Other**. `vercel.json` ya fija `site/` como salida y publica la función `api/feedback.js`.
+1. **Vercel**: Add New → Project → Import `EdwinPuertas/funding-scanne`. Framework Preset: **Other**. `vercel.json` ya fija `site/` como salida y publica la función `api/feedback.js`.
 2. **Vercel → Settings → Environment Variables** (para guardar marcas desde el panel):
    - `GITHUB_TOKEN`: token *fine-grained* con **Contents: Read and write** solo sobre este repositorio.
-   - `GITHUB_REPO`: `EdwinPuertas/ai-funding-scanner`
+   - `GITHUB_REPO`: `EdwinPuertas/funding-scanne`
    - `PANEL_TOKEN`: una clave que inventas; el panel te la pide la primera vez que marcas algo.
 3. **GitHub → Settings → Secrets and variables → Actions** (opcional):
    - Secreto `ANTHROPIC_API_KEY` para el agente LLM.

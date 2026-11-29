@@ -2,7 +2,7 @@
 //
 // Función de Vercel (Node 18+). Variables de entorno en Vercel → Settings → Environment Variables:
 //   GITHUB_TOKEN  token fine-grained con permiso Contents: Read and write SOLO sobre este repo
-//   GITHUB_REPO   EdwinPuertas/ai-funding-scanner
+//   GITHUB_REPO   EdwinPuertas/funding-scanne
 //   PANEL_TOKEN   clave que escribes en el panel para poder guardar
 //
 // GET  /api/feedback          → {marks, applications} leídos del repo (lo más reciente)

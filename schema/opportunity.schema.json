@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/EdwinPuertas/ai-funding-scanner/schema/opportunity.schema.json",
+  "$id": "https://github.com/EdwinPuertas/funding-scanne/schema/opportunity.schema.json",
   "title": "Oportunidad de financiación",
   "type": "object",
   "required": ["id", "funder", "program", "type", "status", "url", "source", "verification"],

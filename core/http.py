@@ -21,7 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE_DIR = os.environ.get("HTTP_CACHE_DIR", os.path.join(ROOT, ".cache", "http"))
 USER_AGENT = os.environ.get(
     "SCANNER_UA",
-    "ai-funding-scanner/0.1 (+https://github.com/EdwinPuertas/ai-funding-scanner; investigación académica UTB)")
+    "ai-funding-scanner/0.1 (+https://github.com/EdwinPuertas/funding-scanne; investigación académica UTB)")
 MIN_INTERVAL = float(os.environ.get("HTTP_MIN_INTERVAL", "3"))   # segundos entre pedidos al mismo host
 DEFAULT_TTL = int(os.environ.get("HTTP_CACHE_TTL", str(20 * 3600)))
 
