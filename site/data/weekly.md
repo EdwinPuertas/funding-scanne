@@ -1,19 +1,18 @@
-## Oportunidades de financiación IA · 2026-11-29
+## Oportunidades de financiación IA · 2026-11-30
 
-**295** oportunidades · APLICAR YA **0** · PREPARAR **8** · VIGILAR 61 · DESCARTAR 226 · duplicados quitados 91
+**296** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 51 · DESCARTAR 238 · duplicados quitados 93
 
 ### Para actuar
 
 | Veredicto | Puntaje | Oportunidad | Cierre (Colombia) | Monto | Banderas |
 |---|---|---|---|---|---|
-| PREPARAR | 80 | [Minciencias – Convocatoria 1](https://minciencias.gov.co/node/9572) | sin fecha | USD 30,492,182 | SIN_FECHA_DE_CIERRE |
-| PREPARAR | 79 | [SGR – Asignación CTeI – Convocatoria 56](https://minciencias.gov.co/node/9577) | sin fecha | USD 195,821,355 | SIN_FECHA_DE_CIERRE |
-| PREPARAR | 69 | [Minciencias – Convocatoria 54](https://minciencias.gov.co/node/9582) | sin fecha | — | SIN_FECHA_DE_CIERRE |
-| PREPARAR | 67 | [Minciencias – Convocatoria 53](https://minciencias.gov.co/node/9573) | sin fecha | USD 7,859,372 | SIN_FECHA_DE_CIERRE |
-| PREPARAR | 67 | [SGR – Asignación CTeI – Convocatoria 55](https://minciencias.gov.co/node/9581) | sin fecha | — | SIN_FECHA_DE_CIERRE |
 | PREPARAR | 66 | [NVIDIA – Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) | sin fecha | — | SIN_FECHA_DE_CIERRE |
+| PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-JMO-2027-OFET-LEARNING-EU](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu) | 2027-02-03 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
+| PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2026-EUED](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-eued) | 2027-02-18 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 64 | [IDRC (Canadá) – Funding opportunities](https://idrc-crdi.ca/en/funding) | 2026-11-30 23:59 (COT, UTC-5) | — | CIERRA_EN_MENOS_DE_7_DIAS |
 | PREPARAR | 62 | [Amazon Web Services – Cloud Credit for Research](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/) | permanente | — | — |
+| PREPARAR | 60 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-CBHE](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-3) | 2027-02-09 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
+| PREPARAR | 60 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-CB-VET](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cb-vet-wb) | 2027-05-12 10:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 
 ### Cierran en los próximos 14 días
 
@@ -26,7 +25,7 @@
 |---|---|---|---|---|
 | grants_gov | apis | ok | 175 |  |
 | grants_gov_rss | apis | omitida | 0 | no respondió en 'Probar fuentes': robots.txt no lo permite |
-| eu_sedia | apis | ok | 195 |  |
+| eu_sedia | apis | ok | 198 |  |
 | nsf_awards | apis | ok | 1 |  |
 | cordis | apis | ok | 1 |  |
 | minciencias | colombia | ok | 3 |  |
@@ -48,6 +47,6 @@
 | fbbva | fundaciones | ok | 1 |  |
 | caf | fundaciones | omitida | 0 | no respondió en 'Probar fuentes': robots.txt no lo permite |
 | idb_lab | fundaciones | omitida | 0 | no respondió en 'Probar fuentes': HTTP 403 en https://bidlab.org/es |
-| llm_extractor | consolidar | omitida | 0 | sin ANTHROPIC_API_KEY: se usan solo datos de la fuente |
+| llm_extractor | consolidar | parcial | 19 | 19 ítems enriquecidos con claude-haiku-5-5, 21 fallaron |
 
 ⚠️ 7 fuentes con problemas.

@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-11-29T22:53:44Z",
- "seconds": 0.6,
+ "generated_at": "2026-11-30T00:46:17Z",
+ "seconds": 1.0,
  "rules_version": "0.2.0",
  "kpis": {
-  "total": 295,
-  "duplicates_removed": 91,
+  "total": 296,
+  "duplicates_removed": 93,
   "carried_over": 0,
   "APLICAR YA": 0,
-  "PREPARAR": 8,
-  "VIGILAR": 61,
-  "DESCARTAR": 226
+  "PREPARAR": 7,
+  "VIGILAR": 51,
+  "DESCARTAR": 238
  },
  "fx": {
   "source": "open.er-api.com",
-  "date": "Sun, 29 Nov 2026 00:02:31 +0000",
-  "COP": 3574.686737,
-  "EUR": 0.913638
+  "date": "Mon, 30 Nov 2026 00:02:32 +0000",
+  "COP": 3520.449769,
+  "EUR": 0.914315
  },
  "llm": {
-  "enabled": false,
-  "model": null
+  "enabled": true,
+  "model": "claude-haiku-5-5"
  },
  "agents": [
   {
@@ -30,7 +30,7 @@
    "status": "ok",
    "records": 175,
    "invalid": 0,
-   "seconds": 0.03,
+   "seconds": 0.16,
    "detail": ""
   },
   {
@@ -50,9 +50,9 @@
    "connector": "eu_sedia",
    "role": "items",
    "status": "ok",
-   "records": 195,
+   "records": 198,
    "invalid": 0,
-   "seconds": 13.21,
+   "seconds": 12.72,
    "detail": ""
   },
   {
@@ -85,7 +85,7 @@
    "status": "ok",
    "records": 3,
    "invalid": 0,
-   "seconds": 0.56,
+   "seconds": 0.47,
    "detail": ""
   },
   {
@@ -96,7 +96,7 @@
    "status": "ok",
    "records": 2,
    "invalid": 0,
-   "seconds": 0.6,
+   "seconds": 0.46,
    "detail": ""
   },
   {
@@ -118,7 +118,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.27,
+   "seconds": 0.23,
    "detail": ""
   },
   {
@@ -129,7 +129,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.24,
+   "seconds": 0.2,
    "detail": ""
   },
   {
@@ -151,7 +151,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.16,
+   "seconds": 0.24,
    "detail": ""
   },
   {
@@ -162,7 +162,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.82,
+   "seconds": 0.83,
    "detail": ""
   },
   {
@@ -173,7 +173,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.14,
+   "seconds": 0.23,
    "detail": ""
   },
   {
@@ -184,7 +184,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.19,
+   "seconds": 0.33,
    "detail": ""
   },
   {
@@ -217,7 +217,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.26,
+   "seconds": 0.46,
    "detail": ""
   },
   {
@@ -228,7 +228,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.14,
+   "seconds": 0.32,
    "detail": ""
   },
   {
@@ -239,7 +239,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.35,
+   "seconds": 0.27,
    "detail": ""
   },
   {
@@ -250,7 +250,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.73,
+   "seconds": 0.74,
    "detail": ""
   },
   {
@@ -261,7 +261,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.31,
+   "seconds": 0.1,
    "detail": ""
   },
   {
@@ -291,11 +291,11 @@
    "group": "consolidar",
    "connector": "anthropic",
    "role": "enriquecer",
-   "status": "omitida",
-   "records": 0,
-   "invalid": 0,
-   "seconds": 0.0,
-   "detail": "sin ANTHROPIC_API_KEY: se usan solo datos de la fuente"
+   "status": "parcial",
+   "records": 19,
+   "invalid": 21,
+   "seconds": 0.5,
+   "detail": "19 ítems enriquecidos con claude-haiku-5-5, 21 fallaron"
   }
  ],
  "alerts": [
@@ -338,6 +338,26 @@
    "level": "info",
    "source": "idrc-canada-d13d856f6c",
    "message": "Cierra pronto: IDRC (Canadá) – Funding opportunities (2026-11-30 23:59 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
+   "source": "comision-europea-funding-e874610454",
+   "message": "Cierra pronto: Comisión Europea – Funding & Tenders – DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION (2026-12-02 11:00 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
+   "source": "comision-europea-funding-8f7dc1f6b9",
+   "message": "Cierra pronto: Comisión Europea – Funding & Tenders – DIGITAL-JU-CHIPS-2026-AI1-SG (2026-12-01 11:00 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
+   "source": "comision-europea-funding-87c8778009",
+   "message": "Cierra pronto: Comisión Europea – Funding & Tenders – DIGITAL-JU-CHIPS-2026-AI-GFP (2026-12-01 11:00 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
+   "source": "comision-europea-funding-5fd07322db",
+   "message": "Cierra pronto: Comisión Europea – Funding & Tenders – HORIZON-CL5-2026-11 (2026-12-01 11:00 (COT, UTC-5))"
   },
   {
    "level": "info",
