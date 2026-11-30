@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T00:46:17Z",
+ "generated_at": "2026-11-30T01:50:00Z",
  "items": [
   {
    "id": "nvidia-93f327bf93",
@@ -36,9 +36,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:45Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "pagina_oficial",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Santa Clara",
+    "country": "US",
+    "lat": 37.3541,
+    "lng": -121.9552
    },
    "funder_history": null,
    "evaluation": {
@@ -167,9 +173,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:03Z",
+    "verified_at": "2026-11-30T01:49:43Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -299,9 +311,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:03Z",
+    "verified_at": "2026-11-30T01:49:43Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -421,9 +439,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:46Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "pagina_oficial",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Ottawa",
+    "country": "CA",
+    "lat": 45.4215,
+    "lng": -75.6972
    },
    "funder_history": {
     "score": 0.9,
@@ -498,7 +522,7 @@
      "nlp": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 1.2,
+    "days_left": 1.1,
     "rules_version": "0.2.0"
    }
   },
@@ -545,9 +569,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:45Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "pagina_oficial",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.6062,
+    "lng": -122.3321
    },
    "funder_history": null,
    "evaluation": {
@@ -673,9 +703,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:03Z",
+    "verified_at": "2026-11-30T01:49:43Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -806,9 +842,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:03Z",
+    "verified_at": "2026-11-30T01:49:43Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -881,7 +923,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 163.6,
+    "days_left": 163.5,
     "rules_version": "0.2.0"
    }
   },
@@ -920,9 +962,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:45Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "pagina_oficial",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Mountain View",
+    "country": "US",
+    "lat": 37.3861,
+    "lng": -122.0839
    },
    "funder_history": null,
    "evaluation": {
@@ -1030,9 +1078,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:46Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "pagina_oficial",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Londres",
+    "country": "GB",
+    "lat": 51.5072,
+    "lng": -0.1276
    },
    "funder_history": null,
    "evaluation": {
@@ -1154,9 +1208,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -1226,7 +1286,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 47.2,
+    "days_left": 47.1,
     "rules_version": "0.2.0"
    }
   },
@@ -1280,9 +1340,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -1352,7 +1418,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 52.2,
+    "days_left": 52.1,
     "rules_version": "0.2.0"
    }
   },
@@ -1406,9 +1472,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -1535,9 +1607,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -1641,12 +1719,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:46Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Santander",
+    "country": "ES",
+    "lat": 43.4623,
+    "lng": -3.8099
    },
    "funder_history": null,
    "evaluation": {
@@ -1771,9 +1855,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -1848,139 +1938,6 @@
    }
   },
   {
-   "id": "comision-europea-funding-f6cf836ecd",
-   "funder": "Comisión Europea – Funding & Tenders",
-   "program": "HORIZON-CL2-2027-01",
-   "title": "The effective use of artificial intelligence in learning environments in pre-primary and primary education",
-   "cycle": "2027",
-   "type": "grant",
-   "status": "proxima",
-   "description": "The effective use of artificial intelligence in learning environments in pre-primary and primary education <p class=\"topicdescriptionkind\">Expected Outcome:</p><p>Projects should contribute to all of the following expected outcomes:</p><ul level=\"0\"><li>Provide policymakers and educators and parents with a solid understanding of the potential benefits, opportunities and challenges stemming from the use of artificial intelligence tools in learning environments in pre-primary and primary education, including with regard to their ethical dimension.</li><li>Generate rigorous, policy-relevant evidence on the impact of use of artificial intelligence tools in learning environments on educational performance and youth well-being.</li><li>Develop actionable advice to educators about how they can make an effective use of artificial intelligence tools in their work, including for the assessment of learning outcomes. </li> </ul><p class=\"topicdescriptionkind\">Scope:</p><p>The use of artificial intelligence (AI) in learning environments in pre-primary and primary education is rapidly growing. However, there is limited evidence on how AI can challenge and improve learning outcomes, enhance the teaching techniques and support the teaching profession and how automating administrative tasks helps teachers focus on pedagogy and teaching challenges. Most existing research is from extra-EU contexts, which significantly limits the transferability of findings to EU education and training systems a",
-   "topics": [
-    "ia_educacion",
-    "ia_general"
-   ],
-   "amount": null,
-   "deadline": {
-    "local": "2027-09-23T17:00",
-    "tz": "Europe/Brussels",
-    "utc": "2027-09-23T15:00:00Z",
-    "colombia": "2027-09-23 10:00 (COT, UTC-5)",
-    "gmt": "2027-09-23 15:00 GMT",
-    "time_assumed": true,
-    "rolling": false
-   },
-   "eligibility": {
-    "countries": [
-     "EU",
-     "ASSOCIATED"
-    ],
-    "excluded_countries": [],
-    "institution_types": [
-     "any"
-    ],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Colombia: revisar Anexo General B (países con financiación automática) y si el tema exige consorcio europeo."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-transfo-05",
-   "source": {
-    "connector": "eu_sedia",
-    "cfg_id": "eu_sedia",
-    "group": "apis",
-    "source_id": "HORIZON-CL2-2027-01-TRANSFO-05",
-    "fetched_url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "funder_history": {
-    "score": 0.3,
-    "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia"
-   },
-   "evaluation": {
-    "id": "comision-europea-funding-f6cf836ecd",
-    "score": 56,
-    "verdict": "VIGILAR",
-    "flags": [
-     "REQUIERE_SOCIO_EXTRANJERO"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo ASSOCIATED, EU (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 15.0,
-      "max": 15.0,
-      "detail": "admite any"
-     },
-     {
-      "check": "afinidad",
-      "points": 19.7,
-      "max": 25.0,
-      "detail": "afinidad 0.24 · ia_general 0.36, ia_educacion 0.31"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 7.0,
-      "max": 10.0,
-      "detail": "cierra en 298 días: vigilar"
-     },
-     {
-      "check": "historial_latam",
-      "points": 3.0,
-      "max": 10.0,
-      "detail": "CORDIS: 0 proyectos de IA con participación de Colombia"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.2429,
-    "topic_sims": {
-     "ia_general": 0.361,
-     "ia_educacion": 0.3069,
-     "nlp": 0.0,
-     "computacion_afectiva": 0.0,
-     "lenguaje_entre_culturas": 0.0,
-     "ia_industria": 0.0
-    },
-    "days_left": 297.6,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
    "id": "ed-ee-uu-0ee00a7b69",
    "funder": "ED (EE. UU.)",
    "program": "ED-GRANTS-101526-001",
@@ -2030,9 +1987,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -2102,7 +2065,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 12.2,
+    "days_left": 12.1,
     "rules_version": "0.2.0"
    }
   },
@@ -2161,9 +2124,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -2241,138 +2210,6 @@
    }
   },
   {
-   "id": "comision-europea-funding-80e742f15e",
-   "funder": "Comisión Europea – Funding & Tenders",
-   "program": "HORIZON-NATURE-2027-02",
-   "title": "Cost-effective biodiversity monitoring for EU policies",
-   "cycle": "2027",
-   "type": "grant",
-   "status": "abierta",
-   "description": "Cost-effective biodiversity monitoring for EU policies <p class=\"topicdescriptionkind\">Expected Outcome:</p><p>Proposals are expected to contribute to <strong>all</strong> the following expected outcomes:</p><ul level=\"0\"><li>more precise and more efficient biodiversity monitoring schemes, building on advanced technologies and more abundant data, are available;</li><li>policymakers and relevant competent authorities have more efficient and user-friendly tools at their disposal to implement and evaluate results of the EU environmental legislation, leading to simplification of policy implementation and better protection and restoration of ecosystems. </li> </ul><p class=\"topicdescriptionkind\">Scope:</p><p>The implementation of the EU environmental legislation, in particular the Nature Restoration Regulation (NRR), the Soil Monitoring Law (SML) and the EU Water Framework Directive (WFD), requires precise monitoring of biodiversity to ensure that objectives are met. For instance, under the NRR, Member States are required to monitor annually the abundance and diversity of pollinator species using a specific monitoring method. Under the WFD implementation, the determination of ecological status of freshwater ecosystems is based on biodiversity monitoring. Under the SML, Member States have to monitor mandatorily the diversity of fungi and bacteria in soil through DNA metabarcoding, and optionally of archaea, protists and other relevant soil organisms. Data from these monitoring sche",
-   "topics": [
-    "lenguaje_entre_culturas"
-   ],
-   "amount": null,
-   "deadline": {
-    "local": "2027-01-14T17:00",
-    "tz": "Europe/Brussels",
-    "utc": "2027-01-14T16:00:00Z",
-    "colombia": "2027-01-14 11:00 (COT, UTC-5)",
-    "gmt": "2027-01-14 16:00 GMT",
-    "time_assumed": true,
-    "rolling": false
-   },
-   "eligibility": {
-    "countries": [
-     "EU",
-     "ASSOCIATED"
-    ],
-    "excluded_countries": [],
-    "institution_types": [
-     "any"
-    ],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Colombia: revisar Anexo General B (países con financiación automática) y si el tema exige consorcio europeo."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-02-05",
-   "source": {
-    "connector": "eu_sedia",
-    "cfg_id": "eu_sedia",
-    "group": "apis",
-    "source_id": "HORIZON-NATURE-2027-02-05",
-    "fetched_url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "funder_history": {
-    "score": 0.3,
-    "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia"
-   },
-   "evaluation": {
-    "id": "comision-europea-funding-80e742f15e",
-    "score": 54,
-    "verdict": "VIGILAR",
-    "flags": [
-     "REQUIERE_SOCIO_EXTRANJERO"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo ASSOCIATED, EU (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 15.0,
-      "max": 15.0,
-      "detail": "admite any"
-     },
-     {
-      "check": "afinidad",
-      "points": 15.2,
-      "max": 25.0,
-      "detail": "afinidad 0.19 · lenguaje_entre_culturas 0.26, nlp 0.00"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 10.0,
-      "max": 10.0,
-      "detail": "cierra en 46 días: tiempo suficiente"
-     },
-     {
-      "check": "historial_latam",
-      "points": 3.0,
-      "max": 10.0,
-      "detail": "CORDIS: 0 proyectos de IA con participación de Colombia"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.1942,
-    "topic_sims": {
-     "lenguaje_entre_culturas": 0.2577,
-     "nlp": 0.0,
-     "computacion_afectiva": 0.0,
-     "ia_educacion": 0.0,
-     "ia_industria": 0.0,
-     "ia_general": 0.0
-    },
-    "days_left": 45.6,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
    "id": "comision-europea-funding-d9b061846e",
    "funder": "Comisión Europea – Funding & Tenders",
    "program": "HORIZON-CL2-2025-03-HERITAGE-01",
@@ -2425,9 +2262,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -2558,9 +2401,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -2633,7 +2482,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 212.6,
+    "days_left": 212.5,
     "rules_version": "0.2.0"
    }
   },
@@ -2691,9 +2540,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -2766,7 +2621,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 289.6,
+    "days_left": 289.5,
     "rules_version": "0.2.0"
    }
   },
@@ -2824,9 +2679,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -2956,9 +2817,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -3077,9 +2944,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -3209,9 +3082,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -3343,9 +3222,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -3448,12 +3333,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:46Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.4168,
+    "lng": -3.7038
    },
    "funder_history": null,
    "evaluation": {
@@ -3577,9 +3468,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -3708,9 +3605,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -3788,140 +3691,6 @@
    }
   },
   {
-   "id": "comision-europea-funding-dc8ce2ded4",
-   "funder": "Comisión Europea – Funding & Tenders",
-   "program": "HORIZON-RAISE-2027-01",
-   "title": "Developing a model for a Data Lab for Science linking with EOSC and RAISE (RAISE pilot) (CSA)",
-   "cycle": "2027",
-   "type": "grant",
-   "status": "abierta",
-   "description": "Developing a model for a Data Lab for Science linking with EOSC and RAISE (RAISE pilot) (CSA) <p class=\"topicdescriptionkind\">Expected Outcome:</p><p>Project are expected to contribute to the following outcomes: </p><ul level=\"0\"><li>a sustainable operational model and reference blueprint for a Data Lab for Science linking with the European Open Science Cloud (EOSC) and the Resource for AI Science in Europe (RAISE), enabling researchers to accelerate the uptake of AI in Science; </li><li>easier access for researchers to large amounts of AI-ready research data, and to associated high-quality data services to seamlessly develop and train AI models for science; and </li><li>better alignment, interoperability and scaling across countries and disciplines of AI workflows and related services such as data pooling, anonymisation, curation, or synthetic data generation.</li> </ul><p class=\"topicdescriptionkind\">Scope:</p><p>Data Labs are introduced in the Data Union Strategy as a connector between AI factories and the Common European Data Spaces, providing specialised services to enable turning data into useable resources for AI training and the development of AI applications such as data pooling, curation, pseudonymisation, and synthetic data generation. </p><p>A significant number of tools and services within the scope of the Data Lab concept have been developed by research infrastructures and scientific service providers, notably organisations that operate or contribute resources t",
-   "topics": [
-    "ia_educacion",
-    "ia_general",
-    "nlp"
-   ],
-   "amount": null,
-   "deadline": {
-    "local": "2027-02-02T17:00",
-    "tz": "Europe/Brussels",
-    "utc": "2027-02-02T16:00:00Z",
-    "colombia": "2027-02-02 11:00 (COT, UTC-5)",
-    "gmt": "2027-02-02 16:00 GMT",
-    "time_assumed": true,
-    "rolling": false
-   },
-   "eligibility": {
-    "countries": [
-     "EU",
-     "ASSOCIATED"
-    ],
-    "excluded_countries": [],
-    "institution_types": [
-     "any"
-    ],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Colombia: revisar Anexo General B (países con financiación automática) y si el tema exige consorcio europeo."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-raise-2027-01-04",
-   "source": {
-    "connector": "eu_sedia",
-    "cfg_id": "eu_sedia",
-    "group": "apis",
-    "source_id": "HORIZON-RAISE-2027-01-04",
-    "fetched_url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "funder_history": {
-    "score": 0.3,
-    "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia"
-   },
-   "evaluation": {
-    "id": "comision-europea-funding-dc8ce2ded4",
-    "score": 51,
-    "verdict": "VIGILAR",
-    "flags": [
-     "REQUIERE_SOCIO_EXTRANJERO"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo ASSOCIATED, EU (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 15.0,
-      "max": 15.0,
-      "detail": "admite any"
-     },
-     {
-      "check": "afinidad",
-      "points": 12.3,
-      "max": 25.0,
-      "detail": "afinidad 0.16 · nlp 0.20, ia_general 0.19"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 10.0,
-      "max": 10.0,
-      "detail": "cierra en 65 días: tiempo suficiente"
-     },
-     {
-      "check": "historial_latam",
-      "points": 3.0,
-      "max": 10.0,
-      "detail": "CORDIS: 0 proyectos de IA con participación de Colombia"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.163,
-    "topic_sims": {
-     "nlp": 0.199,
-     "ia_general": 0.1897,
-     "ia_educacion": 0.1302,
-     "computacion_afectiva": 0.0,
-     "lenguaje_entre_culturas": 0.0,
-     "ia_industria": 0.0
-    },
-    "days_left": 64.6,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
    "id": "schmidt-sciences-4c9858fc2a",
    "funder": "Schmidt Sciences",
    "program": "AI2050",
@@ -3949,12 +3718,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:46Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Nueva York",
+    "country": "US",
+    "lat": 40.7128,
+    "lng": -74.006
    },
    "funder_history": null,
    "evaluation": {
@@ -4083,9 +3858,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -4158,7 +3939,7 @@
      "computacion_afectiva": 0.0601,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 295.6,
+    "days_left": 295.5,
     "rules_version": "0.2.0"
    }
   },
@@ -4218,9 +3999,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:03Z",
+    "verified_at": "2026-11-30T01:49:43Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -4293,7 +4080,7 @@
      "nlp": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 219.6,
+    "days_left": 219.5,
     "rules_version": "0.2.0"
    }
   },
@@ -4347,9 +4134,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -4419,7 +4212,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 67.2,
+    "days_left": 67.1,
     "rules_version": "0.2.0"
    }
   },
@@ -4473,9 +4266,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -4545,7 +4344,147 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 74.2,
+    "days_left": 74.1,
+    "rules_version": "0.2.0"
+   }
+  },
+  {
+   "id": "comision-europea-funding-b36fed633a",
+   "funder": "Comisión Europea – Funding & Tenders",
+   "program": "HORIZON-CL2-2027-01",
+   "title": "Addressing the impact of artificial intelligence, cyberviolence, and deepfakes on equality, democracy and inclusive societies",
+   "cycle": "2027",
+   "type": "grant",
+   "status": "proxima",
+   "description": "Addressing the impact of artificial intelligence, cyberviolence, and deepfakes on equality, democracy and inclusive societies <p class=\"topicdescriptionkind\">Expected Outcome:</p><p>Projects should contribute to all of the following expected outcomes:</p><ul level=\"0\"><li>Enhanced understanding of the impact of AI-driven technologies, including AI-generated deepfakes and automated content generation on equality, political participation, democratic processes, public trust, and social cohesion, with evidence-based insights into their role in mitigating or exacerbating disparities.</li><li>Uptake of evidence-based policy frameworks for responsible, trustworthy, and transparent AI governance, integrating ethical, legal, and societal considerations to safeguard fundamental rights, mitigate risks of disinformation, and ensure fair and safe AI deployment, in line with the obligations set out in the EU Regulation on artificial intelligence<sup>[1]</sup>.</li><li>Increased public awareness and media literacy to empower citizens to identify and critically assess disinformation, use of deepfakes for malicious purpose, and online harm, alongside the uptake of evidence-based tools for preventing, detecting, and mitigating these harms. </li><li>Strengthened capacity of academic institutions to conduct societally relevant AI research and drive the development of trustworthy, ethical AI models, enabled by increased academia-industry collaboration and better access to e.g., computing infrastr",
+   "topics": [
+    "ia_educacion",
+    "ia_general",
+    "nlp"
+   ],
+   "amount": null,
+   "deadline": {
+    "local": "2027-09-23T17:00",
+    "tz": "Europe/Brussels",
+    "utc": "2027-09-23T15:00:00Z",
+    "colombia": "2027-09-23 10:00 (COT, UTC-5)",
+    "gmt": "2027-09-23 15:00 GMT",
+    "time_assumed": true,
+    "rolling": false
+   },
+   "eligibility": {
+    "countries": [
+     "EU",
+     "ASSOCIATED"
+    ],
+    "excluded_countries": [],
+    "institution_types": [
+     "any"
+    ],
+    "stage": [],
+    "confidence": "inferida",
+    "notes": "Colombia: revisar Anexo General B (países con financiación automática) y si el tema exige consorcio europeo."
+   },
+   "requirements": {
+    "partner": "extranjero",
+    "cofunding": null,
+    "cofunding_pct": null,
+    "languages": [
+     "en"
+    ]
+   },
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-democracy-04",
+   "source": {
+    "connector": "eu_sedia",
+    "cfg_id": "eu_sedia",
+    "group": "apis",
+    "source_id": "HORIZON-CL2-2027-01-DEMOCRACY-04",
+    "fetched_url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
+   },
+   "verification": {
+    "status": "verificada",
+    "verified_at": "2026-11-30T01:49:34Z",
+    "method": "api",
+    "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "funder_history": {
+    "score": 0.3,
+    "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia"
+   },
+   "evaluation": {
+    "id": "comision-europea-funding-b36fed633a",
+    "score": 49,
+    "verdict": "VIGILAR",
+    "flags": [
+     "REQUIERE_SOCIO_EXTRANJERO"
+    ],
+    "warnings": [],
+    "checks": [
+     {
+      "check": "elegibilidad_geo",
+      "points": 0.0,
+      "max": 20.0,
+      "detail": "probablemente solo ASSOCIATED, EU (inferido)"
+     },
+     {
+      "check": "elegibilidad_inst",
+      "points": 15.0,
+      "max": 15.0,
+      "detail": "admite any"
+     },
+     {
+      "check": "afinidad",
+      "points": 13.0,
+      "max": 25.0,
+      "detail": "afinidad 0.17 · ia_general 0.34, ia_educacion 0.13"
+     },
+     {
+      "check": "monto_esfuerzo",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "monto no publicado"
+     },
+     {
+      "check": "tiempo_cierre",
+      "points": 7.0,
+      "max": 10.0,
+      "detail": "cierra en 298 días: vigilar"
+     },
+     {
+      "check": "historial_latam",
+      "points": 3.0,
+      "max": 10.0,
+      "detail": "CORDIS: 0 proyectos de IA con participación de Colombia"
+     },
+     {
+      "check": "idioma",
+      "points": 5.0,
+      "max": 5.0,
+      "detail": "idiomas: en"
+     },
+     {
+      "check": "socio",
+      "points": 2.0,
+      "max": 5.0,
+      "detail": "socio: extranjero"
+     }
+    ],
+    "affinity": 0.1701,
+    "topic_sims": {
+     "ia_general": 0.3364,
+     "ia_educacion": 0.1314,
+     "nlp": 0.083,
+     "computacion_afectiva": 0.0666,
+     "ia_industria": 0.0545,
+     "lenguaje_entre_culturas": 0.0
+    },
+    "days_left": 297.5,
     "rules_version": "0.2.0"
    }
   },
@@ -4604,9 +4543,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -4679,7 +4624,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 162.6,
+    "days_left": 162.5,
     "rules_version": "0.2.0"
    }
   },
@@ -4738,9 +4683,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:03Z",
+    "verified_at": "2026-11-30T01:49:43Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -4813,7 +4764,7 @@
      "computacion_afectiva": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 316.6,
+    "days_left": 316.5,
     "rules_version": "0.2.0"
    }
   },
@@ -4872,9 +4823,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -4979,12 +4936,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:46Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Boston",
+    "country": "US",
+    "lat": 42.3601,
+    "lng": -71.0589
    },
    "funder_history": null,
    "evaluation": {
@@ -5112,9 +5075,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -5246,9 +5215,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -5379,9 +5354,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -5511,9 +5492,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -5586,7 +5573,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 197.6,
+    "days_left": 197.5,
     "rules_version": "0.2.0"
    }
   },
@@ -5646,9 +5633,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:03Z",
+    "verified_at": "2026-11-30T01:49:43Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -5779,9 +5772,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -5854,7 +5853,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 289.6,
+    "days_left": 289.5,
     "rules_version": "0.2.0"
    }
   },
@@ -5909,9 +5908,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -5981,7 +5986,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 81.2,
+    "days_left": 81.1,
     "rules_version": "0.2.0"
    }
   },
@@ -6036,9 +6041,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -6108,7 +6119,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 74.2,
+    "days_left": 74.1,
     "rules_version": "0.2.0"
    }
   },
@@ -6163,9 +6174,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -6235,7 +6252,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 79.2,
+    "days_left": 79.1,
     "rules_version": "0.2.0"
    }
   },
@@ -6294,9 +6311,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -6369,7 +6392,284 @@
      "ia_industria": 0.0546,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 290.6,
+    "days_left": 290.5,
+    "rules_version": "0.2.0"
+   }
+  },
+  {
+   "id": "comision-europea-funding-a9eda6b0be",
+   "funder": "Comisión Europea – Funding & Tenders",
+   "program": "HORIZON-NATURE-2027-02",
+   "title": "Living labs co-creating solutions for the restoration of ecosystems addressing implementation bottlenecks and improving resilience to risks",
+   "cycle": "2027",
+   "type": "grant",
+   "status": "abierta",
+   "description": "Living labs co-creating solutions for the restoration of ecosystems addressing implementation bottlenecks and improving resilience to risks <p class=\"topicdescriptionkind\">Expected Outcome:</p><p>Proposals are expected to contribute to<strong> all </strong>of the following expected outcomes:</p><ul level=\"0\"><li>stakeholders are empowered to co-create, deploy and replicate viable ecosystem restoration measures leading to their wider uptake, with solutions to address implementation bottlenecks and financing issues;</li><li>competent authorities in charge of implementing the EU Nature Restoration Regulation (NRR) can design and reuse effective deployment frameworks, informed by evidence and lessons generated through living labs across different contexts;</li><li>social, economic and environmental co-benefits, risks and trade-offs of nature restoration activities are demonstrated, addressed and made explicit to support informed decision-making and scaling, including, where appropriate, potential One Health aspects.</li></ul><p class=\"topicdescriptionkind\">Scope:</p><p>The NRR requires Member States to put in place area-based restoration measures, including Nature-based solutions, as highlighted and recommended in both the EU Climate adaptation strategy and in the European Water Resilience Strategy. Notably measures to implement the NRR article 9 on free-flowing rivers support the objectives of the European Water Resilience Strategy to restore and protect the water cycle, and the",
+   "topics": [
+    "computacion_afectiva"
+   ],
+   "amount": null,
+   "deadline": {
+    "local": "2027-01-14T17:00",
+    "tz": "Europe/Brussels",
+    "utc": "2027-01-14T16:00:00Z",
+    "colombia": "2027-01-14 11:00 (COT, UTC-5)",
+    "gmt": "2027-01-14 16:00 GMT",
+    "time_assumed": true,
+    "rolling": false
+   },
+   "eligibility": {
+    "countries": [
+     "EU",
+     "ASSOCIATED"
+    ],
+    "excluded_countries": [],
+    "institution_types": [
+     "any"
+    ],
+    "stage": [],
+    "confidence": "inferida",
+    "notes": "Colombia: revisar Anexo General B (países con financiación automática) y si el tema exige consorcio europeo."
+   },
+   "requirements": {
+    "partner": "extranjero",
+    "cofunding": null,
+    "cofunding_pct": null,
+    "languages": [
+     "en"
+    ]
+   },
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-02-02",
+   "source": {
+    "connector": "eu_sedia",
+    "cfg_id": "eu_sedia",
+    "group": "apis",
+    "source_id": "HORIZON-NATURE-2027-02-02",
+    "fetched_url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
+   },
+   "verification": {
+    "status": "verificada",
+    "verified_at": "2026-11-30T01:49:37Z",
+    "method": "api",
+    "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "funder_history": {
+    "score": 0.3,
+    "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia"
+   },
+   "evaluation": {
+    "id": "comision-europea-funding-a9eda6b0be",
+    "score": 47,
+    "verdict": "VIGILAR",
+    "flags": [
+     "REQUIERE_SOCIO_EXTRANJERO"
+    ],
+    "warnings": [],
+    "checks": [
+     {
+      "check": "elegibilidad_geo",
+      "points": 0.0,
+      "max": 20.0,
+      "detail": "probablemente solo ASSOCIATED, EU (inferido)"
+     },
+     {
+      "check": "elegibilidad_inst",
+      "points": 15.0,
+      "max": 15.0,
+      "detail": "admite any"
+     },
+     {
+      "check": "afinidad",
+      "points": 8.2,
+      "max": 25.0,
+      "detail": "afinidad 0.12 · computacion_afectiva 0.16, nlp 0.00"
+     },
+     {
+      "check": "monto_esfuerzo",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "monto no publicado"
+     },
+     {
+      "check": "tiempo_cierre",
+      "points": 10.0,
+      "max": 10.0,
+      "detail": "cierra en 46 días: tiempo suficiente"
+     },
+     {
+      "check": "historial_latam",
+      "points": 3.0,
+      "max": 10.0,
+      "detail": "CORDIS: 0 proyectos de IA con participación de Colombia"
+     },
+     {
+      "check": "idioma",
+      "points": 5.0,
+      "max": 5.0,
+      "detail": "idiomas: en"
+     },
+     {
+      "check": "socio",
+      "points": 2.0,
+      "max": 5.0,
+      "detail": "socio: extranjero"
+     }
+    ],
+    "affinity": 0.1185,
+    "topic_sims": {
+     "computacion_afectiva": 0.1572,
+     "nlp": 0.0,
+     "lenguaje_entre_culturas": 0.0,
+     "ia_educacion": 0.0,
+     "ia_industria": 0.0,
+     "ia_general": 0.0
+    },
+    "days_left": 45.6,
+    "rules_version": "0.2.0"
+   }
+  },
+  {
+   "id": "comision-europea-funding-d2f94e5bdb",
+   "funder": "Comisión Europea – Funding & Tenders",
+   "program": "HORIZON-RAISE-2027-01",
+   "title": "Automated Scientific Discovery – Food (RAISE pilot)",
+   "cycle": "2027",
+   "type": "grant",
+   "status": "abierta",
+   "description": "Automated Scientific Discovery – Food (RAISE pilot) <p class=\"topicdescriptionkind\">Expected Outcome:</p><p>Project results are expected to contribute to the following expected outcomes:</p><ul level=\"0\"><li>Development of closed-loop scientific experimentation systems that integrate automation with AI-driven, trustworthy decision-making processes in existing laboratory environments; </li><li>Accelerated scientific discovery with increased efficiency and reproducibility; </li><li>Improved scientific productivity; </li><li>Advancement of laboratory automation, including development of best practices, challenges, and opportunities for accelerating R&amp;D; </li><li>Prototype functional demonstrators that showcase the integration of automation with AI-driven decision-making, enabling the development of closed-loop scientific experimentation systems. </li> </ul><p class=\"topicdescriptionkind\">Scope:</p><p>This topic addresses the development of safe and trustworthy closed loop scientific experimentation systems through the integration of laboratory automation with AI-driven decision-making processes and robust data infrastructures. The funded project will help scientific labs with an already advanced level of automation and digitalisation to design, develop, and test the intelligence layer that enables scientific instrumentation to semi- or fully autonomously plan, run, and analyse experiments, ideally in coordination/network with other labs and without requiring a complete redes",
+   "topics": [
+    "ia_educacion",
+    "ia_general"
+   ],
+   "amount": null,
+   "deadline": {
+    "local": "2027-02-02T17:00",
+    "tz": "Europe/Brussels",
+    "utc": "2027-02-02T16:00:00Z",
+    "colombia": "2027-02-02 11:00 (COT, UTC-5)",
+    "gmt": "2027-02-02 16:00 GMT",
+    "time_assumed": true,
+    "rolling": false
+   },
+   "eligibility": {
+    "countries": [
+     "EU",
+     "ASSOCIATED"
+    ],
+    "excluded_countries": [],
+    "institution_types": [
+     "any"
+    ],
+    "stage": [],
+    "confidence": "inferida",
+    "notes": "Colombia: revisar Anexo General B (países con financiación automática) y si el tema exige consorcio europeo."
+   },
+   "requirements": {
+    "partner": "extranjero",
+    "cofunding": null,
+    "cofunding_pct": null,
+    "languages": [
+     "en"
+    ]
+   },
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-raise-2027-01-02",
+   "source": {
+    "connector": "eu_sedia",
+    "cfg_id": "eu_sedia",
+    "group": "apis",
+    "source_id": "HORIZON-RAISE-2027-01-02",
+    "fetched_url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
+   },
+   "verification": {
+    "status": "verificada",
+    "verified_at": "2026-11-30T01:49:46Z",
+    "method": "api",
+    "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "funder_history": {
+    "score": 0.3,
+    "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia"
+   },
+   "evaluation": {
+    "id": "comision-europea-funding-d2f94e5bdb",
+    "score": 47,
+    "verdict": "VIGILAR",
+    "flags": [
+     "REQUIERE_SOCIO_EXTRANJERO"
+    ],
+    "warnings": [],
+    "checks": [
+     {
+      "check": "elegibilidad_geo",
+      "points": 0.0,
+      "max": 20.0,
+      "detail": "probablemente solo ASSOCIATED, EU (inferido)"
+     },
+     {
+      "check": "elegibilidad_inst",
+      "points": 15.0,
+      "max": 15.0,
+      "detail": "admite any"
+     },
+     {
+      "check": "afinidad",
+      "points": 7.6,
+      "max": 25.0,
+      "detail": "afinidad 0.11 · ia_general 0.21, ia_educacion 0.13"
+     },
+     {
+      "check": "monto_esfuerzo",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "monto no publicado"
+     },
+     {
+      "check": "tiempo_cierre",
+      "points": 10.0,
+      "max": 10.0,
+      "detail": "cierra en 65 días: tiempo suficiente"
+     },
+     {
+      "check": "historial_latam",
+      "points": 3.0,
+      "max": 10.0,
+      "detail": "CORDIS: 0 proyectos de IA con participación de Colombia"
+     },
+     {
+      "check": "idioma",
+      "points": 5.0,
+      "max": 5.0,
+      "detail": "idiomas: en"
+     },
+     {
+      "check": "socio",
+      "points": 2.0,
+      "max": 5.0,
+      "detail": "socio: extranjero"
+     }
+    ],
+    "affinity": 0.1123,
+    "topic_sims": {
+     "ia_general": 0.2124,
+     "ia_educacion": 0.1344,
+     "nlp": 0.0791,
+     "computacion_afectiva": 0.0,
+     "lenguaje_entre_culturas": 0.0,
+     "ia_industria": 0.0
+    },
+    "days_left": 64.6,
     "rules_version": "0.2.0"
    }
   },
@@ -6426,9 +6726,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -6534,12 +6840,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:46Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.7749,
+    "lng": -122.4194
    },
    "funder_history": null,
    "evaluation": {
@@ -6663,9 +6975,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -6789,9 +7107,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -6915,9 +7239,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -7045,9 +7375,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -7120,7 +7456,7 @@
      "computacion_afectiva": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 197.6,
+    "days_left": 197.5,
     "rules_version": "0.2.0"
    }
   },
@@ -7179,9 +7515,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -7254,7 +7596,7 @@
      "computacion_afectiva": 0.0508,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 297.6,
+    "days_left": 297.5,
     "rules_version": "0.2.0"
    }
   },
@@ -7311,9 +7653,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -7452,9 +7800,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:45Z",
+    "verified_at": "2026-11-30T01:49:32Z",
     "method": "scrape",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bogotá",
+    "country": "CO",
+    "lat": 4.711,
+    "lng": -74.0721
    },
    "funder_history": {
     "score": 1.0,
@@ -7527,7 +7881,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -44.1,
+    "days_left": -44.2,
     "rules_version": "0.2.0"
    }
   },
@@ -7594,9 +7948,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:45Z",
+    "verified_at": "2026-11-30T01:49:32Z",
     "method": "scrape",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bogotá",
+    "country": "CO",
+    "lat": 4.711,
+    "lng": -74.0721
    },
    "funder_history": {
     "score": 1.0,
@@ -7726,9 +8086,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:45Z",
+    "verified_at": "2026-11-30T01:49:32Z",
     "method": "scrape",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bogotá",
+    "country": "CO",
+    "lat": 4.711,
+    "lng": -74.0721
    },
    "funder_history": {
     "score": 1.0,
@@ -7857,9 +8223,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:45Z",
+    "verified_at": "2026-11-30T01:49:32Z",
     "method": "scrape",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bogotá",
+    "country": "CO",
+    "lat": 4.711,
+    "lng": -74.0721
    },
    "funder_history": {
     "score": 1.0,
@@ -7996,9 +8368,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:45Z",
+    "verified_at": "2026-11-30T01:49:32Z",
     "method": "scrape",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bogotá",
+    "country": "CO",
+    "lat": 4.711,
+    "lng": -74.0721
    },
    "funder_history": {
     "score": 1.0,
@@ -8129,9 +8507,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -8262,9 +8646,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -8338,7 +8728,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1181.4,
+    "days_left": -1181.5,
     "rules_version": "0.2.0"
    }
   },
@@ -8396,9 +8786,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -8472,7 +8868,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1160.4,
+    "days_left": -1160.5,
     "rules_version": "0.2.0"
    }
   },
@@ -8529,9 +8925,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -8660,9 +9062,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -8790,9 +9198,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -8865,7 +9279,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 295.6,
+    "days_left": 295.5,
     "rules_version": "0.2.0"
    }
   },
@@ -8922,9 +9336,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:03Z",
+    "verified_at": "2026-11-30T01:49:43Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -8997,7 +9417,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 190.6,
+    "days_left": 190.5,
     "rules_version": "0.2.0"
    }
   },
@@ -9055,9 +9475,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -9185,9 +9611,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -9312,9 +9744,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -9439,9 +9877,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -9565,9 +10009,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -9637,7 +10087,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 72.2,
+    "days_left": 72.1,
     "rules_version": "0.2.0"
    }
   },
@@ -9691,9 +10141,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -9763,7 +10219,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 71.2,
+    "days_left": 71.1,
     "rules_version": "0.2.0"
    }
   },
@@ -9821,9 +10277,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -9896,7 +10358,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 290.6,
+    "days_left": 290.5,
     "rules_version": "0.2.0"
    }
   },
@@ -9954,9 +10416,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -10029,7 +10497,7 @@
      "computacion_afectiva": 0.0,
      "ia_educacion": 0.0
     },
-    "days_left": 296.6,
+    "days_left": 296.5,
     "rules_version": "0.2.0"
    }
   },
@@ -10086,9 +10554,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -10222,9 +10696,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -10356,9 +10836,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -10490,9 +10976,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -10621,9 +11113,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -10693,7 +11191,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 73.2,
+    "days_left": 73.1,
     "rules_version": "0.2.0"
    }
   },
@@ -10740,12 +11238,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -10863,12 +11367,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -10986,12 +11496,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -11109,12 +11625,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -11241,9 +11763,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -11313,7 +11841,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 82.2,
+    "days_left": 82.1,
     "rules_version": "0.2.0"
    }
   },
@@ -11370,9 +11898,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -11503,9 +12037,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -11579,7 +12119,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1166.4,
+    "days_left": -1166.5,
     "rules_version": "0.2.0"
    }
   },
@@ -11636,9 +12176,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -11769,9 +12315,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -11845,7 +12397,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1160.4,
+    "days_left": -1160.5,
     "rules_version": "0.2.0"
    }
   },
@@ -11903,9 +12455,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -11979,7 +12537,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -1165.4,
+    "days_left": -1165.5,
     "rules_version": "0.2.0"
    }
   },
@@ -12036,9 +12594,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -12112,7 +12676,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1238.4,
+    "days_left": -1238.5,
     "rules_version": "0.2.0"
    }
   },
@@ -12169,9 +12733,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -12245,7 +12815,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1160.4,
+    "days_left": -1160.5,
     "rules_version": "0.2.0"
    }
   },
@@ -12302,9 +12872,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -12435,9 +13011,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -12511,7 +13093,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -955.4,
+    "days_left": -955.5,
     "rules_version": "0.2.0"
    }
   },
@@ -12557,12 +13139,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -12687,9 +13275,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -12806,12 +13400,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -12929,12 +13529,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -13051,9 +13657,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -13181,9 +13793,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -13315,9 +13933,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -13450,9 +14074,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -13526,7 +14156,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1188.4,
+    "days_left": -1188.5,
     "rules_version": "0.2.0"
    }
   },
@@ -13584,9 +14214,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -13718,9 +14354,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -13794,7 +14436,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1186.4,
+    "days_left": -1186.5,
     "rules_version": "0.2.0"
    }
   },
@@ -13852,9 +14494,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -13988,9 +14636,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -14126,9 +14780,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -14258,9 +14918,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -14330,7 +14996,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 718.2,
+    "days_left": 718.1,
     "rules_version": "0.2.0"
    }
   },
@@ -14384,9 +15050,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -14510,9 +15182,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -14582,7 +15260,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1083.2,
+    "days_left": 1083.1,
     "rules_version": "0.2.0"
    }
   },
@@ -14639,9 +15317,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -14715,7 +15399,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -1236.4,
+    "days_left": -1236.5,
     "rules_version": "0.2.0"
    }
   },
@@ -14773,9 +15457,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -14904,9 +15594,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -15038,9 +15734,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -15114,7 +15816,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1278.4,
+    "days_left": -1278.5,
     "rules_version": "0.2.0"
    }
   },
@@ -15172,9 +15874,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -15276,12 +15984,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:46Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Mountain View",
+    "country": "US",
+    "lat": 37.3861,
+    "lng": -122.0839
    },
    "funder_history": null,
    "evaluation": {
@@ -15407,9 +16121,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -15479,7 +16199,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 18.2,
+    "days_left": 18.1,
     "rules_version": "0.2.0"
    }
   },
@@ -15533,9 +16253,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -15652,9 +16378,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -15779,9 +16511,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -15856,140 +16594,6 @@
    }
   },
   {
-   "id": "comision-europea-funding-70234587dc",
-   "funder": "Comisión Europea – Funding & Tenders",
-   "program": "HORIZON-MISS-2023-SOIL-01",
-   "title": "Onsite digital technologies to monitor nutrients and chemical or biological stressors in soil and plants with relevance for food safety and nutrition",
-   "cycle": "2023",
-   "type": "grant",
-   "status": "cerrada",
-   "description": "Onsite digital technologies to monitor nutrients and chemical or biological stressors in soil and plants with relevance for food safety and nutrition",
-   "topics": [
-    "ia_general",
-    "ia_industria"
-   ],
-   "amount": null,
-   "deadline": {
-    "local": "2023-09-20T17:00",
-    "tz": "Europe/Brussels",
-    "utc": "2023-09-20T15:00:00Z",
-    "colombia": "2023-09-20 10:00 (COT, UTC-5)",
-    "gmt": "2023-09-20 15:00 GMT",
-    "time_assumed": true,
-    "rolling": false
-   },
-   "eligibility": {
-    "countries": [
-     "EU",
-     "ASSOCIATED"
-    ],
-    "excluded_countries": [],
-    "institution_types": [
-     "any"
-    ],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Colombia: revisar Anexo General B (países con financiación automática) y si el tema exige consorcio europeo."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2023-soil-01-03",
-   "source": {
-    "connector": "eu_sedia",
-    "cfg_id": "eu_sedia",
-    "group": "apis",
-    "source_id": "HORIZON-MISS-2023-SOIL-01-03",
-    "fetched_url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "funder_history": {
-    "score": 0.3,
-    "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia"
-   },
-   "evaluation": {
-    "id": "comision-europea-funding-70234587dc",
-    "score": 37,
-    "verdict": "DESCARTAR",
-    "flags": [
-     "CONVOCATORIA_CERRADA",
-     "REQUIERE_SOCIO_EXTRANJERO"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo ASSOCIATED, EU (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 15.0,
-      "max": 15.0,
-      "detail": "admite any"
-     },
-     {
-      "check": "afinidad",
-      "points": 8.3,
-      "max": 25.0,
-      "detail": "afinidad 0.12 · ia_industria 0.15, ia_general 0.10"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 0.0,
-      "max": 10.0,
-      "detail": "cerrada"
-     },
-     {
-      "check": "historial_latam",
-      "points": 3.0,
-      "max": 10.0,
-      "detail": "CORDIS: 0 proyectos de IA con participación de Colombia"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.1192,
-    "topic_sims": {
-     "ia_industria": 0.154,
-     "ia_general": 0.0991,
-     "nlp": 0.0,
-     "computacion_afectiva": 0.0,
-     "lenguaje_entre_culturas": 0.0,
-     "ia_educacion": 0.0
-    },
-    "days_left": -1166.4,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
    "id": "comision-europea-funding-e4f29115fc",
    "funder": "Comisión Europea – Funding & Tenders",
    "program": "HORIZON-CL5-2023-D3-03",
@@ -16044,9 +16648,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -16120,7 +16730,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1146.4,
+    "days_left": -1146.5,
     "rules_version": "0.2.0"
    }
   },
@@ -16179,9 +16789,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -16314,9 +16930,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -16436,12 +17058,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -16558,12 +17186,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -16680,12 +17314,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -16802,12 +17442,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -16925,12 +17571,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -17055,9 +17707,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -17173,9 +17831,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -17300,9 +17964,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -17427,9 +18097,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -17502,7 +18178,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 225.6,
+    "days_left": 225.5,
     "rules_version": "0.2.0"
    }
   },
@@ -17550,9 +18226,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -17680,9 +18362,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -17756,7 +18444,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1181.4,
+    "days_left": -1181.5,
     "rules_version": "0.2.0"
    }
   },
@@ -17813,9 +18501,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -17889,7 +18583,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1166.4,
+    "days_left": -1166.5,
     "rules_version": "0.2.0"
    }
   },
@@ -17944,9 +18638,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -18076,9 +18776,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -18152,7 +18858,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -796.4,
+    "days_left": -796.5,
     "rules_version": "0.2.0"
    }
   },
@@ -18209,9 +18915,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -18285,7 +18997,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -803.4,
+    "days_left": -803.5,
     "rules_version": "0.2.0"
    }
   },
@@ -18337,9 +19049,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -18409,7 +19127,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 52.2,
+    "days_left": 52.1,
     "rules_version": "0.2.0"
    }
   },
@@ -18461,9 +19179,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -18533,7 +19257,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 32.2,
+    "days_left": 32.1,
     "rules_version": "0.2.0"
    }
   },
@@ -18585,9 +19309,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -18657,7 +19387,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 93.2,
+    "days_left": 93.1,
     "rules_version": "0.2.0"
    }
   },
@@ -18709,9 +19439,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -18781,7 +19517,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 43.2,
+    "days_left": 43.1,
     "rules_version": "0.2.0"
    }
   },
@@ -18835,9 +19571,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -18959,9 +19701,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -19031,7 +19779,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 47.2,
+    "days_left": 47.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19083,9 +19831,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -19155,7 +19909,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 31.2,
+    "days_left": 31.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19207,9 +19961,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -19279,7 +20039,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 36.2,
+    "days_left": 36.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19331,9 +20091,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -19403,7 +20169,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 74.2,
+    "days_left": 74.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19455,9 +20221,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -19527,7 +20299,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 43.2,
+    "days_left": 43.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19579,9 +20351,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -19651,7 +20429,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 71.2,
+    "days_left": 71.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19703,9 +20481,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -19775,7 +20559,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 64.2,
+    "days_left": 64.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19827,9 +20611,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -19899,7 +20689,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 64.2,
+    "days_left": 64.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19951,9 +20741,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -20023,7 +20819,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 57.2,
+    "days_left": 57.1,
     "rules_version": "0.2.0"
    }
   },
@@ -20075,9 +20871,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -20147,7 +20949,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 32.2,
+    "days_left": 32.1,
     "rules_version": "0.2.0"
    }
   },
@@ -20194,9 +20996,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -20313,9 +21121,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -20438,9 +21252,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -20510,7 +21330,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 32.2,
+    "days_left": 32.1,
     "rules_version": "0.2.0"
    }
   },
@@ -20562,9 +21382,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -20634,7 +21460,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 32.2,
+    "days_left": 32.1,
     "rules_version": "0.2.0"
    }
   },
@@ -20686,9 +21512,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -20758,7 +21590,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 32.2,
+    "days_left": 32.1,
     "rules_version": "0.2.0"
    }
   },
@@ -20815,9 +21647,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -20937,12 +21775,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -21059,12 +21903,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -21182,9 +22032,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -21312,9 +22168,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -21445,9 +22307,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -21568,9 +22436,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -21693,9 +22567,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -21817,9 +22697,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -21941,9 +22827,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -22013,7 +22905,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 827.2,
+    "days_left": 827.1,
     "rules_version": "0.2.0"
    }
   },
@@ -22065,9 +22957,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -22137,7 +23035,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 15.2,
+    "days_left": 15.1,
     "rules_version": "0.2.0"
    }
   },
@@ -22189,9 +23087,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -22261,7 +23165,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 823.2,
+    "days_left": 823.1,
     "rules_version": "0.2.0"
    }
   },
@@ -22313,9 +23217,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -22437,9 +23347,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -22509,7 +23425,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18244.2,
+    "days_left": 18244.1,
     "rules_version": "0.2.0"
    }
   },
@@ -22561,9 +23477,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -22633,7 +23555,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18244.2,
+    "days_left": 18244.1,
     "rules_version": "0.2.0"
    }
   },
@@ -22685,9 +23607,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -22809,9 +23737,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -22881,7 +23815,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18253.2,
+    "days_left": 18253.1,
     "rules_version": "0.2.0"
    }
   },
@@ -22933,9 +23867,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -23005,7 +23945,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 8.2,
+    "days_left": 8.1,
     "rules_version": "0.2.0"
    }
   },
@@ -23057,9 +23997,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -23181,9 +24127,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -23253,7 +24205,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 8.2,
+    "days_left": 8.1,
     "rules_version": "0.2.0"
    }
   },
@@ -23305,9 +24257,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -23377,7 +24335,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 15.2,
+    "days_left": 15.1,
     "rules_version": "0.2.0"
    }
   },
@@ -23429,9 +24387,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -23553,9 +24517,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -23677,9 +24647,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -23801,9 +24777,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -23925,9 +24907,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -24049,9 +25037,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -24121,7 +25115,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 26331.2,
+    "days_left": 26331.1,
     "rules_version": "0.2.0"
    }
   },
@@ -24173,9 +25167,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -24297,9 +25297,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -24421,9 +25427,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -24545,9 +25557,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -24669,9 +25687,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -24793,9 +25817,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -24917,9 +25947,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -24989,7 +26025,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 356.2,
+    "days_left": 356.1,
     "rules_version": "0.2.0"
    }
   },
@@ -25041,9 +26077,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -25165,9 +26207,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -25289,9 +26337,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -25413,9 +26467,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -25537,9 +26597,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -25609,7 +26675,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 12.2,
+    "days_left": 12.1,
     "rules_version": "0.2.0"
    }
   },
@@ -25661,9 +26727,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -25733,7 +26805,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 26331.2,
+    "days_left": 26331.1,
     "rules_version": "0.2.0"
    }
   },
@@ -25785,9 +26857,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -25909,9 +26987,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -26033,9 +27117,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -26105,7 +27195,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 26331.2,
+    "days_left": 26331.1,
     "rules_version": "0.2.0"
    }
   },
@@ -26157,9 +27247,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -26281,9 +27377,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -26353,7 +27455,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 12.2,
+    "days_left": 12.1,
     "rules_version": "0.2.0"
    }
   },
@@ -26405,9 +27507,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -26477,7 +27585,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 436.2,
+    "days_left": 436.1,
     "rules_version": "0.2.0"
    }
   },
@@ -26529,9 +27637,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -26653,9 +27767,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -26777,9 +27897,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -26901,9 +28027,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -26973,7 +28105,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1072.2,
+    "days_left": 1072.1,
     "rules_version": "0.2.0"
    }
   },
@@ -27025,9 +28157,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -27149,9 +28287,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -27273,9 +28417,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -27345,7 +28495,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 10.2,
+    "days_left": 10.1,
     "rules_version": "0.2.0"
    }
   },
@@ -27397,9 +28547,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -27469,7 +28625,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18.2,
+    "days_left": 18.1,
     "rules_version": "0.2.0"
    }
   },
@@ -27521,9 +28677,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -27593,7 +28755,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 17.2,
+    "days_left": 17.1,
     "rules_version": "0.2.0"
    }
   },
@@ -27645,9 +28807,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -27769,9 +28937,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -27893,9 +29067,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -28017,9 +29197,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -28144,9 +29330,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:03Z",
+    "verified_at": "2026-11-30T01:49:43Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -28275,9 +29467,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -28351,7 +29549,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1152.4,
+    "days_left": -1152.5,
     "rules_version": "0.2.0"
    }
   },
@@ -28406,9 +29604,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -28482,7 +29686,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1244.4,
+    "days_left": -1244.5,
     "rules_version": "0.2.0"
    }
   },
@@ -28537,9 +29741,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -28613,7 +29823,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1159.4,
+    "days_left": -1159.5,
     "rules_version": "0.2.0"
    }
   },
@@ -28668,9 +29878,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:54Z",
+    "verified_at": "2026-11-30T01:49:34Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -28799,9 +30015,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -28930,9 +30152,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -29006,7 +30234,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1180.4,
+    "days_left": -1180.5,
     "rules_version": "0.2.0"
    }
   },
@@ -29061,9 +30289,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -29192,9 +30426,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -29323,9 +30563,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -29399,7 +30645,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -803.4,
+    "days_left": -803.5,
     "rules_version": "0.2.0"
    }
   },
@@ -29454,9 +30700,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -29585,9 +30837,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -29661,7 +30919,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1277.4,
+    "days_left": -1277.5,
     "rules_version": "0.2.0"
    }
   },
@@ -29716,9 +30974,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -29847,9 +31111,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -29923,7 +31193,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1179.4,
+    "days_left": -1179.5,
     "rules_version": "0.2.0"
    }
   },
@@ -29978,9 +31248,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -30109,9 +31385,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:57Z",
+    "verified_at": "2026-11-30T01:49:37Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -30185,7 +31467,144 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -803.4,
+    "days_left": -803.5,
+    "rules_version": "0.2.0"
+   }
+  },
+  {
+   "id": "comision-europea-funding-c534c6a6b2",
+   "funder": "Comisión Europea – Funding & Tenders",
+   "program": "HORIZON-MISS-2023-SOIL-01",
+   "title": "Soils in spatial planning",
+   "cycle": "2023",
+   "type": "grant",
+   "status": "cerrada",
+   "description": "Soils in spatial planning",
+   "topics": [],
+   "amount": null,
+   "deadline": {
+    "local": "2023-09-20T17:00",
+    "tz": "Europe/Brussels",
+    "utc": "2023-09-20T15:00:00Z",
+    "colombia": "2023-09-20 10:00 (COT, UTC-5)",
+    "gmt": "2023-09-20 15:00 GMT",
+    "time_assumed": true,
+    "rolling": false
+   },
+   "eligibility": {
+    "countries": [
+     "EU",
+     "ASSOCIATED"
+    ],
+    "excluded_countries": [],
+    "institution_types": [
+     "any"
+    ],
+    "stage": [],
+    "confidence": "inferida",
+    "notes": "Colombia: revisar Anexo General B (países con financiación automática) y si el tema exige consorcio europeo."
+   },
+   "requirements": {
+    "partner": "extranjero",
+    "cofunding": null,
+    "cofunding_pct": null,
+    "languages": [
+     "en"
+    ]
+   },
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2023-soil-01-06",
+   "source": {
+    "connector": "eu_sedia",
+    "cfg_id": "eu_sedia",
+    "group": "apis",
+    "source_id": "HORIZON-MISS-2023-SOIL-01-06",
+    "fetched_url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
+   },
+   "verification": {
+    "status": "verificada",
+    "verified_at": "2026-11-30T01:49:37Z",
+    "method": "api",
+    "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "funder_history": {
+    "score": 0.3,
+    "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia"
+   },
+   "evaluation": {
+    "id": "comision-europea-funding-c534c6a6b2",
+    "score": 29,
+    "verdict": "DESCARTAR",
+    "flags": [
+     "CONVOCATORIA_CERRADA",
+     "REQUIERE_SOCIO_EXTRANJERO"
+    ],
+    "warnings": [],
+    "checks": [
+     {
+      "check": "elegibilidad_geo",
+      "points": 0.0,
+      "max": 20.0,
+      "detail": "probablemente solo ASSOCIATED, EU (inferido)"
+     },
+     {
+      "check": "elegibilidad_inst",
+      "points": 15.0,
+      "max": 15.0,
+      "detail": "admite any"
+     },
+     {
+      "check": "afinidad",
+      "points": 0.0,
+      "max": 25.0,
+      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
+     },
+     {
+      "check": "monto_esfuerzo",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "monto no publicado"
+     },
+     {
+      "check": "tiempo_cierre",
+      "points": 0.0,
+      "max": 10.0,
+      "detail": "cerrada"
+     },
+     {
+      "check": "historial_latam",
+      "points": 3.0,
+      "max": 10.0,
+      "detail": "CORDIS: 0 proyectos de IA con participación de Colombia"
+     },
+     {
+      "check": "idioma",
+      "points": 5.0,
+      "max": 5.0,
+      "detail": "idiomas: en"
+     },
+     {
+      "check": "socio",
+      "points": 2.0,
+      "max": 5.0,
+      "detail": "socio: extranjero"
+     }
+    ],
+    "affinity": 0.0,
+    "topic_sims": {
+     "nlp": 0.0,
+     "computacion_afectiva": 0.0,
+     "lenguaje_entre_culturas": 0.0,
+     "ia_educacion": 0.0,
+     "ia_industria": 0.0,
+     "ia_general": 0.0
+    },
+    "days_left": -1166.5,
     "rules_version": "0.2.0"
    }
   },
@@ -30240,9 +31659,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -30316,7 +31741,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1270.4,
+    "days_left": -1270.5,
     "rules_version": "0.2.0"
    }
   },
@@ -30371,9 +31796,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -30502,9 +31933,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:00Z",
+    "verified_at": "2026-11-30T01:49:40Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -30578,7 +32015,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1167.4,
+    "days_left": -1167.5,
     "rules_version": "0.2.0"
    }
   },
@@ -30633,9 +32070,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:03Z",
+    "verified_at": "2026-11-30T01:49:43Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -30709,7 +32152,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1158.4,
+    "days_left": -1158.5,
     "rules_version": "0.2.0"
    }
   },
@@ -30764,9 +32207,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:03Z",
+    "verified_at": "2026-11-30T01:49:43Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -30895,9 +32344,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -30971,7 +32426,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1167.4,
+    "days_left": -1167.5,
     "rules_version": "0.2.0"
    }
   },
@@ -31026,9 +32481,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -31102,7 +32563,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -803.4,
+    "days_left": -803.5,
     "rules_version": "0.2.0"
    }
   },
@@ -31157,9 +32618,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:46:06Z",
+    "verified_at": "2026-11-30T01:49:46Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
    },
    "funder_history": {
     "score": 0.3,
@@ -31233,7 +32700,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -803.4,
+    "days_left": -803.5,
     "rules_version": "0.2.0"
    }
   },
@@ -31277,12 +32744,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -31397,12 +32870,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -31517,12 +32996,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -31637,12 +33122,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -31757,12 +33248,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -31877,12 +33374,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -31997,12 +33500,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -32117,12 +33626,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -32237,12 +33752,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -32357,12 +33878,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -32477,12 +34004,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -32597,12 +34130,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -32717,12 +34256,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -32837,12 +34382,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -32957,12 +34508,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -33077,12 +34634,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "skipped": "texto insuficiente"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -33197,12 +34760,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -33317,12 +34886,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -33437,12 +35012,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -33557,12 +35138,18 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
    },
    "llm": {
     "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -33677,9 +35264,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -33794,9 +35387,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -33911,9 +35510,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -34028,9 +35633,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -34145,9 +35756,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -34262,9 +35879,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -34379,9 +36002,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -34496,9 +36125,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -34613,9 +36248,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -34730,9 +36371,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -34847,9 +36494,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -34964,9 +36617,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -35081,9 +36740,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -35198,9 +36863,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -35315,9 +36986,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -35432,9 +37109,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -35549,9 +37232,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -35666,9 +37355,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -35783,9 +37478,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -35900,9 +37601,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -36017,9 +37724,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -36134,9 +37847,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -36251,9 +37970,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -36368,9 +38093,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -36485,9 +38216,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -36602,9 +38339,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -36719,9 +38462,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -36844,9 +38593,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -36919,7 +38674,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1.2,
+    "days_left": 1.1,
     "rules_version": "0.2.0"
    }
   },
@@ -36971,9 +38726,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -37046,7 +38807,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 3.2,
+    "days_left": 3.1,
     "rules_version": "0.2.0"
    }
   },
@@ -37098,9 +38859,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -37173,7 +38940,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 3.2,
+    "days_left": 3.1,
     "rules_version": "0.2.0"
    }
   },
@@ -37225,9 +38992,15 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T00:45:53Z",
+    "verified_at": "2026-11-30T01:49:33Z",
     "method": "api",
     "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
    "funder_history": null,
    "evaluation": {
@@ -37300,7 +39073,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 3.2,
+    "days_left": 3.1,
     "rules_version": "0.2.0"
    }
   }
