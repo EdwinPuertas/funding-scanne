@@ -12,6 +12,7 @@ import argparse
 import glob
 import json
 import os
+import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -39,6 +40,15 @@ def _write(path, obj):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=1)
+
+
+def funder_hq(funder: str, hq_cfg: dict) -> dict | None:
+    """Sede del financiador para el mapa (config/funder_hq.json)."""
+    n = dedup.norm(funder)
+    for r in hq_cfg.get("rules", []):
+        if re.search(rf"\b{re.escape(r['match'])}\b", n):
+            return {k: r[k] for k in ("city", "country", "lat", "lng")}
+    return None
 
 
 def refresh_status(it: dict) -> str:
@@ -125,7 +135,9 @@ def main(argv=None) -> int:
 
     # temas y reglas
     model = topic_model()
+    hq_cfg = _read(os.path.join(ROOT, "config", "funder_hq.json"), {})
     for it in unique:
+        it["funder_hq"] = funder_hq(it["funder"], hq_cfg)
         ctx = build_context(it, profile=profile, history=history, model=model)
         it["topics"] = sorted(set(it.get("topics") or []) | {k for k, v in ctx["sims"].items() if v >= TOPIC_MIN})
         h_score, h_ev = ctx["history"], ctx["history_evidence"]
@@ -149,7 +161,7 @@ def main(argv=None) -> int:
               "fx": {"source": rates["source"], "date": rates["date"], "COP": rates["rates"].get("COP"),
                      "EUR": rates["rates"].get("EUR")},
               "llm": {"enabled": llm.enabled(), "model": llm.MODEL if llm.enabled() else None},
-              "agents": agents, "alerts": alerts}
+              "home": hq_cfg.get("home"), "agents": agents, "alerts": alerts}
     _write(os.path.join(a.site, "status.json"), status)
     runs = _read(os.path.join(a.site, "runs.json"), [])
     runs = (runs + [{"at": now, **status["kpis"], "errors": sum(r["status"] == "error" for r in agents)}])[-90:]

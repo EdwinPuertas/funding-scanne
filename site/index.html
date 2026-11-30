@@ -62,6 +62,16 @@
   .spark{display:flex; align-items:end; gap:2px; height:60px; background:#fff; border:1px solid var(--line); border-radius:8px; padding:6px}
   .spark i{flex:1; max-width:28px; background:var(--accent); opacity:.75; min-height:2px}
   .hidden{display:none}
+  .map-wrap{display:grid; grid-template-columns:1fr 340px; gap:12px}
+  #globe{height:620px; background:#06101e; border-radius:var(--radius); overflow:hidden; position:relative}
+  #globe .legend{position:absolute; left:12px; bottom:12px; background:rgba(6,16,30,.8); color:#dbe6f3; font-size:12px; padding:8px 10px; border-radius:8px; z-index:2; line-height:1.7}
+  #globe .legend i{display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; vertical-align:-1px}
+  .hq-list{background:#fff; border:1px solid var(--line); border-radius:var(--radius); max-height:620px; overflow:auto}
+  .hq{padding:10px 12px; border-bottom:1px solid var(--line); cursor:pointer; font-size:13px}
+  .hq:hover,.hq.on{background:#f0f6ff}
+  .hq b{font-size:14px} .hq .bars{display:flex; height:6px; border-radius:3px; overflow:hidden; margin-top:6px; background:#eef1f5}
+  .globe-tip{background:#0e2540; color:#fff; padding:8px 10px; border-radius:6px; font:12px/1.5 Inter,system-ui,sans-serif; max-width:260px}
+  @media (max-width:900px){ .map-wrap{grid-template-columns:1fr} #globe{height:440px} }
   @media (max-width:800px){ .grid2{grid-template-columns:1fr} main{padding:12px} td:nth-child(4),th:nth-child(4){display:none} }
 </style>
 </head>
@@ -72,6 +82,7 @@
   <div class="kpis" id="kpis"></div>
   <nav id="tabs">
     <button data-tab="opps" class="on">Oportunidades</button>
+    <button data-tab="map">Mapa</button>
     <button data-tab="cal">Calendario de cierres</button>
     <button data-tab="track">Seguimiento</button>
     <button data-tab="agents">Agentes y fuentes</button>
@@ -96,6 +107,15 @@
     </div>
     <div class="small muted" id="count" style="margin:0 0 8px"></div>
     <div id="table"></div>
+  </section>
+
+  <section id="map" class="hidden">
+    <div class="row"><span class="small muted" id="map-note">Sede de cada financiador y arcos hacia la UTB (Cartagena). Respeta los filtros de «Oportunidades». Arrastra para girar, rueda para acercar, clic en una sede para ver sus oportunidades.</span>
+      <span style="flex:1"></span><button class="btn" id="map-rotate">Pausar giro</button></div>
+    <div class="map-wrap">
+      <div id="globe"><div class="legend"><div><i style="background:#2ecc71"></i>APLICAR YA</div><div><i style="background:#4ea3ff"></i>PREPARAR</div><div><i style="background:#f5b942"></i>VIGILAR</div><div><i style="background:#8a94a3"></i>DESCARTAR</div><div class="muted" style="color:#9fb0c4">Altura de la barra = n.º de oportunidades</div></div></div>
+      <div class="hq-list" id="hq-list"></div>
+    </div>
   </section>
 
   <section id="cal" class="hidden">
@@ -176,6 +196,7 @@ function filtered() {
     if (country && !(it.eligibility?.countries || []).includes(country)) return false;
     if (min && !((it.amount?.usd_max || it.amount?.usd_min || 0) >= min)) return false;
     if (onlyVer && it.verification.status !== "verificada") return false;
+    if (hqFilter && it.funder_hq?.city !== hqFilter) return false;
     if (q && !`${it.funder} ${it.program} ${it.title || ""} ${it.description || ""}`.toLowerCase().includes(q)) return false;
     return true;
   });
@@ -195,7 +216,10 @@ function renderKpis() {
 }
 
 function renderAlerts() {
-  const al = S.status?.alerts || [];
+  const raw = S.status?.alerts || [];
+  const omit = raw.filter((a) => / omitida /.test(a.message));
+  const al = raw.filter((a) => !/ omitida /.test(a.message));
+  if (omit.length) al.unshift({ level: "warn", message: `${omit.length} fuentes omitidas porque no respondieron en «Probar fuentes»: ${omit.map((a) => a.source).join(", ")}. Detalle en «Agentes y fuentes».` });
   const pending = JSON.parse(localStorage.getItem("pendingMarks") || "[]");
   let html = al.slice(0, 8).map((a) => `<div class="alert ${a.level}">${esc(a.message)}</div>`).join("");
   if (al.length > 8) html += `<div class="alert">… y ${al.length - 8} avisos más en «Agentes y fuentes».</div>`;
@@ -206,7 +230,8 @@ function renderAlerts() {
 
 function renderTable() {
   const rows = filtered();
-  $("#count").textContent = `${rows.length} de ${S.items.length} oportunidades`;
+  $("#count").innerHTML = `${rows.length} de ${S.items.length} oportunidades${hqFilter ? ` · sede: <b>${esc(hqFilter)}</b> <a href="#" id="clear-hq">quitar</a>` : ""}`;
+  const ch = $("#clear-hq"); if (ch) ch.onclick = (e) => { e.preventDefault(); hqFilter = null; renderTable(); renderMap(); };
   if (!S.items.length) { $("#table").innerHTML = `<div class="empty">Todavía no hay oportunidades. En GitHub: <b>Actions → Probar fuentes</b> y luego <b>Actions → Escanear</b>.</div>`; return; }
   if (!rows.length) { $("#table").innerHTML = `<div class="empty">Ningún resultado con estos filtros.</div>`; return; }
   const th = (k, t) => `<th data-k="${k}">${t}${S.sort?.[0] === k ? (S.sort[1] > 0 ? " ▲" : " ▼") : ""}</th>`;
@@ -345,6 +370,68 @@ function renderAgents() {
   $("#weekly").textContent = S.weekly || "—";
 }
 
+// ---------- Mapa (globo 3D con globe.gl, se carga solo al abrir la pestaña) ----------
+const VCOLOR = { "APLICAR YA": "#2ecc71", PREPARAR: "#4ea3ff", VIGILAR: "#f5b942", DESCARTAR: "#8a94a3" };
+let GLOBE = null, globeLoading = null, hqFilter = null;
+function loadScript(src) { return new Promise((ok, ko) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = ko; document.head.appendChild(s); }); }
+function hqGroups() {
+  const g = {};
+  filtered().forEach((it) => {
+    const h = it.funder_hq; if (!h) return;
+    const k = h.city; const x = (g[k] ||= { ...h, items: [], counts: { "APLICAR YA": 0, PREPARAR: 0, VIGILAR: 0, DESCARTAR: 0 }, funders: {} });
+    x.items.push(it); x.counts[it.evaluation.verdict]++; x.funders[it.funder] = (x.funders[it.funder] || 0) + 1;
+  });
+  return Object.values(g).map((x) => ({ ...x, n: x.items.length, best: VERDICTS.find((v) => x.counts[v] > 0) })).sort((a, b) => VERDICTS.indexOf(a.best) - VERDICTS.indexOf(b.best) || b.n - a.n);
+}
+async function renderMap() {
+  if ($("#map").classList.contains("hidden")) return;
+  const groups = hqGroups(), home = S.status?.home || { name: "UTB · Cartagena", lat: 10.391, lng: -75.4794 };
+  $("#hq-list").innerHTML = groups.length ? groups.map((g) => `<div class="hq ${hqFilter === g.city ? "on" : ""}" data-city="${esc(g.city)}">
+      <b>${esc(g.city)}</b> <span class="muted">(${esc(g.country)})</span> · ${g.n} oportunidades ${vbadge(g.best)}
+      <div class="small muted">${Object.entries(g.funders).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([f, n]) => `${esc(f)} (${n})`).join(" · ")}</div>
+      <div class="bars">${VERDICTS.map((v) => `<i style="width:${100 * g.counts[v] / g.n}%;background:${VCOLOR[v]}"></i>`).join("")}</div></div>`).join("")
+    : `<div class="empty" style="border:0">Ninguna oportunidad con estos filtros.</div>`;
+  document.querySelectorAll(".hq").forEach((el) => el.onclick = () => focusCity(el.dataset.city));
+  if (!GLOBE) {
+    try {
+      globeLoading ||= loadScript("https://unpkg.com/globe.gl@2.33.1/dist/globe.gl.min.js");
+      await globeLoading;
+      const el = $("#globe");
+      GLOBE = Globe()(el)
+        .width(el.clientWidth).height(el.clientHeight)
+        .globeImageUrl("https://unpkg.com/three-globe@2.31.1/example/img/earth-blue-marble.jpg")
+        .bumpImageUrl("https://unpkg.com/three-globe@2.31.1/example/img/earth-topology.png")
+        .backgroundImageUrl("https://unpkg.com/three-globe@2.31.1/example/img/night-sky.png")
+        .pointLat("lat").pointLng("lng").pointRadius((d) => d.home ? 0.5 : 0.45 + Math.min(1.2, Math.sqrt(d.n) / 8))
+        .pointAltitude((d) => d.home ? 0.02 : 0.03 + Math.min(0.45, Math.sqrt(d.n) / 30)).pointColor((d) => d.home ? "#ffffff" : VCOLOR[d.best])
+        .pointLabel((d) => d.home ? `<div class="globe-tip"><b>${esc(home.name)}</b><br>Destino de las convocatorias</div>`
+          : `<div class="globe-tip"><b>${esc(d.city)}</b> (${esc(d.country)}) · ${d.n} oportunidades<br>${VERDICTS.filter((v) => d.counts[v]).map((v) => `${v}: ${d.counts[v]}`).join("<br>")}<br><span style="color:#9fb0c4">${Object.keys(d.funders).slice(0, 3).map(esc).join(" · ")}</span></div>`)
+        .onPointClick((d) => !d.home && focusCity(d.city))
+        .arcStartLat("lat").arcStartLng("lng").arcEndLat(() => home.lat).arcEndLng(() => home.lng)
+        .arcColor((d) => [VCOLOR[d.best] + "33", VCOLOR[d.best]]).arcStroke((d) => 0.3 + Math.min(1.4, Math.sqrt(d.n) / 6))
+        .arcDashLength(0.5).arcDashGap(0.25).arcDashAnimateTime(2600)
+        .labelLat("lat").labelLng("lng").labelText((d) => d.home ? "UTB" : d.city).labelSize(0.9).labelDotRadius(0.25)
+        .labelColor(() => "rgba(255,255,255,.85)").labelResolution(2);
+      GLOBE.controls().autoRotate = true; GLOBE.controls().autoRotateSpeed = 0.45;
+      GLOBE.pointOfView({ lat: 18, lng: -55, altitude: 2.3 }, 0);
+      new ResizeObserver(() => GLOBE.width(el.clientWidth).height(el.clientHeight)).observe(el);
+    } catch (e) {
+      $("#globe").innerHTML = `<div class="empty" style="margin:20px;background:#fff">No se pudo cargar el globo 3D (sin WebGL o sin acceso a unpkg.com). La lista de la derecha muestra las mismas sedes.</div>`;
+      return;
+    }
+  }
+  const homePt = { ...home, home: true, n: 0 };
+  GLOBE.pointsData([homePt, ...groups]).arcsData(groups).labelsData([homePt, ...groups]);
+}
+function focusCity(city) {
+  hqFilter = hqFilter === city ? null : city;
+  const g = hqGroups().find((x) => x.city === city);
+  if (GLOBE && g && hqFilter) { GLOBE.controls().autoRotate = false; $("#map-rotate").textContent = "Reanudar giro"; GLOBE.pointOfView({ lat: g.lat, lng: g.lng, altitude: 1.4 }, 1200); }
+  renderTable(); renderMap();
+  if (hqFilter) { show("opps"); $("#count").scrollIntoView({ behavior: "smooth" }); }
+}
+$("#map-rotate").onclick = () => { if (!GLOBE) return; const c = GLOBE.controls(); c.autoRotate = !c.autoRotate; $("#map-rotate").textContent = c.autoRotate ? "Pausar giro" : "Reanudar giro"; };
+
 function actionable() { return S.items.filter((it) => ["APLICAR YA", "PREPARAR"].includes(it.evaluation.verdict) && statusOf(it) !== "cerrada"); }
 function download(name, text, type) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); URL.revokeObjectURL(a.href); }
 $("#exp-csv").onclick = () => {
@@ -369,8 +456,8 @@ $("#exp-ics").onclick = () => {
 
 function show(tab) { document.querySelectorAll("main > section").forEach((s) => s.classList.toggle("hidden", s.id !== tab)); document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === tab)); }
 document.querySelectorAll("#tabs button").forEach((b) => b.onclick = () => { show(b.dataset.tab); renderAll(); });
-["#f-q", "#f-topic", "#f-verdict", "#f-status", "#f-type", "#f-country", "#f-min", "#f-ver"].forEach((s) => $(s).addEventListener("input", () => { renderKpis(); renderTable(); }));
-function renderAll() { renderKpis(); renderAlerts(); renderTable(); renderCal(); renderTrack(); renderAgents(); }
+["#f-q", "#f-topic", "#f-verdict", "#f-status", "#f-type", "#f-country", "#f-min", "#f-ver"].forEach((s) => $(s).addEventListener("input", () => { renderKpis(); renderTable(); renderMap(); }));
+function renderAll() { renderKpis(); renderAlerts(); renderTable(); renderCal(); renderTrack(); renderAgents(); renderMap(); }
 load();
 </script>
 </body>

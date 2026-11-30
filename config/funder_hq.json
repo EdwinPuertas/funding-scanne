@@ -1,0 +1,28 @@
+{
+  "_nota": "Sede del financiador para el mapa. Se compara con el nombre normalizado del financiador (contiene). El primero que coincide gana; '(ee. uu.)' cubre todas las agencias de Grants.gov.",
+  "home": {"name": "UTB · Cartagena", "lat": 10.3910, "lng": -75.4794},
+  "rules": [
+    {"match": "minciencias",           "city": "Bogotá",        "country": "CO", "lat": 4.7110,  "lng": -74.0721},
+    {"match": "sgr",                   "city": "Bogotá",        "country": "CO", "lat": 4.7110,  "lng": -74.0721},
+    {"match": "innpulsa",              "city": "Bogotá",        "country": "CO", "lat": 4.7110,  "lng": -74.0721},
+    {"match": "comision europea",      "city": "Bruselas",      "country": "BE", "lat": 50.8503, "lng": 4.3517},
+    {"match": "idrc",                  "city": "Ottawa",        "country": "CA", "lat": 45.4215, "lng": -75.6972},
+    {"match": "wellcome",              "city": "Londres",       "country": "GB", "lat": 51.5072, "lng": -0.1276},
+    {"match": "botin",                 "city": "Santander",     "country": "ES", "lat": 43.4623, "lng": -3.8099},
+    {"match": "bbva",                  "city": "Madrid",        "country": "ES", "lat": 40.4168, "lng": -3.7038},
+    {"match": "caf",                   "city": "Caracas",       "country": "VE", "lat": 10.4806, "lng": -66.9036},
+    {"match": "idb lab",               "city": "Washington",    "country": "US", "lat": 38.8990, "lng": -77.0420},
+    {"match": "bid",                   "city": "Washington",    "country": "US", "lat": 38.8990, "lng": -77.0420},
+    {"match": "gates",                 "city": "Seattle",       "country": "US", "lat": 47.6062, "lng": -122.3321},
+    {"match": "amazon",                "city": "Seattle",       "country": "US", "lat": 47.6062, "lng": -122.3321},
+    {"match": "microsoft",             "city": "Redmond",       "country": "US", "lat": 47.6740, "lng": -122.1215},
+    {"match": "google",                "city": "Mountain View", "country": "US", "lat": 37.3861, "lng": -122.0839},
+    {"match": "nvidia",                "city": "Santa Clara",   "country": "US", "lat": 37.3541, "lng": -121.9552},
+    {"match": "coefficient",           "city": "San Francisco", "country": "US", "lat": 37.7749, "lng": -122.4194},
+    {"match": "mozilla",               "city": "San Francisco", "country": "US", "lat": 37.7749, "lng": -122.4194},
+    {"match": "schmidt",               "city": "Nueva York",    "country": "US", "lat": 40.7128, "lng": -74.0060},
+    {"match": "mcgovern",              "city": "Boston",        "country": "US", "lat": 42.3601, "lng": -71.0589},
+    {"match": "ee uu",                 "city": "Washington",    "country": "US", "lat": 38.9072, "lng": -77.0369},
+    {"match": "grants gov",            "city": "Washington",    "country": "US", "lat": 38.9072, "lng": -77.0369}
+  ]
+}
