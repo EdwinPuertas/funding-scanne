@@ -99,3 +99,20 @@ class TestPipeline(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestHistory(unittest.TestCase):
+    def test_diff_and_marks_until(self):
+        from agents import history
+        it = lambda i, v, st="abierta": {"id": i, "funder": "F", "program": i, "url": "https://x.org", "verdict": v,
+                                         "score": 50, "status": st, "deadline_utc": None}
+        prev = {"date": "2026-11-29", "items": [it("a", "VIGILAR"), it("b", "PREPARAR"), it("c", "PREPARAR")]}
+        cur = {"date": "2026-11-30", "items": [it("a", "PREPARAR"), it("b", "PREPARAR", "cerrada"), it("d", "VIGILAR")]}
+        d = history.diff(prev, cur)
+        self.assertEqual([x["id"] for x in d["new"]], ["d"])
+        self.assertEqual([x["id"] for x in d["removed"]], ["c"])
+        self.assertEqual([(x["id"], x["direction"]) for x in d["verdict_changes"]], [("a", "sube")])
+        self.assertEqual([x["id"] for x in d["closed"]], ["b"])
+        marks = [{"id": "a", "mark": "aplicare", "at": "2026-11-30T04:00:00Z"},   # 23:00 del 29 en Colombia
+                 {"id": "b", "mark": "no_aplica", "at": "2026-11-30T06:00:00Z"}]  # 01:00 del 30 en Colombia
+        self.assertEqual([m["id"] for m in train.marks_until(marks, "2026-11-30")], ["a"])

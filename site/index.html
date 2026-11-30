@@ -132,6 +132,10 @@
   <section id="agents" class="hidden">
     <div class="row" id="agents-meta"></div>
     <div id="agents-table"></div>
+    <h3>Cambios desde el día anterior</h3>
+    <div id="changes"></div>
+    <h3>Reentrenamiento diario (4:00 a. m.)</h3>
+    <div id="training"></div>
     <h3>Corridas (oportunidades por corrida)</h3>
     <div class="spark" id="spark"></div>
     <h3>Resumen semanal</h3>
@@ -156,6 +160,8 @@ const closeLabel = (it) => it.deadline?.rolling ? "Permanente" : (it.deadline?.c
 async function getJSON(url, fallback) { try { const r = await fetch(url, { cache: "no-store" }); if (!r.ok) throw 0; return await r.json(); } catch { return fallback; } }
 
 async function load() {
+  const [changes, training] = await Promise.all([getJSON("data/changes.json", null), getJSON("data/training.json", [])]);
+  Object.assign(S, { changes, training });
   const [opp, status, runs, marks, apps, weekly] = await Promise.all([
     getJSON("data/opportunities.json", { items: [] }), getJSON("data/status.json", null), getJSON("data/runs.json", []),
     getJSON("data/marks.json", { marks: [] }), getJSON("data/applications.json", { applications: [] }),
@@ -368,6 +374,18 @@ function renderAgents() {
   const max = Math.max(1, ...S.runs.map((r) => r.total || 0));
   $("#spark").innerHTML = S.runs.map((r) => `<i style="height:${(100 * (r.total || 0) / max).toFixed(0)}%" title="${esc(r.at)}: ${r.total} oportunidades, ${r.errors} errores"></i>`).join("") || `<span class="small muted">Sin corridas</span>`;
   $("#weekly").textContent = S.weekly || "—";
+  const c = S.changes;
+  const link = (x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.funder)} – ${esc(x.program)}</a>`;
+  $("#changes").innerHTML = !c ? `<div class="empty">Aún no hay historial: se guarda cada día a las 4:00 a. m.</div>` : !c.previous
+    ? `<div class="box">Primer día guardado (${esc(c.date)}). Mañana verás qué cambió.</div>`
+    : `<div class="box"><div class="small muted">${esc(c.previous)} → ${esc(c.date)}</div>
+       <div>Nuevas: <b>${c.new.length}</b> · Cambios de veredicto: <b>${c.verdict_changes.length}</b> · Cerraron: <b>${c.closed.length}</b> · Ya no aparecen en la fuente: ${c.removed.length}</div>
+       ${c.verdict_changes.slice(0, 10).map((x) => `<div class="small">${x.direction === "sube" ? "▲" : "▼"} ${esc(x.from)} → <b>${esc(x.to)}</b> · ${link(x)}</div>`).join("")}
+       ${c.new.slice(0, 10).map((x) => `<div class="small">＋ ${vbadge(x.verdict)} ${link(x)}</div>`).join("")}</div>`;
+  const t = (S.training || []).slice(-7).reverse();
+  $("#training").innerHTML = t.length ? `<table><thead><tr><th>Fecha</th><th>Marcas hasta</th><th>Marcas útiles</th><th>AUC actual</th><th>AUC nuevo (CV)</th><th>Resultado</th></tr></thead><tbody>${t.map((r) =>
+    `<tr><td>${esc(new Date(r.at).toLocaleString("es-CO", { timeZone: "America/Bogota" }))}</td><td>${esc(r.until || "todas")}</td><td>${r.n} (${r.positives} aplicaré)</td><td>${r.auc_before ?? "—"}</td><td>${r.auc_cv ?? "—"}</td><td>${r.accepted ? "✅ pesos actualizados" : `❌ ${esc(r.reason || "")}`}</td></tr>`).join("")}</tbody></table>`
+    : `<div class="empty">Aún no hay entrenamientos registrados.</div>`;
 }
 
 // ---------- Mapa (globo 3D con globe.gl, se carga solo al abrir la pestaña) ----------

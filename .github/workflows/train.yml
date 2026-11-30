@@ -3,10 +3,10 @@ name: Entrenar
 # Ajusta los pesos de afinidad con tus marcas del panel (site/data/marks.json).
 # Solo guarda pesos nuevos si pasan el quality gate (ver agents/train.py).
 
+# El reentrenamiento automático corre todos los días en "Diario 4:00 a. m.";
+# este workflow es para entrenar a mano con todas las marcas, incluidas las de hoy.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "41 23 * * 0"   # domingo 18:41 en Bogotá
 
 permissions:
   contents: write
@@ -29,12 +29,14 @@ jobs:
       - id: train
         name: Entrenar con quality gate
         run: python -m agents.train
-      - name: Guardar pesos aceptados
+      - name: Verificar ejemplos con los pesos nuevos
         if: steps.train.outputs.accepted == 'true'
+        run: python -m rules.cli examples/*.json
+      - name: Guardar registro y pesos
         run: |
-          python -m rules.cli examples/*.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add config/affinity_weights.json
+          git add config/affinity_weights.json site/data/training.json
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -m "entrenar: pesos de afinidad $(date -u +%Y-%m-%d)"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

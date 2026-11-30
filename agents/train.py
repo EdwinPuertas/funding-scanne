@@ -8,10 +8,12 @@ superar al de los pesos actuales en al menos 0.02. Si no, no se cambia nada.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import random
 import sys
+from datetime import datetime
 
 from core import dates
 from core.textsim import TopicModel
@@ -20,6 +22,7 @@ from rules.engine import WEIGHTS_PATH, item_text, load_profile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MARKS = os.path.join(ROOT, "site", "data", "marks.json")
 OPPS = os.path.join(ROOT, "site", "data", "opportunities.json")
+LOG = os.path.join(ROOT, "site", "data", "training.json")
 GRID = [0.2, 0.4, 0.6, 0.8, 1.0, 1.25, 1.5, 2.0]
 MIN_N, MIN_CLASS, MIN_GAIN = 8, 3, 0.02
 
@@ -69,8 +72,21 @@ def cv_auc(sims, labels, start, k: int = 4, seed: int = 7) -> float:
     return auc(preds, labels)
 
 
-def load_labeled() -> tuple[list[str], list[int], list[str], list[str]]:
+def marks_until(marks: list[dict], until: str | None) -> list[dict]:
+    """Marcas hechas antes de la medianoche (hora de Colombia) del día `until` (AAAA-MM-DD)."""
+    if not until:
+        return marks
+    out = []
+    for m in marks:
+        at = datetime.fromisoformat(m["at"].replace("Z", "+00:00")).astimezone(dates.CO).date().isoformat()
+        if at < until:
+            out.append(m)
+    return out
+
+
+def load_labeled(until: str | None = None) -> tuple[list[str], list[int], list[str], list[str]]:
     marks = (json.load(open(MARKS, encoding="utf-8")) if os.path.exists(MARKS) else {}).get("marks", [])
+    marks = marks_until(marks, until)
     opps = {it["id"]: it for it in json.load(open(OPPS, encoding="utf-8"))["items"]} if os.path.exists(OPPS) else {}
     latest = {}
     for m in marks:  # la última marca de cada ítem manda
@@ -91,22 +107,31 @@ def load_labeled() -> tuple[list[str], list[int], list[str], list[str]]:
     return texts, labels, ids, wrong
 
 
-def main() -> int:
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--previous-day", action="store_true",
+                    help="usar solo las marcas hechas hasta el final de ayer (hora de Colombia)")
+    a = ap.parse_args(argv)
+    until = dates.now_utc().astimezone(dates.CO).date().isoformat() if a.previous_day else None
     profile = load_profile()
     current = (json.load(open(WEIGHTS_PATH, encoding="utf-8")) if os.path.exists(WEIGHTS_PATH) else {}).get("weights") \
         or {k: t.get("weight", 1.0) for k, t in profile["topics"].items()}
-    texts, labels, ids, wrong = load_labeled()
+    texts, labels, ids, wrong = load_labeled(until)
     model = TopicModel(profile["topics"])
     sims = [model.similarities(t) for t in texts]
     n, npos = len(labels), sum(labels)
-    lines = ["## Entrenar pesos de afinidad", "", f"- Marcas útiles: **{n}** (aplicaré {npos}, no aplica {n - npos})",
+    lines = ["## Entrenar pesos de afinidad" + (f" (marcas hasta el {until}, exclusive)" if until else ""), "", f"- Marcas útiles: **{n}** (aplicaré {npos}, no aplica {n - npos})",
              f"- Reportadas como datos incorrectos (no entrenan): {len(wrong)}"]
     accepted = False
+    result = {"at": dates.now_utc().strftime("%Y-%m-%dT%H:%M:%SZ"), "until": until, "n": n, "positives": npos,
+              "wrong_data": len(wrong), "auc_before": None, "auc_cv": None, "accepted": False, "reason": None}
     if n < MIN_N or npos < MIN_CLASS or n - npos < MIN_CLASS:
         lines.append(f"- ❌ Quality gate: hacen falta ≥ {MIN_N} marcas y ≥ {MIN_CLASS} por clase. No se cambia nada.")
+        result["reason"] = "pocas marcas"
     else:
         base = auc(score_with(sims, current), labels)
         cv = cv_auc(sims, labels, current)
+        result.update(auc_before=round(base, 4), auc_cv=round(cv, 4))
         lines += [f"- AUC con pesos actuales: **{base:.3f}**", f"- AUC en validación cruzada (4 pliegues) con pesos nuevos: **{cv:.3f}**"]
         if cv >= base + MIN_GAIN:
             new = fit(sims, labels, current)
@@ -114,10 +139,14 @@ def main() -> int:
                        "auc_before": round(base, 4), "auc_cv": round(cv, 4), "weights": new},
                       open(WEIGHTS_PATH, "w", encoding="utf-8"), indent=2)
             accepted = True
+            result.update(accepted=True, reason="mejora el AUC", weights=new)
             lines += ["- ✅ Quality gate superado: se guardan los pesos nuevos.", "", "| Tema | Antes | Después |", "|---|---|---|"]
             lines += [f"| {k} | {current.get(k, 1.0)} | {new[k]} |" for k in new]
         else:
             lines.append(f"- ❌ Quality gate: la mejora ({cv - base:+.3f}) no llega a +{MIN_GAIN}. No se cambia nada.")
+            result["reason"] = f"mejora insuficiente ({cv - base:+.3f})"
+    log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else []
+    json.dump((log + [result])[-120:], open(LOG, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     md = "\n".join(lines) + "\n"
     print(md)
     if os.environ.get("GITHUB_STEP_SUMMARY"):

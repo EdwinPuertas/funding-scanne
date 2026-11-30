@@ -1,0 +1,56 @@
+name: Diario 4:00 a. m.
+
+# Todos los días a las 04:00 hora de Colombia (09:00 UTC):
+#   1. Guarda el historial de la corrida del día anterior y lo compara con el previo.
+#   2. Reentrena los pesos de afinidad con tus marcas hasta el final de ayer (quality gate).
+#   3. Corre el escaneo completo con los pesos resultantes y publica (Vercel redespliega).
+# GitHub puede retrasar los cron unos minutos cuando hay mucha carga.
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: diario
+  cancel-in-progress: false
+
+jobs:
+  history-train:
+    name: Historial de ayer y reentrenar
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pruebas
+        run: python -m unittest discover -s tests -t .
+      - name: Guardar historial del día anterior
+        run: python -m agents.history
+      - id: train
+        name: Reentrenar con las marcas hasta ayer (quality gate)
+        run: python -m agents.train --previous-day
+      - name: Verificar ejemplos con los pesos nuevos
+        if: steps.train.outputs.accepted == 'true'
+        run: python -m rules.cli examples/*.json
+      - name: Commit de historial, registro y pesos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/history site/data/changes.json site/data/training.json config/affinity_weights.json
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "diario: historial y entrenamiento $(TZ=America/Bogota date +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
+
+  scan:
+    name: Escanear con los pesos actualizados
+    needs: history-train
+    uses: ./.github/workflows/scan.yml
+    secrets: inherit

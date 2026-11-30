@@ -42,8 +42,8 @@ Cada oportunidad recibe un **puntaje de 0 a 100** y un **veredicto**: **APLICAR 
    - Secreto `ANTHROPIC_API_KEY` para el agente LLM.
    - Variables `ANTHROPIC_MODEL` (por defecto `claude-haiku-5-5`) y `LLM_MAX_ITEMS` (por defecto 40).
 4. **Actions → Probar fuentes → Run workflow**. Revisa la tabla del Step Summary: solo las ✅ se usarán.
-5. **Actions → Escanear → Run workflow**. Después corre solo todos los días a las 06:23 (hora de Bogotá). Cada commit redespliega Vercel.
-6. Cuando tengas al menos 8 marcas (≥ 3 «aplicaré» y ≥ 3 «no aplica»): **Actions → Entrenar**.
+5. **Actions → Escanear → Run workflow** para la primera corrida. Cada commit redespliega Vercel.
+6. **Diario 4:00 a. m.** (`daily.yml`) corre solo todos los días a las 04:00 hora de Colombia: guarda el historial del día anterior (`site/data/history/`), reentrena con tus marcas hasta ayer (quality gate: ≥ 8 marcas, ≥ 3 por clase y +0.02 de AUC) y vuelve a escanear con los pesos resultantes. **Actions → Entrenar** queda para entrenar a mano.
 
 ## Uso local
 
