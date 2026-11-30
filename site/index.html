@@ -85,6 +85,7 @@
       <label>Buscar<input id="f-q" placeholder="financiador, programa, texto…"></label>
       <label>Tema<select id="f-topic"><option value="">Todos</option></select></label>
       <label>Veredicto<select id="f-verdict"><option value="">Todos menos DESCARTAR</option><option>APLICAR YA</option><option>PREPARAR</option><option>VIGILAR</option><option>DESCARTAR</option><option value="*">Todos</option></select></label>
+      <label>Estado<select id="f-status"><option value="">Abiertas o sin confirmar</option><option value="open">Solo abiertas (fecha futura o permanente)</option><option value="proxima">Próximas a abrir</option><option value="cerrada">Cerradas</option><option value="*">Todas</option></select></label>
       <label>Tipo<select id="f-type"><option value="">Todos</option></select></label>
       <label>País / región<select id="f-country"><option value="">Todos</option></select></label>
       <label>Monto mín. (USD)<input id="f-min" type="number" min="0" step="1000" style="width:120px"></label>
@@ -154,14 +155,21 @@ function fillFilters() {
   for (const c of [...countries].sort()) $("#f-country").insertAdjacentHTML("beforeend", `<option>${esc(c)}</option>`);
 }
 
+// estado al momento de abrir el panel: una convocatoria abierta en la última corrida puede haber cerrado hoy
+function statusOf(it) { const d = daysLeft(it); return d != null && d < 0 ? "cerrada" : it.status; }
+const ST_LABEL = { abierta: "abierta", permanente: "permanente", desconocido: "sin confirmar", proxima: "próxima", cerrada: "cerrada" };
 function lastMark(id) { let m = null; for (const x of S.marks) if (x.id === id) m = x; return m; }
 
 function filtered() {
   const q = $("#f-q").value.toLowerCase(), topic = $("#f-topic").value, v = $("#f-verdict").value, type = $("#f-type").value,
-    country = $("#f-country").value, min = +$("#f-min").value || 0, onlyVer = $("#f-ver").checked;
+    country = $("#f-country").value, est = $("#f-status").value, min = +$("#f-min").value || 0, onlyVer = $("#f-ver").checked;
   let out = S.items.filter((it) => {
     const e = it.evaluation;
     if (v === "" && e.verdict === "DESCARTAR") return false;
+    const st = statusOf(it);
+    if (est === "" && !["abierta", "permanente", "desconocido"].includes(st)) return false;
+    if (est === "open" && !["abierta", "permanente"].includes(st)) return false;
+    if (["proxima", "cerrada"].includes(est) && st !== est) return false;
     if (v && v !== "*" && e.verdict !== v) return false;
     if (topic && !(it.topics || []).includes(topic)) return false;
     if (type && it.type !== type) return false;
@@ -209,7 +217,7 @@ function renderTable() {
       <td><b>${esc(it.funder)}</b><div>${esc(it.program)}</div>${it.title && it.title !== it.program ? `<div class="small muted">${esc(it.title)}</div>` : ""}</td>
       <td class="small">${esc(TYPES[it.type] || it.type)}</td>
       <td class="nowrap">${money(it.amount?.usd_max, "USD")}<div class="small muted">${money(it.amount?.cop_max, "COP")}</div></td>
-      <td class="nowrap">${esc(closeLabel(it))}${d != null ? `<div class="small muted">${d < 0 ? "cerrada" : `en ${Math.ceil(d)} días`}</div>` : ""}</td>
+      <td class="nowrap">${esc(closeLabel(it))}<div class="small muted">${d != null && d >= 0 ? `en ${Math.ceil(d)} días · ` : ""}${ST_LABEL[statusOf(it)] || statusOf(it)}</div></td>
       <td>${e.flags.map((f) => `<span class="flag ${FLAG_CLASS[f] || ""}">${f}</span>`).join("")}</td></tr>`;
   }).join("")}</tbody></table>`;
   document.querySelectorAll("#table th[data-k]").forEach((el) => el.onclick = () => { const k = el.dataset.k; S.sort = S.sort?.[0] === k ? [k, -S.sort[1]] : [k, k === "score" ? -1 : 1]; renderTable(); });
@@ -337,7 +345,7 @@ function renderAgents() {
   $("#weekly").textContent = S.weekly || "—";
 }
 
-function actionable() { return S.items.filter((it) => ["APLICAR YA", "PREPARAR"].includes(it.evaluation.verdict)); }
+function actionable() { return S.items.filter((it) => ["APLICAR YA", "PREPARAR"].includes(it.evaluation.verdict) && statusOf(it) !== "cerrada"); }
 function download(name, text, type) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); URL.revokeObjectURL(a.href); }
 $("#exp-csv").onclick = () => {
   const cols = ["veredicto", "puntaje", "financiador", "programa", "tipo", "cierre_original", "zona", "cierre_colombia", "cierre_gmt", "monto_usd", "monto_cop", "paises", "socio", "banderas", "url", "verificada_el"];
@@ -361,7 +369,7 @@ $("#exp-ics").onclick = () => {
 
 function show(tab) { document.querySelectorAll("main > section").forEach((s) => s.classList.toggle("hidden", s.id !== tab)); document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === tab)); }
 document.querySelectorAll("#tabs button").forEach((b) => b.onclick = () => { show(b.dataset.tab); renderAll(); });
-["#f-q", "#f-topic", "#f-verdict", "#f-type", "#f-country", "#f-min", "#f-ver"].forEach((s) => $(s).addEventListener("input", () => { renderKpis(); renderTable(); }));
+["#f-q", "#f-topic", "#f-verdict", "#f-status", "#f-type", "#f-country", "#f-min", "#f-ver"].forEach((s) => $(s).addEventListener("input", () => { renderKpis(); renderTable(); }));
 function renderAll() { renderKpis(); renderAlerts(); renderTable(); renderCal(); renderTrack(); renderAgents(); }
 load();
 </script>

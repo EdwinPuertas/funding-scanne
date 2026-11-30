@@ -41,6 +41,42 @@ def parse_list(page: str, base: str) -> list[dict]:
     return rows
 
 
+ESTADO_RE = re.compile(r"estado-convocatoria-([a-z_-]+)\.(?:png|jpg|svg)", re.I)
+CIERRE_ROW = re.compile(r"^\s*(cierre|fecha\s+de\s+cierre|cierre\s+de\s+la\s+convocatoria|radicaci[oó]n)", re.I)
+
+
+def cronograma_cierre(rows: list[list[dict]]) -> tuple[dict | None, str | None]:
+    """Lee la fila 'Cierre' de la tabla de cronograma (aunque la fecha ya haya pasado)."""
+    for row in rows:
+        if len(row) >= 2 and CIERRE_ROW.match(row[0]["text"]):
+            d = dates.parse_date_text(row[1]["text"])
+            if d:
+                hm = dates._time_from_text(row[1]["text"])
+                h, mi = hm if hm else (23, 59)
+                return (dates.build_deadline(f"{d.isoformat()}T{h:02d}:{mi:02d}", "America/Bogota", time_assumed=hm is None),
+                        f"{row[0]['text']}: {row[1]['text']}")
+    return None, None
+
+
+def estado_oficial(page: str) -> str | None:
+    """Minciencias muestra el estado con una imagen: estado-convocatoria-<abierta|evaluacion|cerrada|...>.png"""
+    m = ESTADO_RE.search(page or "")
+    return m.group(1).lower() if m else None
+
+
+def resolve_status(estado: str | None, dl: dict | None) -> str:
+    by_date = status_from_deadline(dl) if dl else None
+    if by_date == "cerrada":
+        return "cerrada"
+    if estado:
+        if estado.startswith("abierta"):
+            return by_date or "abierta"
+        if estado.startswith(("proxima", "próxima", "por-abrir")):
+            return "proxima"
+        return "cerrada"  # evaluacion, cerrada, resultados, publicada…
+    return by_date or "desconocido"
+
+
 @CONNECTORS.register("minciencias", description="Minciencias / SGR (sitio oficial)")
 class Minciencias(Connector):
     def fetch(self, source, ctx):
@@ -54,21 +90,27 @@ class Minciencias(Connector):
             is_sgr = bool(SGR_RE.search(f"{r['title']} {r['description']}"))
             if is_sgr != want_sgr or not r["href"] or not r["href"].startswith("https://"):
                 continue
-            detail_text, http_status = "", status
+            detail_text, dpage, rows_d, http_status = "", "", [], status
             try:
                 http_status, dpage, _ = fetch(r["href"])
-                detail_text = htmltext.parse(dpage, r["href"])["text"]
+                parsed = htmltext.parse(dpage, r["href"])
+                detail_text, rows_d = parsed["text"], parsed["rows"]
             except Exception:
                 pass
-            dl, evidence = dates.find_deadline(detail_text, "America/Bogota")
+            dl, evidence = cronograma_cierre(rows_d)
+            if not dl:
+                dl, evidence = dates.find_deadline(detail_text, "America/Bogota")
+            estado = estado_oficial(dpage)
             text = f"{r['title']}. {r['description']} {htmltext.snippet_around(detail_text, ['dirigida', 'objetivo', 'alcance'], 900)}"
             inst = ["higher_education"] if re.search(r"instituciones de educaci[oó]n superior|\bies\b|universidad", detail_text, re.I) else []
             items.append(new_item(
                 source, program=f"Convocatoria {r['number']}".strip() if r["number"] else r["title"][:80],
                 title=r["title"], url=r["href"], type_="convocatoria_publica",
-                status=status_from_deadline(dl) if dl else "desconocido",
+                status=resolve_status(estado, dl),
                 cycle=str((r["opened"] or today).year), deadline=dl, source_id=r["number"] or r["href"],
-                description=(r["description"] or r["title"]) + (f" · Evidencia de cierre: «{evidence}»" if evidence else
+                description=(r["description"] or r["title"])
+                    + (f" · Estado publicado por Minciencias: {estado}." if estado else "")
+                    + (f" · Evidencia de cierre: «{evidence}»" if evidence else
                     f" · Sin fecha de cierre legible en la página (revisar términos de referencia). Fragmento: «{htmltext.snippet_around(detail_text, ['cierre', 'cronograma'], 300)}»"),
                 amount=_amount(r["resources"]),
                 eligibility={"countries": ["CO"], "excluded_countries": [], "institution_types": inst, "stage": [],

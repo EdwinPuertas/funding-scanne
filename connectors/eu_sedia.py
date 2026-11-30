@@ -38,15 +38,23 @@ def _first(meta: dict, k: str):
     return v[0] if isinstance(v, list) and v else v
 
 
-def _deadline(raw: str | None) -> dict | None:
-    if not raw:
+def _deadline(raw) -> dict | None:
+    """deadlineDate puede venir como lista (convocatorias en dos etapas): se toma la próxima fecha
+    futura; si todas pasaron, la última (y la convocatoria queda cerrada)."""
+    vals = raw if isinstance(raw, list) else [raw]
+    ds = []
+    for v in vals:
+        try:
+            ds.append(datetime.strptime(str(v)[:10], "%Y-%m-%d").date())
+        except ValueError:
+            continue
+    if not ds:
         return None
-    try:
-        d = datetime.fromisoformat(raw.replace("Z", "+00:00").replace("+0000", "+00:00")[:25])
-    except ValueError:
-        return None
+    today = dates.now_utc().date()
+    future = sorted(d for d in ds if d >= today)
+    d = future[0] if future else max(ds)
     # El portal publica la fecha; la hora oficial de cierre suele ser 17:00 hora de Bruselas
-    return dates.build_deadline(f"{d.date().isoformat()}T17:00", "Europe/Brussels", time_assumed=True)
+    return dates.build_deadline(f"{d.isoformat()}T17:00", "Europe/Brussels", time_assumed=True)
 
 
 @CONNECTORS.register("eu_sedia", description="EU Funding & Tenders (SEDIA)")
@@ -67,8 +75,10 @@ class EuSedia(Connector):
                     continue
                 seen.add(ident)
                 title = _first(meta, "title") or r.get("summary") or ident
-                dl = _deadline(_first(meta, "deadlineDate"))
-                st = STATUS.get(str(_first(meta, "status")), status_from_deadline(dl))
+                dl = _deadline(meta.get("deadlineDate"))
+                st = status_from_deadline(dl) if dl else STATUS.get(str(_first(meta, "status")), "desconocido")
+                if st == "abierta" and STATUS.get(str(_first(meta, "status"))) == "proxima":
+                    st = "proxima"
                 desc = " ".join(filter(None, [r.get("summary"), _first(meta, "descriptionByte")]))[:1500]
                 items.append(new_item(
                     source, program=_first(meta, "callIdentifier") or ident, title=title,

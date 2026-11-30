@@ -39,19 +39,25 @@ class TestConnectors(unittest.TestCase):
     def test_eu_sedia(self):
         body = {"results": [{"summary": "Language technologies for low-resource languages", "metadata": {
             "identifier": ["HORIZON-CL4-2027-HUMAN-01-05"], "title": ["Multilingual NLP"], "callIdentifier": ["HORIZON-CL4-2027-HUMAN-01"],
-            "deadlineDate": ["2027-03-18T00:00:00.000+0000"], "status": ["31094502"]}}]}
+            "deadlineDate": ["2027-03-18T00:00:00.000+0000"], "status": ["31094502"]}},
+            {"summary": "Old call", "metadata": {"identifier": ["DIGITAL-2021-SKILLS-01"], "title": ["Old"],
+             "deadlineDate": ["2022-02-22T17:00:00.000+0100"], "status": ["31094502"]}}]}
         with mock.patch.object(sedia, "fetch", return_value=(200, json.dumps(body), {})):
             items = sedia.EuSedia().fetch({"id": "eu_sedia", "connector": "eu_sedia", "group": "apis",
                                            "funder": "Comisión Europea", "url": sedia.BASE}, CTX)
         it = items[0]
         self.assertEqual(validate(it), [])
         self.assertEqual(it["status"], "abierta")
+        self.assertEqual(it["deadline"]["local"], "2027-03-18T17:00")
+        self.assertEqual(items[1]["status"], "cerrada")  # la API la marcaba abierta, la fecha manda
         self.assertEqual(it["requirements"]["partner"], "extranjero")
         self.assertIn("horizon-cl4-2027-human-01-05", it["url"])
 
     def test_minciencias_and_sgr_split(self):
         def fake(url, **kw):
-            return 200, fix("minciencias_list.html" if url.endswith("/todas") else "minciencias_detail.html"), {}
+            if url.endswith("/todas"):
+                return 200, fix("minciencias_list.html"), {}
+            return 200, fix("minciencias_detail_cerrada.html" if "sgr" in url else "minciencias_detail.html"), {}
         base = {"connector": "minciencias", "group": "colombia", "url": "https://minciencias.gov.co/convocatorias/todas"}
         with mock.patch.object(mc, "fetch", side_effect=fake):
             mi = mc.Minciencias().fetch({**base, "id": "minciencias", "funder": "Minciencias", "mode": "minciencias"}, CTX)
@@ -64,6 +70,10 @@ class TestConnectors(unittest.TestCase):
         self.assertEqual(it["eligibility"]["institution_types"], ["higher_education"])
         self.assertTrue(it["requirements"]["cofunding"])
         self.assertEqual(it["amount"]["currency"], "COP")
+        self.assertEqual(it["status"], "abierta")
+        # SGR: fecha de cierre pasada + estado 'evaluacion' → cerrada (no se pierde la fecha)
+        self.assertEqual(sg[0]["status"], "cerrada")
+        self.assertEqual(sg[0]["deadline"]["local"], "2026-11-13T16:00")
 
     def test_official_page_verified_and_deadline(self):
         src = {"id": "schmidt_ai2050", "connector": "official_page", "group": "fundaciones", "funder": "Schmidt Sciences",
