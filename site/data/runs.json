@@ -42,5 +42,16 @@
   "VIGILAR": 51,
   "DESCARTAR": 238,
   "errors": 0
+ },
+ {
+  "at": "2026-11-30T19:52:39Z",
+  "total": 296,
+  "duplicates_removed": 91,
+  "carried_over": 0,
+  "APLICAR YA": 0,
+  "PREPARAR": 7,
+  "VIGILAR": 50,
+  "DESCARTAR": 239,
+  "errors": 0
  }
 ]

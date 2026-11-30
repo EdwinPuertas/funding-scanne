@@ -1,6 +1,6 @@
 ## Oportunidades de financiación IA · 2026-11-30
 
-**296** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 51 · DESCARTAR 238 · duplicados quitados 91
+**296** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 50 · DESCARTAR 239 · duplicados quitados 91
 
 ### Para actuar
 
