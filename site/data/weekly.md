@@ -1,12 +1,12 @@
-## Oportunidades de financiación IA · 2026-11-30
+## Oportunidades de financiación IA · 2026-12-01
 
-**296** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 50 · DESCARTAR 239 · duplicados quitados 91
+**295** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 50 · DESCARTAR 238 · duplicados quitados 92
 
 ### Para actuar
 
 | Veredicto | Puntaje | Oportunidad | Cierre (Colombia) | Monto | Banderas |
 |---|---|---|---|---|---|
-| PREPARAR | 66 | [NVIDIA – Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) | sin fecha | — | SIN_FECHA_DE_CIERRE |
+| PREPARAR | 68 | [NVIDIA – Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) | sin fecha | — | SIN_FECHA_DE_CIERRE |
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-JMO-2027-OFET-LEARNING-EU](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu) | 2027-02-03 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2026-EUED](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-eued) | 2027-02-18 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 64 | [IDRC (Canadá) – Funding opportunities](https://idrc-crdi.ca/en/funding) | 2026-11-30 23:59 (COT, UTC-5) | — | CIERRA_EN_MENOS_DE_7_DIAS |
@@ -30,7 +30,7 @@
 | cordis | apis | ok | 1 |  |
 | minciencias | colombia | ok | 3 |  |
 | sgr | colombia | ok | 2 |  |
-| innpulsa | colombia | omitida | 0 | no respondió en 'Probar fuentes': HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/ |
+| innpulsa | colombia | vacía | 0 | la fuente respondió sin oportunidades |
 | aws_research | corporativos | ok | 1 |  |
 | gcp_research | corporativos | ok | 1 |  |
 | msft_afmr | corporativos | omitida | 0 | no respondió en 'Probar fuentes': HTTP 400 en https://www.microsoft.com/en-us/research/collaboration/accelerating-foundation-models-research/ |

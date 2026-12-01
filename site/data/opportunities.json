@@ -1,17 +1,16 @@
 {
- "generated_at": "2026-11-30T19:52:39Z",
+ "generated_at": "2026-12-01T01:48:44Z",
  "items": [
   {
    "id": "nvidia-93f327bf93",
    "funder": "NVIDIA",
    "program": "Academic Grant Program",
-   "title": "Academic Grant Program for Researchers | NVIDIA NVIDIA HomeMenuMenuCloseCloseCloseCaret down iconCaret down iconCaret up iconCaret right iconCaret right iconCaret right iconCaret left iconCaret left iconCaret left iconShopping CartSearch iconArtificial Intelligence Computing Leadership from NVIDIAArtificial Intelligence Computing Leadership from NVIDIANVIDIANVIDIA",
+   "title": "Academic Grant Program",
    "cycle": null,
    "type": "creditos_nube",
    "status": "desconocido",
    "description": "I, exploring compound AI systems, and exploring systems software for AI.\n Resources available: 2 NVIDIA DGX™ Sparks and up to 30,000 NVIDIA H100 80 GB hours. \n Submit Your AI Inference, Agents, and Systems Software Project \n Apply Now \nPlease make sure you’ve read the relevant call for proposal (CFP) and understand all of the program requirements before submitting your application. Applications that don’t adhere to the proposal template won’t be reviewed. \n Proposal Resources \nBefore you craft your proposal, we highly recommend reviewing the resources below to ensure your submission meets the prerequisites. \n Proposal Template \nAll submissions must adhere to the requirements included in the proposal template.\n Read the entirety of the template carefully before getting started to ensure you understand what information is necessary to be considered. \n Level Up Your Proposal Webinar \nWatch",
    "topics": [
-    "computacion_afectiva",
     "ia_educacion",
     "ia_general"
    ],
@@ -36,7 +35,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:11Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -49,7 +48,7 @@
    "funder_history": null,
    "evaluation": {
     "id": "nvidia-93f327bf93",
-    "score": 66,
+    "score": 68,
     "verdict": "PREPARAR",
     "flags": [
      "SIN_FECHA_DE_CIERRE"
@@ -70,9 +69,9 @@
      },
      {
       "check": "afinidad",
-      "points": 18.1,
+      "points": 20.4,
       "max": 25.0,
-      "detail": "afinidad 0.23 · ia_general 0.33, ia_educacion 0.27"
+      "detail": "afinidad 0.25 · ia_general 0.32, ia_educacion 0.31"
      },
      {
       "check": "monto_esfuerzo",
@@ -105,13 +104,13 @@
       "detail": "socio: desconocido"
      }
     ],
-    "affinity": 0.2258,
+    "affinity": 0.2504,
     "topic_sims": {
-     "ia_general": 0.3289,
-     "ia_educacion": 0.2702,
-     "computacion_afectiva": 0.104,
-     "nlp": 0.0657,
-     "lenguaje_entre_culturas": 0.048,
+     "ia_general": 0.3218,
+     "ia_educacion": 0.3054,
+     "nlp": 0.0743,
+     "computacion_afectiva": 0.056,
+     "lenguaje_entre_culturas": 0.0543,
      "ia_industria": 0.0
     },
     "days_left": null,
@@ -173,7 +172,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:13Z",
+    "verified_at": "2026-12-01T01:48:25Z",
     "method": "api",
     "http_status": 200
    },
@@ -254,7 +253,7 @@
      "computacion_afectiva": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 64.8,
+    "days_left": 64.6,
     "rules_version": "0.2.0"
    }
   },
@@ -311,7 +310,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:13Z",
+    "verified_at": "2026-12-01T01:48:25Z",
     "method": "api",
     "http_status": 200
    },
@@ -392,7 +391,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 79.8,
+    "days_left": 79.6,
     "rules_version": "0.2.0"
    }
   },
@@ -400,7 +399,7 @@
    "id": "idrc-canada-d13d856f6c",
    "funder": "IDRC (Canadá)",
    "program": "Funding opportunities",
-   "title": "Funding | IDRC - International Development Research Centre",
+   "title": "Funding opportunities",
    "cycle": "2026",
    "type": "grant",
    "status": "abierta",
@@ -439,7 +438,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:02Z",
+    "verified_at": "2026-12-01T01:48:09Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -522,7 +521,7 @@
      "nlp": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 0.4,
+    "days_left": 0.1,
     "rules_version": "0.2.0"
    }
   },
@@ -530,7 +529,7 @@
    "id": "amazon-web-services-2f75acf5cc",
    "funder": "Amazon Web Services",
    "program": "Cloud Credit for Research",
-   "title": "AWS Cloud Credit for Research | AWS x facebook linkedin instagram twitch youtube podcasts email California Consumer Privacy Act (CCPA) Opt-Out Icon",
+   "title": "Cloud Credit for Research",
    "cycle": null,
    "type": "creditos_nube",
    "status": "permanente",
@@ -569,7 +568,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:02Z",
+    "verified_at": "2026-12-01T01:48:10Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -703,7 +702,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:13Z",
+    "verified_at": "2026-12-01T01:48:25Z",
     "method": "api",
     "http_status": 200
    },
@@ -784,7 +783,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 70.8,
+    "days_left": 70.6,
     "rules_version": "0.2.0"
    }
   },
@@ -842,7 +841,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:13Z",
+    "verified_at": "2026-12-01T01:48:25Z",
     "method": "api",
     "http_status": 200
    },
@@ -923,7 +922,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 162.8,
+    "days_left": 162.5,
     "rules_version": "0.2.0"
    }
   },
@@ -931,7 +930,7 @@
    "id": "google-cloud-6035b49b46",
    "funder": "Google Cloud",
    "program": "Research credits",
-   "title": "Google Cloud for Researchers | Google Cloud",
+   "title": "Research credits",
    "cycle": null,
    "type": "creditos_nube",
    "status": "desconocido",
@@ -939,7 +938,8 @@
    "topics": [
     "computacion_afectiva",
     "ia_educacion",
-    "ia_general"
+    "ia_general",
+    "nlp"
    ],
    "amount": null,
    "deadline": null,
@@ -962,7 +962,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:10Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -1031,14 +1031,14 @@
       "detail": "socio: desconocido"
      }
     ],
-    "affinity": 0.153,
+    "affinity": 0.1534,
     "topic_sims": {
-     "ia_general": 0.288,
-     "ia_educacion": 0.1483,
-     "computacion_afectiva": 0.0973,
-     "nlp": 0.0796,
-     "ia_industria": 0.059,
-     "lenguaje_entre_culturas": 0.0412
+     "ia_general": 0.2883,
+     "ia_educacion": 0.1499,
+     "computacion_afectiva": 0.0983,
+     "nlp": 0.0804,
+     "ia_industria": 0.0596,
+     "lenguaje_entre_culturas": 0.0417
     },
     "days_left": null,
     "rules_version": "0.2.0"
@@ -1048,7 +1048,7 @@
    "id": "wellcome-3c8b9c10c9",
    "funder": "Wellcome",
    "program": "Research funding schemes",
-   "title": "Research Funding Opportunities - Grant Funding | WellcomeWellcome homeWellcome home",
+   "title": "Research funding schemes",
    "cycle": null,
    "type": "grant",
    "status": "permanente",
@@ -1078,7 +1078,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:02Z",
+    "verified_at": "2026-12-01T01:48:09Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -1208,7 +1208,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -1286,7 +1286,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 46.4,
+    "days_left": 46.1,
     "rules_version": "0.2.0"
    }
   },
@@ -1340,7 +1340,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -1418,7 +1418,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 51.4,
+    "days_left": 51.1,
     "rules_version": "0.2.0"
    }
   },
@@ -1472,7 +1472,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -1550,7 +1550,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 115.3,
+    "days_left": 115.1,
     "rules_version": "0.2.0"
    }
   },
@@ -1607,7 +1607,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -1688,7 +1688,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 44.8,
+    "days_left": 44.6,
     "rules_version": "0.2.0"
    }
   },
@@ -1719,7 +1719,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:10Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -1855,7 +1855,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -1933,7 +1933,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 18207.3,
+    "days_left": 18207.1,
     "rules_version": "0.2.0"
    }
   },
@@ -1991,7 +1991,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -2072,7 +2072,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 296.8,
+    "days_left": 296.5,
     "rules_version": "0.2.0"
    }
   },
@@ -2126,7 +2126,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -2204,7 +2204,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 11.4,
+    "days_left": 11.1,
     "rules_version": "0.2.0"
    }
   },
@@ -2263,7 +2263,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -2344,7 +2344,145 @@
      "nlp": 0.0,
      "computacion_afectiva": 0.0
     },
-    "days_left": 44.8,
+    "days_left": 44.6,
+    "rules_version": "0.2.0"
+   }
+  },
+  {
+   "id": "comision-europea-funding-80e742f15e",
+   "funder": "Comisión Europea – Funding & Tenders",
+   "program": "HORIZON-NATURE-2027-02",
+   "title": "Cost-effective biodiversity monitoring for EU policies",
+   "cycle": "2027",
+   "type": "grant",
+   "status": "abierta",
+   "description": "Cost-effective biodiversity monitoring for EU policies <p class=\"topicdescriptionkind\">Expected Outcome:</p><p>Proposals are expected to contribute to <strong>all</strong> the following expected outcomes:</p><ul level=\"0\"><li>more precise and more efficient biodiversity monitoring schemes, building on advanced technologies and more abundant data, are available;</li><li>policymakers and relevant competent authorities have more efficient and user-friendly tools at their disposal to implement and evaluate results of the EU environmental legislation, leading to simplification of policy implementation and better protection and restoration of ecosystems. </li> </ul><p class=\"topicdescriptionkind\">Scope:</p><p>The implementation of the EU environmental legislation, in particular the Nature Restoration Regulation (NRR), the Soil Monitoring Law (SML) and the EU Water Framework Directive (WFD), requires precise monitoring of biodiversity to ensure that objectives are met. For instance, under the NRR, Member States are required to monitor annually the abundance and diversity of pollinator species using a specific monitoring method. Under the WFD implementation, the determination of ecological status of freshwater ecosystems is based on biodiversity monitoring. Under the SML, Member States have to monitor mandatorily the diversity of fungi and bacteria in soil through DNA metabarcoding, and optionally of archaea, protists and other relevant soil organisms. Data from these monitoring sche",
+   "topics": [
+    "lenguaje_entre_culturas"
+   ],
+   "amount": null,
+   "deadline": {
+    "local": "2027-01-14T17:00",
+    "tz": "Europe/Brussels",
+    "utc": "2027-01-14T16:00:00Z",
+    "colombia": "2027-01-14 11:00 (COT, UTC-5)",
+    "gmt": "2027-01-14 16:00 GMT",
+    "time_assumed": true,
+    "rolling": false
+   },
+   "eligibility": {
+    "countries": [
+     "EU",
+     "ASSOCIATED"
+    ],
+    "excluded_countries": [],
+    "institution_types": [
+     "any"
+    ],
+    "stage": [],
+    "confidence": "inferida",
+    "notes": "Colombia: revisar Anexo General B (países con financiación automática) y si el tema exige consorcio europeo."
+   },
+   "requirements": {
+    "partner": "extranjero",
+    "cofunding": null,
+    "cofunding_pct": null,
+    "languages": [
+     "en"
+    ]
+   },
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-02-05",
+   "source": {
+    "connector": "eu_sedia",
+    "cfg_id": "eu_sedia",
+    "group": "apis",
+    "source_id": "HORIZON-NATURE-2027-02-05",
+    "fetched_url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
+   },
+   "verification": {
+    "status": "verificada",
+    "verified_at": "2026-12-01T01:48:19Z",
+    "method": "api",
+    "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Bruselas",
+    "country": "BE",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "funder_history": {
+    "score": 0.3,
+    "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia"
+   },
+   "evaluation": {
+    "id": "comision-europea-funding-80e742f15e",
+    "score": 54,
+    "verdict": "VIGILAR",
+    "flags": [
+     "REQUIERE_SOCIO_EXTRANJERO"
+    ],
+    "warnings": [],
+    "checks": [
+     {
+      "check": "elegibilidad_geo",
+      "points": 0.0,
+      "max": 20.0,
+      "detail": "probablemente solo ASSOCIATED, EU (inferido)"
+     },
+     {
+      "check": "elegibilidad_inst",
+      "points": 15.0,
+      "max": 15.0,
+      "detail": "admite any"
+     },
+     {
+      "check": "afinidad",
+      "points": 15.2,
+      "max": 25.0,
+      "detail": "afinidad 0.19 · lenguaje_entre_culturas 0.26, nlp 0.00"
+     },
+     {
+      "check": "monto_esfuerzo",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "monto no publicado"
+     },
+     {
+      "check": "tiempo_cierre",
+      "points": 10.0,
+      "max": 10.0,
+      "detail": "cierra en 45 días: tiempo suficiente"
+     },
+     {
+      "check": "historial_latam",
+      "points": 3.0,
+      "max": 10.0,
+      "detail": "CORDIS: 0 proyectos de IA con participación de Colombia"
+     },
+     {
+      "check": "idioma",
+      "points": 5.0,
+      "max": 5.0,
+      "detail": "idiomas: en"
+     },
+     {
+      "check": "socio",
+      "points": 2.0,
+      "max": 5.0,
+      "detail": "socio: extranjero"
+     }
+    ],
+    "affinity": 0.1942,
+    "topic_sims": {
+     "lenguaje_entre_culturas": 0.2577,
+     "nlp": 0.0,
+     "computacion_afectiva": 0.0,
+     "ia_educacion": 0.0,
+     "ia_industria": 0.0,
+     "ia_general": 0.0
+    },
+    "days_left": 44.6,
     "rules_version": "0.2.0"
    }
   },
@@ -2401,7 +2539,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -2482,7 +2620,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 41.8,
+    "days_left": 41.6,
     "rules_version": "0.2.0"
    }
   },
@@ -2540,7 +2678,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -2621,7 +2759,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 211.8,
+    "days_left": 211.5,
     "rules_version": "0.2.0"
    }
   },
@@ -2679,7 +2817,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -2760,7 +2898,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 288.8,
+    "days_left": 288.5,
     "rules_version": "0.2.0"
    }
   },
@@ -2818,7 +2956,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -2899,7 +3037,7 @@
      "computacion_afectiva": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 85.8,
+    "days_left": 85.6,
     "rules_version": "0.2.0"
    }
   },
@@ -2956,7 +3094,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -3037,7 +3175,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 77.8,
+    "days_left": 77.6,
     "rules_version": "0.2.0"
    }
   },
@@ -3083,7 +3221,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -3221,7 +3359,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -3302,7 +3440,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 107.8,
+    "days_left": 107.6,
     "rules_version": "0.2.0"
    }
   },
@@ -3361,7 +3499,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -3442,7 +3580,7 @@
      "computacion_afectiva": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 93.8,
+    "days_left": 93.6,
     "rules_version": "0.2.0"
    }
   },
@@ -3450,7 +3588,7 @@
    "id": "fundacion-bbva-9fb7b5a6ac",
    "funder": "Fundación BBVA",
    "program": "Convocatorias",
-   "title": "Convocatorias a becas, ayudas a proyectos científicos y premios 2026",
+   "title": "Convocatorias",
    "cycle": null,
    "type": "premio",
    "status": "desconocido",
@@ -3472,7 +3610,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:02Z",
+    "verified_at": "2026-12-01T01:48:09Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -3607,7 +3745,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -3685,7 +3823,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 542.3,
+    "days_left": 542.1,
     "rules_version": "0.2.0"
    }
   },
@@ -3744,7 +3882,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -3825,7 +3963,7 @@
      "ia_industria": 0.0449,
      "computacion_afectiva": 0.0
     },
-    "days_left": 77.8,
+    "days_left": 77.6,
     "rules_version": "0.2.0"
    }
   },
@@ -3833,7 +3971,7 @@
    "id": "schmidt-sciences-4c9858fc2a",
    "funder": "Schmidt Sciences",
    "program": "AI2050",
-   "title": "Second Cohort of AI2050 Early Career Fellows Named By Schmidt Sciences - Schmidt Sciences",
+   "title": "AI2050",
    "cycle": null,
    "type": "beca",
    "status": "desconocido",
@@ -3857,7 +3995,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:10Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -3997,7 +4135,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -4078,7 +4216,7 @@
      "computacion_afectiva": 0.0601,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 294.8,
+    "days_left": 294.5,
     "rules_version": "0.2.0"
    }
   },
@@ -4138,7 +4276,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:13Z",
+    "verified_at": "2026-12-01T01:48:25Z",
     "method": "api",
     "http_status": 200
    },
@@ -4219,7 +4357,7 @@
      "nlp": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 218.8,
+    "days_left": 218.5,
     "rules_version": "0.2.0"
    }
   },
@@ -4273,7 +4411,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -4351,7 +4489,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 66.4,
+    "days_left": 66.1,
     "rules_version": "0.2.0"
    }
   },
@@ -4405,7 +4543,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -4483,7 +4621,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 73.4,
+    "days_left": 73.1,
     "rules_version": "0.2.0"
    }
   },
@@ -4542,7 +4680,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -4623,19 +4761,19 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 161.8,
+    "days_left": 161.5,
     "rules_version": "0.2.0"
    }
   },
   {
-   "id": "comision-europea-funding-255df5b6ad",
+   "id": "comision-europea-funding-3d409002da",
    "funder": "Comisión Europea – Funding & Tenders",
    "program": "ERASMUS-EDU-2027-VIRT-EXCH",
-   "title": "Erasmus+ Virtual Exchanges in Neighborhood East",
+   "title": "Erasmus+ Virtual Exchanges in Western Balkans",
    "cycle": "2027",
    "type": "grant",
    "status": "proxima",
-   "description": "Erasmus+ Virtual Exchanges in Neighborhood East <p class=\"topicdescriptionkind\">Objective:</p><p>Many young people - especially in third countries - have no access to physical mobility. Hence the goal to expand the reach and scope of Erasmus+, based on the experience of the 2018-2020 virtual exchange pilot project. </p><p>Erasmus+ Virtual Exchanges are online people-to-people activities that promote intercultural dialogue and soft skills development between individuals from third countries not associated to the Programme, EU Member States or third countries associated to the Programme. They take place in small groups and are always moderated by a trained facilitator. </p><p>The specific objectives are the following: </p><p>• Encouraging intercultural dialogue with people from third countries not associated to the Programme and increasing tolerance through online people-to-people interactions, building on digital, accessible and inclusive youth-friendly technologies; </p><p>• Promoting various types of virtual exchanges as a complement to Erasmus+ physical mobility, allowing more young people to benefit from intercultural and international experience and enabling to further engage young people in intercultural dialogue and improve their soft skills as set out in the Digital Education Action Plan; </p><p>• Enhancing critical thinking and media literacy, particularly in the use of internet and social media, such as to counter discrimination, indoctrination, polarisation and viol",
+   "description": "Erasmus+ Virtual Exchanges in Western Balkans <p class=\"topicdescriptionkind\">Objective:</p><p>Many young people - especially in third countries - have no access to physical mobility. Hence the goal to expand the reach and scope of Erasmus+, based on the experience of the 2018-2020 virtual exchange pilot project.</p><p>Erasmus+ Virtual Exchanges are online people-to-people activities that promote intercultural dialogue and soft skills development between individuals from third countries not associated to the Programme, EU Member States or third countries associated to the Programme. They take place in small groups and are always moderated by a trained facilitator.</p><p>The specific objectives are the following:</p><p>• Encouraging intercultural dialogue with people from third countries not associated to the Programme and increasing tolerance through online people-to-people interactions, building on digital, accessible and inclusive youth-friendly technologies;</p><p>• Promoting various types of virtual exchanges as a complement to Erasmus+ physical mobility, allowing more young people to benefit from intercultural and international experience and enabling to further engage young people in intercultural dialogue and improve their soft skills as set out in the Digital Education Action Plan;</p><p>• Enhancing critical thinking and media literacy, particularly in the use of internet and social media, such as to counter discrimination, indoctrination, polarisation and violent rad",
    "topics": [
     "ia_educacion",
     "ia_industria",
@@ -4672,17 +4810,17 @@
      "en"
     ]
    },
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-virt-exch-ne",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-virt-exch-wb",
    "source": {
     "connector": "eu_sedia",
     "cfg_id": "eu_sedia",
     "group": "apis",
-    "source_id": "ERASMUS-EDU-2027-VIRT-EXCH-NE",
+    "source_id": "ERASMUS-EDU-2027-VIRT-EXCH-WB",
     "fetched_url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:13Z",
+    "verified_at": "2026-12-01T01:48:25Z",
     "method": "api",
     "http_status": 200
    },
@@ -4697,7 +4835,7 @@
     "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia"
    },
    "evaluation": {
-    "id": "comision-europea-funding-255df5b6ad",
+    "id": "comision-europea-funding-3d409002da",
     "score": 49,
     "verdict": "VIGILAR",
     "flags": [
@@ -4763,7 +4901,7 @@
      "computacion_afectiva": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 315.8,
+    "days_left": 315.5,
     "rules_version": "0.2.0"
    }
   },
@@ -4822,7 +4960,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -4903,120 +5041,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 71.8,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
-   "id": "patrick-j-mcgovern-found-8e5e3a4f7d",
-   "funder": "Patrick J. McGovern Foundation",
-   "program": "AI for Public Purpose",
-   "title": "Patrick J McGovern Foundation | AI for Social Good",
-   "cycle": null,
-   "type": "grant",
-   "status": "desconocido",
-   "description": "a stewardship, and ethical technology\n Innovate technology, AI, and data solutions for pressing global challenges\nLegacy of Patrick J. McGovern\nThe Pages of Tech History\nDecember 4, 1968\nA tumultuous series of court hearings granted a software patent to two engineers and helped establish the legality of software patents.\nMore Tech History Stories\n\"Shoot for the stars, and if you land on the moon, we'll all be better for it.\"\nPatrick J. McGovern\nAugust 11, 1937 - March 19, 2014\n Our Legacy\nNews + Insights\nA New Code for AI: Watch Vilas Dhar’s TEDxPaloAlto Talk\nTech for Good\nThe Fight Over AI Is Really a Fight Over Who Governs\nIn the News\nCan AI Really Support Missions? Some Nonprofits Are Betting It Can\nIn the News\n All News & Insights",
-   "topics": [
-    "ia_educacion",
-    "ia_general",
-    "lenguaje_entre_culturas"
-   ],
-   "amount": null,
-   "deadline": null,
-   "eligibility": null,
-   "requirements": null,
-   "url": "https://www.mcgovern.org/",
-   "source": {
-    "connector": "official_page",
-    "cfg_id": "mcgovern",
-    "group": "fundaciones",
-    "source_id": "mcgovern",
-    "fetched_url": null
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-11-30T19:52:02Z",
-    "method": "pagina_oficial",
-    "http_status": 200
-   },
-   "llm": {
-    "error": "HTTP Error 401: Unauthorized"
-   },
-   "funder_hq": {
-    "city": "Boston",
-    "country": "US",
-    "lat": 42.3601,
-    "lng": -71.0589
-   },
-   "funder_history": null,
-   "evaluation": {
-    "id": "patrick-j-mcgovern-found-8e5e3a4f7d",
-    "score": 49,
-    "verdict": "VIGILAR",
-    "flags": [
-     "SIN_FECHA_DE_CIERRE"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 10.0,
-      "max": 20.0,
-      "detail": "países no indicados"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 7.5,
-      "max": 15.0,
-      "detail": "tipo de institución no indicado"
-     },
-     {
-      "check": "afinidad",
-      "points": 11.1,
-      "max": 25.0,
-      "detail": "afinidad 0.15 · ia_general 0.29, ia_educacion 0.16"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "sin fecha de cierre publicada"
-     },
-     {
-      "check": "historial_latam",
-      "points": 5.0,
-      "max": 10.0,
-      "detail": "sin datos de historial"
-     },
-     {
-      "check": "idioma",
-      "points": 4.0,
-      "max": 5.0,
-      "detail": "idioma no indicado"
-     },
-     {
-      "check": "socio",
-      "points": 3.0,
-      "max": 5.0,
-      "detail": "socio: desconocido"
-     }
-    ],
-    "affinity": 0.1494,
-    "topic_sims": {
-     "ia_general": 0.2928,
-     "ia_educacion": 0.1643,
-     "lenguaje_entre_culturas": 0.1096,
-     "ia_industria": 0.0441,
-     "nlp": 0.0,
-     "computacion_afectiva": 0.0
-    },
-    "days_left": null,
+    "days_left": 71.6,
     "rules_version": "0.2.0"
    }
   },
@@ -5074,7 +5099,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -5155,7 +5180,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 14.8,
+    "days_left": 14.6,
     "rules_version": "0.2.0"
    }
   },
@@ -5214,7 +5239,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -5295,7 +5320,7 @@
      "nlp": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 78.8,
+    "days_left": 78.6,
     "rules_version": "0.2.0"
    }
   },
@@ -5353,7 +5378,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -5434,7 +5459,7 @@
      "computacion_afectiva": 0.0427,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 63.8,
+    "days_left": 63.6,
     "rules_version": "0.2.0"
    }
   },
@@ -5491,7 +5516,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -5572,7 +5597,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 196.8,
+    "days_left": 196.5,
     "rules_version": "0.2.0"
    }
   },
@@ -5632,7 +5657,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:13Z",
+    "verified_at": "2026-12-01T01:48:25Z",
     "method": "api",
     "http_status": 200
    },
@@ -5713,7 +5738,7 @@
      "ia_industria": 0.0343,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 58.8,
+    "days_left": 58.6,
     "rules_version": "0.2.0"
    }
   },
@@ -5771,7 +5796,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -5852,7 +5877,120 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 288.8,
+    "days_left": 288.5,
+    "rules_version": "0.2.0"
+   }
+  },
+  {
+   "id": "patrick-j-mcgovern-found-8e5e3a4f7d",
+   "funder": "Patrick J. McGovern Foundation",
+   "program": "AI for Public Purpose",
+   "title": "AI for Public Purpose",
+   "cycle": null,
+   "type": "grant",
+   "status": "desconocido",
+   "description": "a stewardship, and ethical technology\n Innovate technology, AI, and data solutions for pressing global challenges\nLegacy of Patrick J. McGovern\nThe Pages of Tech History\nDecember 4, 1968\nA tumultuous series of court hearings granted a software patent to two engineers and helped establish the legality of software patents.\nMore Tech History Stories\n\"Shoot for the stars, and if you land on the moon, we'll all be better for it.\"\nPatrick J. McGovern\nAugust 11, 1937 - March 19, 2014\n Our Legacy\nNews + Insights\nA New Code for AI: Watch Vilas Dhar’s TEDxPaloAlto Talk\nTech for Good\nThe Fight Over AI Is Really a Fight Over Who Governs\nIn the News\nCan AI Really Support Missions? Some Nonprofits Are Betting It Can\nIn the News\n All News & Insights",
+   "topics": [
+    "ia_educacion",
+    "ia_general",
+    "lenguaje_entre_culturas"
+   ],
+   "amount": null,
+   "deadline": null,
+   "eligibility": null,
+   "requirements": null,
+   "url": "https://www.mcgovern.org/",
+   "source": {
+    "connector": "official_page",
+    "cfg_id": "mcgovern",
+    "group": "fundaciones",
+    "source_id": "mcgovern",
+    "fetched_url": null
+   },
+   "verification": {
+    "status": "verificada",
+    "verified_at": "2026-12-01T01:48:09Z",
+    "method": "pagina_oficial",
+    "http_status": 200
+   },
+   "llm": {
+    "error": "HTTP Error 401: Unauthorized"
+   },
+   "funder_hq": {
+    "city": "Boston",
+    "country": "US",
+    "lat": 42.3601,
+    "lng": -71.0589
+   },
+   "funder_history": null,
+   "evaluation": {
+    "id": "patrick-j-mcgovern-found-8e5e3a4f7d",
+    "score": 48,
+    "verdict": "VIGILAR",
+    "flags": [
+     "SIN_FECHA_DE_CIERRE"
+    ],
+    "warnings": [],
+    "checks": [
+     {
+      "check": "elegibilidad_geo",
+      "points": 10.0,
+      "max": 20.0,
+      "detail": "países no indicados"
+     },
+     {
+      "check": "elegibilidad_inst",
+      "points": 7.5,
+      "max": 15.0,
+      "detail": "tipo de institución no indicado"
+     },
+     {
+      "check": "afinidad",
+      "points": 10.8,
+      "max": 25.0,
+      "detail": "afinidad 0.15 · ia_general 0.27, ia_educacion 0.17"
+     },
+     {
+      "check": "monto_esfuerzo",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "monto no publicado"
+     },
+     {
+      "check": "tiempo_cierre",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "sin fecha de cierre publicada"
+     },
+     {
+      "check": "historial_latam",
+      "points": 5.0,
+      "max": 10.0,
+      "detail": "sin datos de historial"
+     },
+     {
+      "check": "idioma",
+      "points": 4.0,
+      "max": 5.0,
+      "detail": "idioma no indicado"
+     },
+     {
+      "check": "socio",
+      "points": 3.0,
+      "max": 5.0,
+      "detail": "socio: desconocido"
+     }
+    ],
+    "affinity": 0.1469,
+    "topic_sims": {
+     "ia_general": 0.2701,
+     "ia_educacion": 0.172,
+     "lenguaje_entre_culturas": 0.1147,
+     "ia_industria": 0.0462,
+     "nlp": 0.0,
+     "computacion_afectiva": 0.0
+    },
+    "days_left": null,
     "rules_version": "0.2.0"
    }
   },
@@ -5907,7 +6045,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -5985,7 +6123,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 80.4,
+    "days_left": 80.1,
     "rules_version": "0.2.0"
    }
   },
@@ -6040,7 +6178,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -6118,7 +6256,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 73.4,
+    "days_left": 73.1,
     "rules_version": "0.2.0"
    }
   },
@@ -6173,7 +6311,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -6251,7 +6389,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 78.4,
+    "days_left": 78.1,
     "rules_version": "0.2.0"
    }
   },
@@ -6310,7 +6448,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -6391,145 +6529,7 @@
      "ia_industria": 0.0546,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 289.8,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
-   "id": "comision-europea-funding-a9eda6b0be",
-   "funder": "Comisión Europea – Funding & Tenders",
-   "program": "HORIZON-NATURE-2027-02",
-   "title": "Living labs co-creating solutions for the restoration of ecosystems addressing implementation bottlenecks and improving resilience to risks",
-   "cycle": "2027",
-   "type": "grant",
-   "status": "abierta",
-   "description": "Living labs co-creating solutions for the restoration of ecosystems addressing implementation bottlenecks and improving resilience to risks <p class=\"topicdescriptionkind\">Expected Outcome:</p><p>Proposals are expected to contribute to<strong> all </strong>of the following expected outcomes:</p><ul level=\"0\"><li>stakeholders are empowered to co-create, deploy and replicate viable ecosystem restoration measures leading to their wider uptake, with solutions to address implementation bottlenecks and financing issues;</li><li>competent authorities in charge of implementing the EU Nature Restoration Regulation (NRR) can design and reuse effective deployment frameworks, informed by evidence and lessons generated through living labs across different contexts;</li><li>social, economic and environmental co-benefits, risks and trade-offs of nature restoration activities are demonstrated, addressed and made explicit to support informed decision-making and scaling, including, where appropriate, potential One Health aspects.</li></ul><p class=\"topicdescriptionkind\">Scope:</p><p>The NRR requires Member States to put in place area-based restoration measures, including Nature-based solutions, as highlighted and recommended in both the EU Climate adaptation strategy and in the European Water Resilience Strategy. Notably measures to implement the NRR article 9 on free-flowing rivers support the objectives of the European Water Resilience Strategy to restore and protect the water cycle, and the",
-   "topics": [
-    "computacion_afectiva"
-   ],
-   "amount": null,
-   "deadline": {
-    "local": "2027-01-14T17:00",
-    "tz": "Europe/Brussels",
-    "utc": "2027-01-14T16:00:00Z",
-    "colombia": "2027-01-14 11:00 (COT, UTC-5)",
-    "gmt": "2027-01-14 16:00 GMT",
-    "time_assumed": true,
-    "rolling": false
-   },
-   "eligibility": {
-    "countries": [
-     "EU",
-     "ASSOCIATED"
-    ],
-    "excluded_countries": [],
-    "institution_types": [
-     "any"
-    ],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Colombia: revisar Anexo General B (países con financiación automática) y si el tema exige consorcio europeo."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-02-02",
-   "source": {
-    "connector": "eu_sedia",
-    "cfg_id": "eu_sedia",
-    "group": "apis",
-    "source_id": "HORIZON-NATURE-2027-02-02",
-    "fetched_url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "funder_hq": {
-    "city": "Bruselas",
-    "country": "BE",
-    "lat": 50.8503,
-    "lng": 4.3517
-   },
-   "funder_history": {
-    "score": 0.3,
-    "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia"
-   },
-   "evaluation": {
-    "id": "comision-europea-funding-a9eda6b0be",
-    "score": 47,
-    "verdict": "VIGILAR",
-    "flags": [
-     "REQUIERE_SOCIO_EXTRANJERO"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo ASSOCIATED, EU (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 15.0,
-      "max": 15.0,
-      "detail": "admite any"
-     },
-     {
-      "check": "afinidad",
-      "points": 8.2,
-      "max": 25.0,
-      "detail": "afinidad 0.12 · computacion_afectiva 0.16, nlp 0.00"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 10.0,
-      "max": 10.0,
-      "detail": "cierra en 45 días: tiempo suficiente"
-     },
-     {
-      "check": "historial_latam",
-      "points": 3.0,
-      "max": 10.0,
-      "detail": "CORDIS: 0 proyectos de IA con participación de Colombia"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.1185,
-    "topic_sims": {
-     "computacion_afectiva": 0.1572,
-     "nlp": 0.0,
-     "lenguaje_entre_culturas": 0.0,
-     "ia_educacion": 0.0,
-     "ia_industria": 0.0,
-     "ia_general": 0.0
-    },
-    "days_left": 44.8,
+    "days_left": 289.5,
     "rules_version": "0.2.0"
    }
   },
@@ -6587,7 +6587,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -6668,7 +6668,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 63.8,
+    "days_left": 63.6,
     "rules_version": "0.2.0"
    }
   },
@@ -6725,7 +6725,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -6806,7 +6806,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 48.8,
+    "days_left": 48.6,
     "rules_version": "0.2.0"
    }
   },
@@ -6814,7 +6814,7 @@
    "id": "coefficient-giving-antes-902bd9d99c",
    "funder": "Coefficient Giving (antes Open Philanthropy)",
    "program": "Convocatorias abiertas",
-   "title": "Funds | Coefficient Giving",
+   "title": "Convocatorias abiertas",
    "cycle": null,
    "type": "grant",
    "status": "desconocido",
@@ -6839,7 +6839,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:02Z",
+    "verified_at": "2026-12-01T01:48:09Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -6974,7 +6974,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -7052,7 +7052,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 121.3,
+    "days_left": 121.1,
     "rules_version": "0.2.0"
    }
   },
@@ -7106,7 +7106,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -7184,7 +7184,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18207.3,
+    "days_left": 18207.1,
     "rules_version": "0.2.0"
    }
   },
@@ -7238,7 +7238,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -7316,7 +7316,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 239.3,
+    "days_left": 239.1,
     "rules_version": "0.2.0"
    }
   },
@@ -7374,7 +7374,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -7455,7 +7455,7 @@
      "computacion_afectiva": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 196.8,
+    "days_left": 196.5,
     "rules_version": "0.2.0"
    }
   },
@@ -7514,7 +7514,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -7595,7 +7595,7 @@
      "computacion_afectiva": 0.0508,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 296.8,
+    "days_left": 296.5,
     "rules_version": "0.2.0"
    }
   },
@@ -7617,9 +7617,9 @@
     "currency": "COP",
     "usd_min": null,
     "cop_min": null,
-    "usd_max": 30961952.92,
-    "cop_max": 109000000005,
-    "fx_date": "Mon, 30 Nov 2026 00:02:32 +0000",
+    "usd_max": 31227382.8,
+    "cop_max": 109000000007,
+    "fx_date": "Tue, 01 Dec 2026 00:02:31 +0000",
     "fx_source": "open.er-api.com"
    },
    "deadline": {
@@ -7661,7 +7661,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:23Z",
+    "verified_at": "2026-12-01T01:48:20Z",
     "method": "scrape",
     "http_status": 200
    },
@@ -7706,7 +7706,7 @@
       "check": "monto_esfuerzo",
       "points": 9.3,
       "max": 10.0,
-      "detail": "hasta USD 30,961,953 · esfuerzo ×1.2"
+      "detail": "hasta USD 31,227,383 · esfuerzo ×1.2"
      },
      {
       "check": "tiempo_cierre",
@@ -7742,7 +7742,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -44.9,
+    "days_left": -45.2,
     "rules_version": "0.2.0"
    }
   },
@@ -7765,9 +7765,9 @@
     "currency": "COP",
     "usd_min": null,
     "cop_min": null,
-    "usd_max": 198838229.75,
-    "cop_max": 699999999992,
-    "fx_date": "Mon, 30 Nov 2026 00:02:32 +0000",
+    "usd_max": 200542825.31,
+    "cop_max": 700000000005,
+    "fx_date": "Tue, 01 Dec 2026 00:02:31 +0000",
     "fx_source": "open.er-api.com"
    },
    "deadline": {
@@ -7809,7 +7809,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:17Z",
+    "verified_at": "2026-12-01T01:48:20Z",
     "method": "scrape",
     "http_status": 200
    },
@@ -7854,7 +7854,7 @@
       "check": "monto_esfuerzo",
       "points": 10.0,
       "max": 10.0,
-      "detail": "hasta USD 198,838,230 · esfuerzo ×1.2"
+      "detail": "hasta USD 200,542,825 · esfuerzo ×1.2"
      },
      {
       "check": "tiempo_cierre",
@@ -7890,7 +7890,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -27.0,
+    "days_left": -27.2,
     "rules_version": "0.2.0"
    }
   },
@@ -7947,7 +7947,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:14Z",
+    "verified_at": "2026-12-01T01:48:20Z",
     "method": "scrape",
     "http_status": 200
    },
@@ -8028,7 +8028,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -17.0,
+    "days_left": -17.2,
     "rules_version": "0.2.0"
    }
   },
@@ -8084,7 +8084,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:11Z",
+    "verified_at": "2026-12-01T01:48:20Z",
     "method": "scrape",
     "http_status": 200
    },
@@ -8165,7 +8165,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -17.0,
+    "days_left": -17.2,
     "rules_version": "0.2.0"
    }
   },
@@ -8185,9 +8185,9 @@
     "currency": "COP",
     "usd_min": null,
     "cop_min": null,
-    "usd_max": 7980455.42,
-    "cop_max": 28094792440,
-    "fx_date": "Mon, 30 Nov 2026 00:02:32 +0000",
+    "usd_max": 8048870.08,
+    "cop_max": 28094792458,
+    "fx_date": "Tue, 01 Dec 2026 00:02:31 +0000",
     "fx_source": "open.er-api.com"
    },
    "deadline": {
@@ -8229,7 +8229,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:20Z",
+    "verified_at": "2026-12-01T01:48:20Z",
     "method": "scrape",
     "http_status": 200
    },
@@ -8274,7 +8274,7 @@
       "check": "monto_esfuerzo",
       "points": 8.5,
       "max": 10.0,
-      "detail": "hasta USD 7,980,455 · esfuerzo ×1.2"
+      "detail": "hasta USD 8,048,870 · esfuerzo ×1.2"
      },
      {
       "check": "tiempo_cierre",
@@ -8310,7 +8310,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -38.0,
+    "days_left": -38.2,
     "rules_version": "0.2.0"
    }
   },
@@ -8368,7 +8368,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -8450,7 +8450,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -986.2,
+    "days_left": -986.4,
     "rules_version": "0.2.0"
    }
   },
@@ -8507,7 +8507,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -8589,7 +8589,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1182.2,
+    "days_left": -1182.5,
     "rules_version": "0.2.0"
    }
   },
@@ -8647,7 +8647,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -8729,7 +8729,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1161.2,
+    "days_left": -1161.5,
     "rules_version": "0.2.0"
    }
   },
@@ -8786,7 +8786,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -8868,7 +8868,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -993.2,
+    "days_left": -993.4,
     "rules_version": "0.2.0"
    }
   },
@@ -8923,7 +8923,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -9001,7 +9001,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 338.3,
+    "days_left": 338.1,
     "rules_version": "0.2.0"
    }
   },
@@ -9059,7 +9059,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -9140,7 +9140,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 294.8,
+    "days_left": 294.5,
     "rules_version": "0.2.0"
    }
   },
@@ -9197,7 +9197,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:13Z",
+    "verified_at": "2026-12-01T01:48:25Z",
     "method": "api",
     "http_status": 200
    },
@@ -9278,7 +9278,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 189.8,
+    "days_left": 189.5,
     "rules_version": "0.2.0"
    }
   },
@@ -9336,7 +9336,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -9417,7 +9417,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 63.8,
+    "days_left": 63.6,
     "rules_version": "0.2.0"
    }
   },
@@ -9472,7 +9472,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -9550,7 +9550,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 126.3,
+    "days_left": 126.1,
     "rules_version": "0.2.0"
    }
   },
@@ -9605,7 +9605,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -9683,7 +9683,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 281.3,
+    "days_left": 281.1,
     "rules_version": "0.2.0"
    }
   },
@@ -9738,7 +9738,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -9816,7 +9816,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 281.3,
+    "days_left": 281.1,
     "rules_version": "0.2.0"
    }
   },
@@ -9870,7 +9870,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -9948,7 +9948,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 71.4,
+    "days_left": 71.1,
     "rules_version": "0.2.0"
    }
   },
@@ -10002,7 +10002,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -10080,7 +10080,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 70.4,
+    "days_left": 70.1,
     "rules_version": "0.2.0"
    }
   },
@@ -10138,7 +10138,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -10219,7 +10219,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 289.8,
+    "days_left": 289.5,
     "rules_version": "0.2.0"
    }
   },
@@ -10277,7 +10277,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -10358,7 +10358,7 @@
      "computacion_afectiva": 0.0,
      "ia_educacion": 0.0
     },
-    "days_left": 295.8,
+    "days_left": 295.5,
     "rules_version": "0.2.0"
    }
   },
@@ -10415,7 +10415,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -10499,7 +10499,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1.8,
+    "days_left": 1.6,
     "rules_version": "0.2.0"
    }
   },
@@ -10557,7 +10557,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -10639,7 +10639,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -993.2,
+    "days_left": -993.4,
     "rules_version": "0.2.0"
    }
   },
@@ -10697,7 +10697,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -10779,7 +10779,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1104.2,
+    "days_left": -1104.4,
     "rules_version": "0.2.0"
    }
   },
@@ -10837,7 +10837,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -10919,7 +10919,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -1104.2,
+    "days_left": -1104.4,
     "rules_version": "0.2.0"
    }
   },
@@ -10974,7 +10974,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -11052,7 +11052,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 72.4,
+    "days_left": 72.1,
     "rules_version": "0.2.0"
    }
   },
@@ -11099,7 +11099,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -11228,7 +11228,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -11357,7 +11357,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -11486,7 +11486,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -11624,7 +11624,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -11702,7 +11702,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 81.4,
+    "days_left": 81.1,
     "rules_version": "0.2.0"
    }
   },
@@ -11759,7 +11759,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -11841,7 +11841,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1006.2,
+    "days_left": -1006.4,
     "rules_version": "0.2.0"
    }
   },
@@ -11898,7 +11898,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -11980,7 +11980,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1167.2,
+    "days_left": -1167.5,
     "rules_version": "0.2.0"
    }
   },
@@ -12037,7 +12037,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -12119,7 +12119,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -740.2,
+    "days_left": -740.4,
     "rules_version": "0.2.0"
    }
   },
@@ -12176,7 +12176,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -12258,7 +12258,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1161.2,
+    "days_left": -1161.5,
     "rules_version": "0.2.0"
    }
   },
@@ -12316,7 +12316,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -12398,7 +12398,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -1166.2,
+    "days_left": -1166.5,
     "rules_version": "0.2.0"
    }
   },
@@ -12455,7 +12455,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -12537,7 +12537,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1239.2,
+    "days_left": -1239.5,
     "rules_version": "0.2.0"
    }
   },
@@ -12594,7 +12594,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -12676,7 +12676,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1161.2,
+    "days_left": -1161.5,
     "rules_version": "0.2.0"
    }
   },
@@ -12733,7 +12733,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -12815,7 +12815,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -678.2,
+    "days_left": -678.4,
     "rules_version": "0.2.0"
    }
   },
@@ -12872,7 +12872,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -12954,7 +12954,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -956.2,
+    "days_left": -956.5,
     "rules_version": "0.2.0"
    }
   },
@@ -13011,7 +13011,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -13092,7 +13092,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 20.8,
+    "days_left": 20.6,
     "rules_version": "0.2.0"
    }
   },
@@ -13138,7 +13138,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -13274,7 +13274,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -13352,7 +13352,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 338.3,
+    "days_left": 338.1,
     "rules_version": "0.2.0"
    }
   },
@@ -13399,7 +13399,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -13528,7 +13528,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -13656,7 +13656,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -13792,7 +13792,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -13874,7 +13874,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -1118.2,
+    "days_left": -1118.4,
     "rules_version": "0.2.0"
    }
   },
@@ -13932,7 +13932,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -14014,7 +14014,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -1103.2,
+    "days_left": -1103.4,
     "rules_version": "0.2.0"
    }
   },
@@ -14073,7 +14073,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -14155,7 +14155,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1189.2,
+    "days_left": -1189.5,
     "rules_version": "0.2.0"
    }
   },
@@ -14213,7 +14213,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -14295,7 +14295,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1027.2,
+    "days_left": -1027.4,
     "rules_version": "0.2.0"
    }
   },
@@ -14353,7 +14353,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -14435,7 +14435,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1187.2,
+    "days_left": -1187.5,
     "rules_version": "0.2.0"
    }
   },
@@ -14493,7 +14493,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -14577,7 +14577,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 0.8,
+    "days_left": 0.6,
     "rules_version": "0.2.0"
    }
   },
@@ -14635,7 +14635,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -14719,7 +14719,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 0.8,
+    "days_left": 0.6,
     "rules_version": "0.2.0"
    }
   },
@@ -14779,7 +14779,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -14863,7 +14863,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 0.8,
+    "days_left": 0.6,
     "rules_version": "0.2.0"
    }
   },
@@ -14917,7 +14917,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -14995,7 +14995,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 717.4,
+    "days_left": 717.1,
     "rules_version": "0.2.0"
    }
   },
@@ -15049,7 +15049,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -15127,7 +15127,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 317.3,
+    "days_left": 317.1,
     "rules_version": "0.2.0"
    }
   },
@@ -15181,7 +15181,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -15259,7 +15259,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1082.4,
+    "days_left": 1082.1,
     "rules_version": "0.2.0"
    }
   },
@@ -15316,7 +15316,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -15398,7 +15398,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -1237.2,
+    "days_left": -1237.5,
     "rules_version": "0.2.0"
    }
   },
@@ -15456,7 +15456,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -15538,7 +15538,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -986.2,
+    "days_left": -986.4,
     "rules_version": "0.2.0"
    }
   },
@@ -15593,7 +15593,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -15674,7 +15674,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 33.8,
+    "days_left": 33.6,
     "rules_version": "0.2.0"
    }
   },
@@ -15733,7 +15733,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -15815,7 +15815,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1279.2,
+    "days_left": -1279.5,
     "rules_version": "0.2.0"
    }
   },
@@ -15873,7 +15873,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -15955,7 +15955,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_educacion": 0.0
     },
-    "days_left": -986.2,
+    "days_left": -986.4,
     "rules_version": "0.2.0"
    }
   },
@@ -15963,7 +15963,7 @@
    "id": "google-org-5ee4dfad75",
    "funder": "Google.org",
    "program": "Google.org (oportunidades)",
-   "title": "Google.org Resources",
+   "title": "Google.org (oportunidades)",
    "cycle": null,
    "type": "grant",
    "status": "desconocido",
@@ -15983,7 +15983,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:02Z",
+    "verified_at": "2026-12-01T01:48:09Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -16120,7 +16120,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -16198,7 +16198,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 17.4,
+    "days_left": 17.1,
     "rules_version": "0.2.0"
    }
   },
@@ -16252,7 +16252,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -16330,7 +16330,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 134.3,
+    "days_left": 134.1,
     "rules_version": "0.2.0"
    }
   },
@@ -16377,7 +16377,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -16510,7 +16510,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -16588,7 +16588,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1034.3,
+    "days_left": 1034.1,
     "rules_version": "0.2.0"
    }
   },
@@ -16646,7 +16646,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -16728,7 +16728,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_educacion": 0.0
     },
-    "days_left": -1167.2,
+    "days_left": -1167.5,
     "rules_version": "0.2.0"
    }
   },
@@ -16787,7 +16787,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -16869,7 +16869,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1147.2,
+    "days_left": -1147.5,
     "rules_version": "0.2.0"
    }
   },
@@ -16928,7 +16928,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -17010,7 +17010,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1049.2,
+    "days_left": -1049.4,
     "rules_version": "0.2.0"
    }
   },
@@ -17069,7 +17069,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -17151,7 +17151,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1104.2,
+    "days_left": -1104.4,
     "rules_version": "0.2.0"
    }
   },
@@ -17197,7 +17197,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -17325,7 +17325,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -17453,7 +17453,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -17581,7 +17581,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -17710,7 +17710,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -17846,7 +17846,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -17924,7 +17924,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 204.3,
+    "days_left": 204.1,
     "rules_version": "0.2.0"
    }
   },
@@ -17970,7 +17970,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -18103,7 +18103,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -18181,7 +18181,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 169.3,
+    "days_left": 169.1,
     "rules_version": "0.2.0"
    }
   },
@@ -18236,7 +18236,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -18317,7 +18317,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 224.8,
+    "days_left": 224.5,
     "rules_version": "0.2.0"
    }
   },
@@ -18365,7 +18365,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -18501,7 +18501,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -18583,7 +18583,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1182.2,
+    "days_left": -1182.5,
     "rules_version": "0.2.0"
    }
   },
@@ -18640,7 +18640,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -18722,7 +18722,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1167.2,
+    "days_left": -1167.5,
     "rules_version": "0.2.0"
    }
   },
@@ -18777,7 +18777,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -18858,7 +18858,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 13.8,
+    "days_left": 13.6,
     "rules_version": "0.2.0"
    }
   },
@@ -18915,7 +18915,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -18997,7 +18997,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -797.2,
+    "days_left": -797.5,
     "rules_version": "0.2.0"
    }
   },
@@ -19054,7 +19054,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -19136,7 +19136,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -804.2,
+    "days_left": -804.5,
     "rules_version": "0.2.0"
    }
   },
@@ -19188,7 +19188,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -19266,7 +19266,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 51.4,
+    "days_left": 51.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19318,7 +19318,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -19396,7 +19396,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 31.4,
+    "days_left": 31.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19448,7 +19448,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -19526,7 +19526,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 92.4,
+    "days_left": 92.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19578,7 +19578,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -19656,7 +19656,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 42.4,
+    "days_left": 42.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19710,7 +19710,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -19788,7 +19788,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 1723.3,
+    "days_left": 1723.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19840,7 +19840,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -19918,7 +19918,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 46.4,
+    "days_left": 46.1,
     "rules_version": "0.2.0"
    }
   },
@@ -19970,7 +19970,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -20048,7 +20048,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 30.4,
+    "days_left": 30.1,
     "rules_version": "0.2.0"
    }
   },
@@ -20100,7 +20100,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -20178,7 +20178,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 35.4,
+    "days_left": 35.1,
     "rules_version": "0.2.0"
    }
   },
@@ -20230,7 +20230,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -20308,7 +20308,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 73.4,
+    "days_left": 73.1,
     "rules_version": "0.2.0"
    }
   },
@@ -20360,7 +20360,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -20438,7 +20438,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 42.4,
+    "days_left": 42.1,
     "rules_version": "0.2.0"
    }
   },
@@ -20490,7 +20490,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -20568,7 +20568,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 70.4,
+    "days_left": 70.1,
     "rules_version": "0.2.0"
    }
   },
@@ -20620,7 +20620,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -20698,7 +20698,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 63.4,
+    "days_left": 63.1,
     "rules_version": "0.2.0"
    }
   },
@@ -20750,7 +20750,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -20828,7 +20828,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 63.4,
+    "days_left": 63.1,
     "rules_version": "0.2.0"
    }
   },
@@ -20880,7 +20880,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -20958,7 +20958,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 56.4,
+    "days_left": 56.1,
     "rules_version": "0.2.0"
    }
   },
@@ -21010,7 +21010,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -21088,7 +21088,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 31.4,
+    "days_left": 31.1,
     "rules_version": "0.2.0"
    }
   },
@@ -21135,7 +21135,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -21260,7 +21260,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -21391,7 +21391,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -21469,7 +21469,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 31.4,
+    "days_left": 31.1,
     "rules_version": "0.2.0"
    }
   },
@@ -21521,7 +21521,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -21599,7 +21599,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 31.4,
+    "days_left": 31.1,
     "rules_version": "0.2.0"
    }
   },
@@ -21651,7 +21651,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -21729,7 +21729,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 31.4,
+    "days_left": 31.1,
     "rules_version": "0.2.0"
    }
   },
@@ -21786,7 +21786,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -21868,7 +21868,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1027.2,
+    "days_left": -1027.4,
     "rules_version": "0.2.0"
    }
   },
@@ -21914,7 +21914,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -22042,7 +22042,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -22171,7 +22171,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -22307,7 +22307,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -22389,7 +22389,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -986.2,
+    "days_left": -986.4,
     "rules_version": "0.2.0"
    }
   },
@@ -22446,7 +22446,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -22528,7 +22528,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -678.2,
+    "days_left": -678.4,
     "rules_version": "0.2.0"
    }
   },
@@ -22575,7 +22575,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -22706,7 +22706,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -22784,7 +22784,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 302.3,
+    "days_left": 302.1,
     "rules_version": "0.2.0"
    }
   },
@@ -22836,7 +22836,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -22914,7 +22914,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 121.3,
+    "days_left": 121.1,
     "rules_version": "0.2.0"
    }
   },
@@ -22966,7 +22966,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -23044,7 +23044,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 826.4,
+    "days_left": 826.1,
     "rules_version": "0.2.0"
    }
   },
@@ -23096,7 +23096,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -23174,7 +23174,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 14.4,
+    "days_left": 14.1,
     "rules_version": "0.2.0"
    }
   },
@@ -23226,7 +23226,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -23304,7 +23304,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 822.4,
+    "days_left": 822.1,
     "rules_version": "0.2.0"
    }
   },
@@ -23356,7 +23356,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -23434,7 +23434,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18161.3,
+    "days_left": 18161.1,
     "rules_version": "0.2.0"
    }
   },
@@ -23486,7 +23486,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -23564,7 +23564,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18243.4,
+    "days_left": 18243.1,
     "rules_version": "0.2.0"
    }
   },
@@ -23616,7 +23616,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -23694,7 +23694,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18243.4,
+    "days_left": 18243.1,
     "rules_version": "0.2.0"
    }
   },
@@ -23746,7 +23746,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -23824,7 +23824,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 239.3,
+    "days_left": 239.1,
     "rules_version": "0.2.0"
    }
   },
@@ -23876,7 +23876,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -23954,7 +23954,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18252.4,
+    "days_left": 18252.1,
     "rules_version": "0.2.0"
    }
   },
@@ -24006,7 +24006,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -24084,7 +24084,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 7.4,
+    "days_left": 7.1,
     "rules_version": "0.2.0"
    }
   },
@@ -24136,7 +24136,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -24214,7 +24214,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 151.3,
+    "days_left": 151.1,
     "rules_version": "0.2.0"
    }
   },
@@ -24266,7 +24266,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -24344,7 +24344,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 7.4,
+    "days_left": 7.1,
     "rules_version": "0.2.0"
    }
   },
@@ -24396,7 +24396,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -24474,7 +24474,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 14.4,
+    "days_left": 14.1,
     "rules_version": "0.2.0"
    }
   },
@@ -24526,7 +24526,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -24604,7 +24604,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 284.3,
+    "days_left": 284.1,
     "rules_version": "0.2.0"
    }
   },
@@ -24656,7 +24656,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -24734,7 +24734,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 199.3,
+    "days_left": 199.1,
     "rules_version": "0.2.0"
    }
   },
@@ -24786,7 +24786,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -24864,7 +24864,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 282.3,
+    "days_left": 282.1,
     "rules_version": "0.2.0"
    }
   },
@@ -24916,7 +24916,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -24994,7 +24994,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 158.3,
+    "days_left": 158.1,
     "rules_version": "0.2.0"
    }
   },
@@ -25046,7 +25046,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -25124,7 +25124,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 158.3,
+    "days_left": 158.1,
     "rules_version": "0.2.0"
    }
   },
@@ -25176,7 +25176,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -25254,7 +25254,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 26330.4,
+    "days_left": 26330.1,
     "rules_version": "0.2.0"
    }
   },
@@ -25306,7 +25306,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -25384,7 +25384,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 319.3,
+    "days_left": 319.1,
     "rules_version": "0.2.0"
    }
   },
@@ -25436,7 +25436,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -25514,7 +25514,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 158.3,
+    "days_left": 158.1,
     "rules_version": "0.2.0"
    }
   },
@@ -25566,7 +25566,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -25644,7 +25644,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 158.3,
+    "days_left": 158.1,
     "rules_version": "0.2.0"
    }
   },
@@ -25696,7 +25696,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -25774,7 +25774,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 304.3,
+    "days_left": 304.1,
     "rules_version": "0.2.0"
    }
   },
@@ -25826,7 +25826,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -25904,7 +25904,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 284.3,
+    "days_left": 284.1,
     "rules_version": "0.2.0"
    }
   },
@@ -25956,7 +25956,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -26034,7 +26034,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 609.3,
+    "days_left": 609.1,
     "rules_version": "0.2.0"
    }
   },
@@ -26086,7 +26086,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -26164,7 +26164,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 355.4,
+    "days_left": 355.1,
     "rules_version": "0.2.0"
    }
   },
@@ -26216,7 +26216,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -26294,7 +26294,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 837.3,
+    "days_left": 837.1,
     "rules_version": "0.2.0"
    }
   },
@@ -26346,7 +26346,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -26424,7 +26424,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 517.3,
+    "days_left": 517.1,
     "rules_version": "0.2.0"
    }
   },
@@ -26476,7 +26476,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -26554,7 +26554,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 571.3,
+    "days_left": 571.1,
     "rules_version": "0.2.0"
    }
   },
@@ -26606,7 +26606,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -26684,7 +26684,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 126.3,
+    "days_left": 126.1,
     "rules_version": "0.2.0"
    }
   },
@@ -26736,7 +26736,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -26814,7 +26814,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 11.4,
+    "days_left": 11.1,
     "rules_version": "0.2.0"
    }
   },
@@ -26866,7 +26866,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -26944,7 +26944,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 26330.4,
+    "days_left": 26330.1,
     "rules_version": "0.2.0"
    }
   },
@@ -26996,7 +26996,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -27074,7 +27074,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1005.3,
+    "days_left": 1005.1,
     "rules_version": "0.2.0"
    }
   },
@@ -27126,7 +27126,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -27204,7 +27204,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 2861.3,
+    "days_left": 2861.1,
     "rules_version": "0.2.0"
    }
   },
@@ -27256,7 +27256,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -27334,7 +27334,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 26330.4,
+    "days_left": 26330.1,
     "rules_version": "0.2.0"
    }
   },
@@ -27386,7 +27386,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -27464,7 +27464,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 123.3,
+    "days_left": 123.1,
     "rules_version": "0.2.0"
    }
   },
@@ -27516,7 +27516,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -27594,7 +27594,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 11.4,
+    "days_left": 11.1,
     "rules_version": "0.2.0"
    }
   },
@@ -27646,7 +27646,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -27724,7 +27724,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 435.4,
+    "days_left": 435.1,
     "rules_version": "0.2.0"
    }
   },
@@ -27776,7 +27776,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -27854,7 +27854,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 130.3,
+    "days_left": 130.1,
     "rules_version": "0.2.0"
    }
   },
@@ -27906,7 +27906,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -27984,7 +27984,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 130.3,
+    "days_left": 130.1,
     "rules_version": "0.2.0"
    }
   },
@@ -28036,7 +28036,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -28114,7 +28114,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 130.3,
+    "days_left": 130.1,
     "rules_version": "0.2.0"
    }
   },
@@ -28166,7 +28166,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -28244,7 +28244,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1071.4,
+    "days_left": 1071.1,
     "rules_version": "0.2.0"
    }
   },
@@ -28296,7 +28296,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -28374,7 +28374,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18208.3,
+    "days_left": 18208.1,
     "rules_version": "0.2.0"
    }
   },
@@ -28426,7 +28426,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -28504,7 +28504,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18209.3,
+    "days_left": 18209.1,
     "rules_version": "0.2.0"
    }
   },
@@ -28556,7 +28556,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -28634,7 +28634,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 9.4,
+    "days_left": 9.1,
     "rules_version": "0.2.0"
    }
   },
@@ -28686,7 +28686,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -28764,7 +28764,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 17.4,
+    "days_left": 17.1,
     "rules_version": "0.2.0"
    }
   },
@@ -28816,7 +28816,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -28894,7 +28894,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 16.4,
+    "days_left": 16.1,
     "rules_version": "0.2.0"
    }
   },
@@ -28946,7 +28946,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -29024,7 +29024,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18208.3,
+    "days_left": 18208.1,
     "rules_version": "0.2.0"
    }
   },
@@ -29076,7 +29076,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -29154,7 +29154,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1414.3,
+    "days_left": 1414.1,
     "rules_version": "0.2.0"
    }
   },
@@ -29206,7 +29206,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -29284,7 +29284,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 304.3,
+    "days_left": 304.1,
     "rules_version": "0.2.0"
    }
   },
@@ -29336,7 +29336,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -29414,7 +29414,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 525.3,
+    "days_left": 525.1,
     "rules_version": "0.2.0"
    }
   },
@@ -29469,7 +29469,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:13Z",
+    "verified_at": "2026-12-01T01:48:25Z",
     "method": "api",
     "http_status": 200
    },
@@ -29551,7 +29551,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1027.2,
+    "days_left": -1027.4,
     "rules_version": "0.2.0"
    }
   },
@@ -29606,7 +29606,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -29688,7 +29688,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1153.2,
+    "days_left": -1153.5,
     "rules_version": "0.2.0"
    }
   },
@@ -29743,7 +29743,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -29825,7 +29825,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1245.2,
+    "days_left": -1245.5,
     "rules_version": "0.2.0"
    }
   },
@@ -29880,7 +29880,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -29962,7 +29962,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1160.2,
+    "days_left": -1160.5,
     "rules_version": "0.2.0"
    }
   },
@@ -30017,7 +30017,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:04Z",
+    "verified_at": "2026-12-01T01:48:16Z",
     "method": "api",
     "http_status": 200
    },
@@ -30099,7 +30099,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1014.2,
+    "days_left": -1014.4,
     "rules_version": "0.2.0"
    }
   },
@@ -30154,7 +30154,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -30236,7 +30236,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1012.2,
+    "days_left": -1012.4,
     "rules_version": "0.2.0"
    }
   },
@@ -30291,7 +30291,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -30373,7 +30373,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1181.2,
+    "days_left": -1181.5,
     "rules_version": "0.2.0"
    }
   },
@@ -30428,7 +30428,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -30510,7 +30510,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1012.2,
+    "days_left": -1012.4,
     "rules_version": "0.2.0"
    }
   },
@@ -30565,7 +30565,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -30647,7 +30647,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1012.2,
+    "days_left": -1012.4,
     "rules_version": "0.2.0"
    }
   },
@@ -30702,7 +30702,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -30784,7 +30784,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -804.2,
+    "days_left": -804.5,
     "rules_version": "0.2.0"
    }
   },
@@ -30839,7 +30839,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -30921,7 +30921,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1027.2,
+    "days_left": -1027.4,
     "rules_version": "0.2.0"
    }
   },
@@ -30976,7 +30976,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -31058,7 +31058,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1278.2,
+    "days_left": -1278.5,
     "rules_version": "0.2.0"
    }
   },
@@ -31113,7 +31113,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -31195,7 +31195,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1033.2,
+    "days_left": -1033.4,
     "rules_version": "0.2.0"
    }
   },
@@ -31250,7 +31250,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -31332,7 +31332,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1180.2,
+    "days_left": -1180.5,
     "rules_version": "0.2.0"
    }
   },
@@ -31387,7 +31387,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -31469,7 +31469,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1000.2,
+    "days_left": -1000.4,
     "rules_version": "0.2.0"
    }
   },
@@ -31524,7 +31524,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:07Z",
+    "verified_at": "2026-12-01T01:48:19Z",
     "method": "api",
     "http_status": 200
    },
@@ -31606,7 +31606,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -804.2,
+    "days_left": -804.5,
     "rules_version": "0.2.0"
    }
   },
@@ -31661,7 +31661,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -31743,7 +31743,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1271.2,
+    "days_left": -1271.5,
     "rules_version": "0.2.0"
    }
   },
@@ -31798,7 +31798,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -31880,7 +31880,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1027.2,
+    "days_left": -1027.4,
     "rules_version": "0.2.0"
    }
   },
@@ -31935,7 +31935,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:10Z",
+    "verified_at": "2026-12-01T01:48:22Z",
     "method": "api",
     "http_status": 200
    },
@@ -32017,7 +32017,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1168.2,
+    "days_left": -1168.5,
     "rules_version": "0.2.0"
    }
   },
@@ -32072,7 +32072,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:13Z",
+    "verified_at": "2026-12-01T01:48:25Z",
     "method": "api",
     "http_status": 200
    },
@@ -32154,144 +32154,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1159.2,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
-   "id": "comision-europea-funding-9557dcfa8e",
-   "funder": "Comisión Europea – Funding & Tenders",
-   "program": "HORIZON-INFRA-2024-EOSC-01",
-   "title": "Supporting the EOSC Partnership in further consolidating the coordination and sustainability of the EOSC ecosystem",
-   "cycle": "2024",
-   "type": "grant",
-   "status": "cerrada",
-   "description": "Supporting the EOSC Partnership in further consolidating the coordination and sustainability of the EOSC ecosystem",
-   "topics": [],
-   "amount": null,
-   "deadline": {
-    "local": "2024-03-12T17:00",
-    "tz": "Europe/Brussels",
-    "utc": "2024-03-12T16:00:00Z",
-    "colombia": "2024-03-12 11:00 (COT, UTC-5)",
-    "gmt": "2024-03-12 16:00 GMT",
-    "time_assumed": true,
-    "rolling": false
-   },
-   "eligibility": {
-    "countries": [
-     "EU",
-     "ASSOCIATED"
-    ],
-    "excluded_countries": [],
-    "institution_types": [
-     "any"
-    ],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Colombia: revisar Anexo General B (países con financiación automática) y si el tema exige consorcio europeo."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-infra-2024-eosc-01-02",
-   "source": {
-    "connector": "eu_sedia",
-    "cfg_id": "eu_sedia",
-    "group": "apis",
-    "source_id": "HORIZON-INFRA-2024-EOSC-01-02",
-    "fetched_url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-11-30T19:52:13Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "funder_hq": {
-    "city": "Bruselas",
-    "country": "BE",
-    "lat": 50.8503,
-    "lng": 4.3517
-   },
-   "funder_history": {
-    "score": 0.3,
-    "evidence": "CORDIS: 0 proyectos de IA con participación de Colombia"
-   },
-   "evaluation": {
-    "id": "comision-europea-funding-9557dcfa8e",
-    "score": 29,
-    "verdict": "DESCARTAR",
-    "flags": [
-     "CONVOCATORIA_CERRADA",
-     "REQUIERE_SOCIO_EXTRANJERO"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo ASSOCIATED, EU (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 15.0,
-      "max": 15.0,
-      "detail": "admite any"
-     },
-     {
-      "check": "afinidad",
-      "points": 0.0,
-      "max": 25.0,
-      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 0.0,
-      "max": 10.0,
-      "detail": "cerrada"
-     },
-     {
-      "check": "historial_latam",
-      "points": 3.0,
-      "max": 10.0,
-      "detail": "CORDIS: 0 proyectos de IA con participación de Colombia"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.0,
-    "topic_sims": {
-     "nlp": 0.0,
-     "computacion_afectiva": 0.0,
-     "lenguaje_entre_culturas": 0.0,
-     "ia_educacion": 0.0,
-     "ia_industria": 0.0,
-     "ia_general": 0.0
-    },
-    "days_left": -993.2,
+    "days_left": -1159.5,
     "rules_version": "0.2.0"
    }
   },
@@ -32346,7 +32209,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -32428,7 +32291,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1168.2,
+    "days_left": -1168.5,
     "rules_version": "0.2.0"
    }
   },
@@ -32483,7 +32346,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -32565,7 +32428,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -804.2,
+    "days_left": -804.5,
     "rules_version": "0.2.0"
    }
   },
@@ -32620,7 +32483,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:16Z",
+    "verified_at": "2026-12-01T01:48:28Z",
     "method": "api",
     "http_status": 200
    },
@@ -32702,7 +32565,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -804.2,
+    "days_left": -804.5,
     "rules_version": "0.2.0"
    }
   },
@@ -32746,7 +32609,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -32872,7 +32735,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -32998,7 +32861,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -33124,7 +32987,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -33250,7 +33113,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -33376,7 +33239,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -33502,7 +33365,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -33628,7 +33491,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -33754,7 +33617,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -33880,7 +33743,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -34006,7 +33869,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -34132,7 +33995,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -34258,7 +34121,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -34384,7 +34247,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -34510,7 +34373,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -34636,7 +34499,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -34762,7 +34625,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -34888,7 +34751,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -35014,7 +34877,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -35140,7 +35003,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -35266,7 +35129,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -35389,7 +35252,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -35512,7 +35375,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -35635,7 +35498,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -35758,7 +35621,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -35881,7 +35744,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -36004,7 +35867,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -36127,7 +35990,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -36250,7 +36113,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -36373,7 +36236,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -36496,7 +36359,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -36619,7 +36482,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -36742,7 +36605,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -36865,7 +36728,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -36988,7 +36851,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -37111,7 +36974,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -37234,7 +37097,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -37357,7 +37220,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -37480,7 +37343,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -37603,7 +37466,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -37726,7 +37589,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -37849,7 +37712,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:12Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -37972,7 +37835,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -38095,7 +37958,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -38218,7 +38081,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -38341,7 +38204,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -38464,7 +38327,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:15Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -38595,7 +38458,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -38676,7 +38539,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 0.4,
+    "days_left": 0.1,
     "rules_version": "0.2.0"
    }
   },
@@ -38728,7 +38591,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:03Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -38809,7 +38672,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 2.4,
+    "days_left": 2.1,
     "rules_version": "0.2.0"
    }
   },
@@ -38861,7 +38724,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:06Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -38942,7 +38805,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 2.4,
+    "days_left": 2.1,
     "rules_version": "0.2.0"
    }
   },
@@ -38994,7 +38857,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-11-30T19:52:09Z",
+    "verified_at": "2026-12-01T01:48:15Z",
     "method": "api",
     "http_status": 200
    },
@@ -39075,7 +38938,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 2.4,
+    "days_left": 2.1,
     "rules_version": "0.2.0"
    }
   }
