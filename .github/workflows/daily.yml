@@ -1,6 +1,6 @@
 name: Diario 4:00 a. m.
 
-# Todos los días a las 04:00 hora de Colombia (09:00 UTC):
+# Todos los días a las 04:07 hora de Colombia (09:07 UTC):
 #   1. Guarda el historial de la corrida del día anterior y lo compara con el previo.
 #   2. Reentrena los pesos de afinidad con tus marcas hasta el final de ayer (quality gate).
 #   3. Corre el escaneo completo con los pesos resultantes y publica (Vercel redespliega).
@@ -8,7 +8,7 @@ name: Diario 4:00 a. m.
 
 on:
   schedule:
-    - cron: "0 9 * * *"
+    - cron: "7 9 * * *"   # 04:07 Colombia (minuto distinto de :00 para que GitHub no lo descarte por congestión)
   workflow_dispatch:
 
 permissions:
