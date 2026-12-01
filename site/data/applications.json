@@ -1,1 +1,16 @@
-{"applications": []}
+{
+ "applications": [
+  {
+   "id": "google-cloud-6035b49b46",
+   "funder": "Google Cloud",
+   "program": "Research credits",
+   "url": "https://cloud.google.com/edu/researchers",
+   "status": "preparando",
+   "submitted_at": null,
+   "result": null,
+   "notes": null,
+   "created_at": "2026-12-01T14:38:32.659Z",
+   "updated_at": "2026-12-01T14:38:32.659Z"
+  }
+ ]
+}
