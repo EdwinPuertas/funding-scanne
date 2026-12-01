@@ -1,6 +1,6 @@
 ## Oportunidades de financiación IA · 2026-12-01
 
-**295** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 50 · DESCARTAR 238 · duplicados quitados 92
+**295** oportunidades · APLICAR YA **0** · PREPARAR **6** · VIGILAR 50 · DESCARTAR 239 · duplicados quitados 92
 
 ### Para actuar
 
@@ -9,14 +9,12 @@
 | PREPARAR | 68 | [NVIDIA – Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) | sin fecha | — | SIN_FECHA_DE_CIERRE |
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-JMO-2027-OFET-LEARNING-EU](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu) | 2027-02-03 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2026-EUED](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-eued) | 2027-02-18 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
-| PREPARAR | 64 | [IDRC (Canadá) – Funding opportunities](https://idrc-crdi.ca/en/funding) | 2026-11-30 23:59 (COT, UTC-5) | — | CIERRA_EN_MENOS_DE_7_DIAS |
 | PREPARAR | 62 | [Amazon Web Services – Cloud Credit for Research](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/) | permanente | — | — |
 | PREPARAR | 60 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-CBHE](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-3) | 2027-02-09 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 60 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-CB-VET](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cb-vet-wb) | 2027-05-12 10:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 
 ### Cierran en los próximos 14 días
 
-- IDRC (Canadá) – Funding opportunities: 2026-11-30 23:59 (COT, UTC-5) · 2026-12-01 04:59 GMT
 - ED (EE. UU.) – ED-GRANTS-101526-001: 2026-12-11 23:59 (COT, UTC-5) · 2026-12-12 04:59 GMT
 
 ### Agentes

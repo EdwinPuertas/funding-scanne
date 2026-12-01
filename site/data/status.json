@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-01T01:48:44Z",
- "seconds": 1.5,
+ "generated_at": "2026-12-01T14:15:24Z",
+ "seconds": 1.2,
  "rules_version": "0.2.0",
  "kpis": {
   "total": 295,
   "duplicates_removed": 92,
   "carried_over": 0,
   "APLICAR YA": 0,
-  "PREPARAR": 7,
+  "PREPARAR": 6,
   "VIGILAR": 50,
-  "DESCARTAR": 238
+  "DESCARTAR": 239
  },
  "fx": {
   "source": "open.er-api.com",
@@ -35,7 +35,7 @@
    "status": "ok",
    "records": 175,
    "invalid": 0,
-   "seconds": 0.09,
+   "seconds": 0.05,
    "detail": ""
   },
   {
@@ -57,7 +57,7 @@
    "status": "ok",
    "records": 196,
    "invalid": 0,
-   "seconds": 12.9,
+   "seconds": 12.99,
    "detail": ""
   },
   {
@@ -68,7 +68,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.01,
+   "seconds": 0.02,
    "detail": ""
   },
   {
@@ -90,7 +90,7 @@
    "status": "ok",
    "records": 3,
    "invalid": 0,
-   "seconds": 0.75,
+   "seconds": 0.61,
    "detail": ""
   },
   {
@@ -101,7 +101,7 @@
    "status": "ok",
    "records": 2,
    "invalid": 0,
-   "seconds": 0.75,
+   "seconds": 0.61,
    "detail": ""
   },
   {
@@ -112,7 +112,7 @@
    "status": "vacía",
    "records": 0,
    "invalid": 0,
-   "seconds": 2.21,
+   "seconds": 0.29,
    "detail": "la fuente respondió sin oportunidades"
   },
   {
@@ -123,7 +123,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.18,
+   "seconds": 0.22,
    "detail": ""
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.16,
+   "seconds": 0.3,
    "detail": ""
   },
   {
@@ -156,7 +156,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.2,
+   "seconds": 0.15,
    "detail": ""
   },
   {
@@ -167,7 +167,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.75,
+   "seconds": 0.64,
    "detail": ""
   },
   {
@@ -178,7 +178,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.05,
+   "seconds": 0.17,
    "detail": ""
   },
   {
@@ -189,7 +189,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.36,
+   "seconds": 0.22,
    "detail": ""
   },
   {
@@ -222,7 +222,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.31,
+   "seconds": 0.47,
    "detail": ""
   },
   {
@@ -233,7 +233,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.09,
+   "seconds": 0.15,
    "detail": ""
   },
   {
@@ -244,7 +244,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.21,
+   "seconds": 0.22,
    "detail": ""
   },
   {
@@ -255,7 +255,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.84,
+   "seconds": 0.73,
    "detail": ""
   },
   {
@@ -266,7 +266,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.19,
+   "seconds": 0.71,
    "detail": ""
   },
   {
@@ -299,7 +299,7 @@
    "status": "parcial",
    "records": 19,
    "invalid": 21,
-   "seconds": 0.7,
+   "seconds": 0.6,
    "detail": "19 ítems enriquecidos con claude-haiku-5-5, 21 fallaron"
   }
  ],
@@ -341,11 +341,6 @@
   },
   {
    "level": "info",
-   "source": "idrc-canada-d13d856f6c",
-   "message": "Cierra pronto: IDRC (Canadá) – Funding opportunities (2026-11-30 23:59 (COT, UTC-5))"
-  },
-  {
-   "level": "info",
    "source": "comision-europea-funding-e874610454",
    "message": "Cierra pronto: Comisión Europea – Funding & Tenders – DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION (2026-12-02 11:00 (COT, UTC-5))"
   },
@@ -366,13 +361,18 @@
   },
   {
    "level": "info",
-   "source": "doi-usgs1-ee-uu-6eb325c5ac",
-   "message": "Cierra pronto: DOI-USGS1 (EE. UU.) – G27AS00044 (2026-11-30 23:59 (COT, UTC-5))"
+   "source": "doi-usgs1-ee-uu-93afb0202c",
+   "message": "Cierra pronto: DOI-USGS1 (EE. UU.) – G27AS00040 (2026-12-02 23:59 (COT, UTC-5))"
   },
   {
    "level": "info",
-   "source": "doi-usgs1-ee-uu-93afb0202c",
-   "message": "Cierra pronto: DOI-USGS1 (EE. UU.) – G27AS00040 (2026-12-02 23:59 (COT, UTC-5))"
+   "source": "usda-rbcs-ee-uu-43d27bdd97",
+   "message": "Cierra pronto: USDA-RBCS (EE. UU.) – RD-RBS-26-03-MPPEP (2026-12-07 23:59 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
+   "source": "doi-usgs1-ee-uu-f58d99371e",
+   "message": "Cierra pronto: DOI-USGS1 (EE. UU.) – G27AS00055 (2026-12-07 23:59 (COT, UTC-5))"
   },
   {
    "level": "info",
