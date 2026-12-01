@@ -175,6 +175,11 @@
   pre.md { white-space: pre-wrap; border: 1px solid var(--color-divider); padding: 14px; font-size: 12.5px; }
   .table .input { min-height: 32px; padding: 4px 8px; }
   .dot-s { display: inline-block; width: 8px; height: 8px; margin-right: 6px; }
+  .dialog-backdrop { z-index: 50; }
+  .dialog .err { color: #b42318; font-size: 13px; margin: 0; }
+  .dialog .note { font-size: 12px; color: var(--color-neutral-700); margin: 0; }
+  .dialog .show { font-size: 12px; display: inline-flex; gap: 6px; align-items: center; margin-top: 6px; cursor: pointer; }
+  .keybtn { font-size: 13px; }
   .foot { padding: 10px 28px; font-size: 12px; color: var(--color-neutral-700); border-top: 1px solid var(--color-divider); }
 
   @media (max-width: 1100px) {
@@ -199,6 +204,7 @@
     <img src="https://utb.github.io/utb-web-ciia/assets/ciiaa-isotipo.svg" alt="CIIAA" style="height:30px">
     <div class="t"><b>Scanner de oportunidades de financiación · IA</b><span class="muted small">Edwin Puertas · CIIAA y VerbaNex AI Lab · UTB</span></div>
     <span class="muted small" id="lastrun">Sin corridas aún</span>
+    <button class="btn btn-ghost keybtn" id="key-btn" title="Clave para guardar marcas y seguimiento">Clave del panel</button>
     <button class="btn btn-secondary" id="exp-csv" title="APLICAR YA y PREPARAR no cerradas">Exportar CSV</button>
     <button class="btn btn-secondary" id="exp-ics" title="Cierres de APLICAR YA y PREPARAR">Exportar ICS</button>
   </header>
@@ -298,6 +304,25 @@
     <h4>Corridas · oportunidades por corrida</h4><div class="spark" id="spark"></div>
     <h4>Resumen semanal</h4><pre class="md" id="weekly"></pre>
   </section>
+</div>
+
+<div class="dialog-backdrop hidden" id="key-dlg" role="dialog" aria-modal="true" aria-labelledby="key-title">
+  <form class="dialog blueprint" id="key-form" style="background:var(--color-bg)">
+    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <span class="kick">Guardar en el repositorio</span>
+    <div class="dialog-title" id="key-title">Clave del panel</div>
+    <div class="dialog-body" id="key-why">Para guardar tus marcas («Aplicaré», «No aplica», «Datos incorrectos») y el seguimiento se necesita la clave que definiste en Vercel como <b>PANEL_TOKEN</b>.</div>
+    <div class="field"><label for="key-input">Clave</label><input class="input" id="key-input" type="password" autocomplete="current-password" required>
+      <label class="show"><input type="checkbox" id="key-show">Mostrar</label></div>
+    <p class="err hidden" id="key-err"></p>
+    <label class="check" style="padding:0"><input type="checkbox" id="key-remember" checked>Recordar en este navegador</label>
+    <p class="note">Si no la recuerdas: Vercel → funding-scanne → Settings → Environment Variables → PANEL_TOKEN (puedes cambiarla y hacer Redeploy).</p>
+    <div class="dialog-actions">
+      <button type="button" class="btn btn-ghost hidden" id="key-forget">Olvidar clave</button>
+      <button type="button" class="btn btn-secondary" id="key-cancel">Cancelar</button>
+      <button type="submit" class="btn btn-primary">Guardar</button>
+    </div>
+  </form>
 </div>
 
 <script>
@@ -508,22 +533,52 @@ function renderDetail(open) {
 function renderOpps() { renderKpis(); renderTable(); renderDetail(false); if (!$("#map").classList.contains("hidden")) renderMap(); renderCal(); }
 
 // ===================== Marcas y seguimiento =====================
-function token() { let t = localStorage.getItem("panelToken"); if (!t) { t = prompt("Clave del panel (PANEL_TOKEN en Vercel):"); if (t) localStorage.setItem("panelToken", t); } return t; }
+// Clave del panel: diálogo propio (no window.prompt). Se guarda en este navegador si el usuario lo elige.
+let sessionToken = null;
+const storedToken = () => { try { return localStorage.getItem("panelToken"); } catch { return null; } };
+function askToken(error) {
+  return new Promise((resolve) => {
+    const dlg = $("#key-dlg"), inp = $("#key-input"), err = $("#key-err");
+    inp.value = ""; inp.type = "password"; $("#key-show").checked = false;
+    err.textContent = error || ""; err.classList.toggle("hidden", !error);
+    $("#key-forget").classList.toggle("hidden", !storedToken());
+    dlg.classList.remove("hidden"); setTimeout(() => inp.focus(), 0);
+    const done = (val) => { dlg.classList.add("hidden"); $("#key-form").onsubmit = $("#key-cancel").onclick = dlg.onclick = null; resolve(val); };
+    $("#key-form").onsubmit = (e) => { e.preventDefault(); const v = inp.value.trim(); if (!v) return;
+      sessionToken = v; try { if ($("#key-remember").checked) localStorage.setItem("panelToken", v); else localStorage.removeItem("panelToken"); } catch {} done(v); };
+    $("#key-cancel").onclick = () => done(null);
+    dlg.onclick = (e) => { if (e.target === dlg) done(null); };
+  });
+}
+$("#key-show").onchange = (e) => { $("#key-input").type = e.target.checked ? "text" : "password"; };
+$("#key-forget").onclick = () => { try { localStorage.removeItem("panelToken"); } catch {} sessionToken = null; $("#key-forget").classList.add("hidden"); updateKeyBtn(); };
+$("#key-btn").onclick = async () => { await askToken(); updateKeyBtn(); };
+function updateKeyBtn() { $("#key-btn").textContent = sessionToken || storedToken() ? "Clave del panel ✓" : "Clave del panel"; }
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#key-dlg").classList.contains("hidden")) $("#key-cancel").click(); });
 async function post(body) {
-  const t = token(); if (!t) throw new Error("sin clave");
-  const r = await fetch("/api/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...body, token: t }) });
-  const j = await r.json().catch(() => ({}));
-  if (r.status === 401) localStorage.removeItem("panelToken");
-  if (!r.ok) throw new Error(j.error || `HTTP ${r.status}`);
-  return j;
+  let t = sessionToken || storedToken() || await askToken();
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if (!t) throw new Error("Cancelado: no se guardó la marca.");
+    const r = await fetch("/api/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...body, token: t }) });
+    const j = await r.json().catch(() => ({}));
+    if (r.status === 401) { sessionToken = null; try { localStorage.removeItem("panelToken"); } catch {} updateKeyBtn();
+      t = await askToken("Clave incorrecta. Revísala e inténtalo de nuevo."); continue; }
+    if (!r.ok) throw new Error(j.error || `HTTP ${r.status}`);
+    updateKeyBtn(); return j;
+  }
+  throw new Error("Clave incorrecta.");
 }
 async function mark(id, kind) {
   const it = S.items.find((x) => x.id === id);
   const entry = { id, mark: kind, at: new Date().toISOString(), snapshot: { funder: it.funder, program: it.program, url: it.url, text: `${title(it)} ${it.description || ""}`.slice(0, 3000) } };
+  try { await post({ action: "mark", ...entry }); }
+  catch (e) {
+    if (/^Cancelado|Clave incorrecta/.test(e.message)) return;  // el usuario canceló: no se marca nada
+    const p = JSON.parse(localStorage.getItem("pendingMarks") || "[]"); p.push(entry); localStorage.setItem("pendingMarks", JSON.stringify(p));
+    alert(`No se pudo guardar en el repositorio: ${e.message}. Quedó pendiente en este navegador.`);
+  }
   S.marks.push(entry);
   if (kind === "aplicare" && !S.apps.some((a) => a.id === id)) S.apps.push({ id, funder: it.funder, program: it.program, url: it.url, status: "preparando", submitted_at: null, result: null, notes: null });
-  try { await post({ action: "mark", ...entry }); }
-  catch (e) { const p = JSON.parse(localStorage.getItem("pendingMarks") || "[]"); p.push(entry); localStorage.setItem("pendingMarks", JSON.stringify(p)); alert(`No se pudo guardar en el repositorio: ${e.message}. Quedó pendiente en este navegador.`); }
   renderAll();
 }
 const STATES = { preparando: "Preparando", enviada: "Enviada", en_evaluacion: "En evaluación", aprobada: "Aprobada", rechazada: "Rechazada", desistida: "Desistida" };
@@ -542,7 +597,7 @@ function renderTrack() {
       <td><button class="btn btn-secondary" data-save="${i}">Guardar</button></td></tr>`; }).join("")}</tbody></table>`;
   document.querySelectorAll("#track-table [data-f]").forEach((el) => el.onchange = () => { S.apps[+el.dataset.i][el.dataset.f] = el.value || null; });
   document.querySelectorAll("#track-table [data-save]").forEach((el) => el.onclick = async () => {
-    el.disabled = true; try { await post({ action: "application", application: S.apps[+el.dataset.save] }); el.textContent = "Guardado ✓"; } catch (e) { alert(e.message); el.disabled = false; } });
+    el.disabled = true; try { await post({ action: "application", application: S.apps[+el.dataset.save] }); el.textContent = "Guardado ✓"; } catch (e) { if (!/^Cancelado/.test(e.message)) alert(e.message); el.disabled = false; } });
 }
 
 // ===================== Calendario =====================
@@ -789,7 +844,7 @@ function show(tab) {
 document.querySelectorAll("#tabs button").forEach((b) => b.onclick = () => { if (b.dataset.tab === "opps") S.map.sel = null; show(b.dataset.tab); if (b.dataset.tab === "opps") renderOpps(); });
 ["#f-q", "#f-topic", "#f-status", "#f-type", "#f-country", "#f-min", "#f-ver"].forEach((s) => $(s).addEventListener("input", renderOpps));
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") $("#detail").classList.remove("open"); });
-function renderAll() { renderAlerts(); renderOpps(); renderTrack(); renderAgents(); }
+function renderAll() { renderAlerts(); renderOpps(); renderTrack(); renderAgents(); updateKeyBtn(); }
 load();
 </script>
 </body>
