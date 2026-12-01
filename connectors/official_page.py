@@ -45,7 +45,7 @@ class OfficialPage(Connector):
         if evidence:
             desc = f"{desc}\n· Evidencia de cierre en la página: «{evidence}»"
         return [new_item(
-            source, program=source["program"], title=parsed["title"] or source["program"], url=url,
+            source, program=source["program"], title=source["program"], url=url,
             type_=source.get("type"), status=status_from_deadline(dl), deadline=dl,
             cycle=((dl or {}).get("local") or "")[:4] or None, source_id=source["id"],
             description=desc, verified=verified, method="pagina_oficial", http_status=http_status,
