@@ -11,6 +11,18 @@
    "notes": null,
    "created_at": "2026-12-01T14:38:32.659Z",
    "updated_at": "2026-12-01T14:38:32.659Z"
+  },
+  {
+   "id": "amazon-web-services-2f75acf5cc",
+   "funder": "Amazon Web Services",
+   "program": "Cloud Credit for Research",
+   "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
+   "status": "preparando",
+   "submitted_at": null,
+   "result": null,
+   "notes": null,
+   "created_at": "2026-12-02T16:15:41.316Z",
+   "updated_at": "2026-12-02T16:15:41.316Z"
   }
  ]
 }
