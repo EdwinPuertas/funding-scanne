@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T11:19:50Z",
+ "generated_at": "2026-12-04T17:53:24Z",
  "items": [
   {
    "id": "nvidia-93f327bf93",
@@ -35,7 +35,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:54Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -152,7 +152,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:15Z",
+    "verified_at": "2026-12-04T17:52:54Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -292,7 +292,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:26Z",
+    "verified_at": "2026-12-04T17:53:04Z",
     "method": "api",
     "http_status": 200
    },
@@ -343,7 +343,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 62 días: tiempo suficiente"
+      "detail": "cierra en 61 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -373,7 +373,7 @@
      "computacion_afectiva": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 62.2,
+    "days_left": 60.9,
     "rules_version": "0.2.0"
    }
   },
@@ -430,7 +430,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:26Z",
+    "verified_at": "2026-12-04T17:53:04Z",
     "method": "api",
     "http_status": 200
    },
@@ -481,7 +481,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 77 días: tiempo suficiente"
+      "detail": "cierra en 76 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -511,7 +511,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 77.2,
+    "days_left": 75.9,
     "rules_version": "0.2.0"
    }
   },
@@ -558,7 +558,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:54Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -692,7 +692,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:26Z",
+    "verified_at": "2026-12-04T17:53:04Z",
     "method": "api",
     "http_status": 200
    },
@@ -743,7 +743,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 68 días: tiempo suficiente"
+      "detail": "cierra en 67 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -773,7 +773,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 68.2,
+    "days_left": 66.9,
     "rules_version": "0.2.0"
    }
   },
@@ -831,7 +831,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:26Z",
+    "verified_at": "2026-12-04T17:53:04Z",
     "method": "api",
     "http_status": 200
    },
@@ -882,7 +882,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 160 días: vigilar"
+      "detail": "cierra en 159 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -912,7 +912,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 160.2,
+    "days_left": 158.9,
     "rules_version": "0.2.0"
    }
   },
@@ -952,7 +952,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:54Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -1068,7 +1068,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:15Z",
+    "verified_at": "2026-12-04T17:52:54Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -1198,7 +1198,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -1246,7 +1246,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 44 días: tiempo suficiente"
+      "detail": "cierra en 42 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -1276,7 +1276,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 43.7,
+    "days_left": 42.5,
     "rules_version": "0.2.0"
    }
   },
@@ -1330,7 +1330,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -1378,7 +1378,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 49 días: tiempo suficiente"
+      "detail": "cierra en 47 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -1408,7 +1408,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 48.7,
+    "days_left": 47.5,
     "rules_version": "0.2.0"
    }
   },
@@ -1462,7 +1462,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -1510,7 +1510,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 113 días: tiempo suficiente"
+      "detail": "cierra en 111 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -1540,7 +1540,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 112.7,
+    "days_left": 111.4,
     "rules_version": "0.2.0"
    }
   },
@@ -1597,7 +1597,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -1648,7 +1648,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 42 días: tiempo suficiente"
+      "detail": "cierra en 41 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -1678,7 +1678,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 42.2,
+    "days_left": 40.9,
     "rules_version": "0.2.0"
    }
   },
@@ -1709,7 +1709,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -1845,7 +1845,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -1893,7 +1893,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 18205 días: vigilar"
+      "detail": "cierra en 18203 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -1923,7 +1923,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 18204.7,
+    "days_left": 18203.4,
     "rules_version": "0.2.0"
    }
   },
@@ -1977,7 +1977,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -2025,7 +2025,7 @@
       "check": "tiempo_cierre",
       "points": 6.0,
       "max": 10.0,
-      "detail": "cierra en 9 días"
+      "detail": "cierra en 7 días"
      },
      {
       "check": "historial_latam",
@@ -2055,7 +2055,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 8.7,
+    "days_left": 7.5,
     "rules_version": "0.2.0"
    }
   },
@@ -2114,7 +2114,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -2165,7 +2165,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 42 días: tiempo suficiente"
+      "detail": "cierra en 41 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -2195,7 +2195,7 @@
      "nlp": 0.0,
      "computacion_afectiva": 0.0
     },
-    "days_left": 42.2,
+    "days_left": 40.9,
     "rules_version": "0.2.0"
    }
   },
@@ -2252,7 +2252,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -2303,7 +2303,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 39 días: tiempo suficiente"
+      "detail": "cierra en 38 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -2333,7 +2333,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 39.2,
+    "days_left": 37.9,
     "rules_version": "0.2.0"
    }
   },
@@ -2391,7 +2391,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -2442,7 +2442,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 209 días: vigilar"
+      "detail": "cierra en 208 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -2472,7 +2472,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 209.2,
+    "days_left": 207.9,
     "rules_version": "0.2.0"
    }
   },
@@ -2530,7 +2530,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -2581,7 +2581,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 286 días: vigilar"
+      "detail": "cierra en 285 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -2611,7 +2611,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 286.2,
+    "days_left": 284.9,
     "rules_version": "0.2.0"
    }
   },
@@ -2669,7 +2669,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -2720,7 +2720,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 83 días: tiempo suficiente"
+      "detail": "cierra en 82 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -2750,7 +2750,7 @@
      "computacion_afectiva": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 83.2,
+    "days_left": 81.9,
     "rules_version": "0.2.0"
    }
   },
@@ -2807,7 +2807,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -2858,7 +2858,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 75 días: tiempo suficiente"
+      "detail": "cierra en 74 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -2888,7 +2888,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 75.2,
+    "days_left": 73.9,
     "rules_version": "0.2.0"
    }
   },
@@ -2934,7 +2934,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -3072,7 +3072,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -3123,7 +3123,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 105 días: tiempo suficiente"
+      "detail": "cierra en 104 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -3153,7 +3153,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 105.2,
+    "days_left": 103.9,
     "rules_version": "0.2.0"
    }
   },
@@ -3212,7 +3212,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -3263,7 +3263,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 91 días: tiempo suficiente"
+      "detail": "cierra en 90 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -3293,7 +3293,7 @@
      "computacion_afectiva": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 91.2,
+    "days_left": 89.9,
     "rules_version": "0.2.0"
    }
   },
@@ -3323,7 +3323,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:15Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -3458,7 +3458,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -3506,7 +3506,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 540 días: vigilar"
+      "detail": "cierra en 538 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -3536,7 +3536,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 539.7,
+    "days_left": 538.4,
     "rules_version": "0.2.0"
    }
   },
@@ -3595,7 +3595,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -3646,7 +3646,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 75 días: tiempo suficiente"
+      "detail": "cierra en 74 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -3676,7 +3676,7 @@
      "ia_industria": 0.0449,
      "computacion_afectiva": 0.0
     },
-    "days_left": 75.2,
+    "days_left": 73.9,
     "rules_version": "0.2.0"
    }
   },
@@ -3708,7 +3708,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:56Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -3848,7 +3848,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -3899,7 +3899,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 292 días: vigilar"
+      "detail": "cierra en 291 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -3929,7 +3929,7 @@
      "computacion_afectiva": 0.0601,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 292.2,
+    "days_left": 290.9,
     "rules_version": "0.2.0"
    }
   },
@@ -3989,7 +3989,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:26Z",
+    "verified_at": "2026-12-04T17:53:04Z",
     "method": "api",
     "http_status": 200
    },
@@ -4040,7 +4040,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 216 días: vigilar"
+      "detail": "cierra en 215 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -4070,7 +4070,7 @@
      "nlp": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 216.2,
+    "days_left": 214.9,
     "rules_version": "0.2.0"
    }
   },
@@ -4124,7 +4124,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -4172,7 +4172,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 119 días: tiempo suficiente"
+      "detail": "cierra en 117 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -4202,7 +4202,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 118.7,
+    "days_left": 117.4,
     "rules_version": "0.2.0"
    }
   },
@@ -4256,7 +4256,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -4304,7 +4304,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 64 días: tiempo suficiente"
+      "detail": "cierra en 62 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -4334,7 +4334,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 63.7,
+    "days_left": 62.5,
     "rules_version": "0.2.0"
    }
   },
@@ -4388,7 +4388,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -4436,7 +4436,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 71 días: tiempo suficiente"
+      "detail": "cierra en 69 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -4466,7 +4466,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 70.7,
+    "days_left": 69.5,
     "rules_version": "0.2.0"
    }
   },
@@ -4525,7 +4525,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -4576,7 +4576,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 124 días: vigilar"
+      "detail": "cierra en 123 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -4606,7 +4606,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 124.2,
+    "days_left": 122.9,
     "rules_version": "0.2.0"
    }
   },
@@ -4665,7 +4665,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -4716,7 +4716,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 294 días: vigilar"
+      "detail": "cierra en 293 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -4746,7 +4746,7 @@
      "ia_industria": 0.0545,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 294.2,
+    "days_left": 292.9,
     "rules_version": "0.2.0"
    }
   },
@@ -4805,7 +4805,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -4856,7 +4856,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 159 días: vigilar"
+      "detail": "cierra en 158 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -4886,7 +4886,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 159.2,
+    "days_left": 157.9,
     "rules_version": "0.2.0"
    }
   },
@@ -4945,7 +4945,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:26Z",
+    "verified_at": "2026-12-04T17:53:04Z",
     "method": "api",
     "http_status": 200
    },
@@ -4996,7 +4996,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 313 días: vigilar"
+      "detail": "cierra en 312 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -5026,7 +5026,7 @@
      "computacion_afectiva": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 313.2,
+    "days_left": 311.9,
     "rules_version": "0.2.0"
    }
   },
@@ -5085,7 +5085,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -5136,7 +5136,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 69 días: tiempo suficiente"
+      "detail": "cierra en 68 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -5166,7 +5166,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 69.2,
+    "days_left": 67.9,
     "rules_version": "0.2.0"
    }
   },
@@ -5224,7 +5224,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -5275,7 +5275,7 @@
       "check": "tiempo_cierre",
       "points": 6.0,
       "max": 10.0,
-      "detail": "cierra en 12 días"
+      "detail": "cierra en 11 días"
      },
      {
       "check": "historial_latam",
@@ -5305,7 +5305,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 12.2,
+    "days_left": 10.9,
     "rules_version": "0.2.0"
    }
   },
@@ -5364,7 +5364,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -5415,7 +5415,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 76 días: tiempo suficiente"
+      "detail": "cierra en 75 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -5445,7 +5445,7 @@
      "nlp": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 76.2,
+    "days_left": 74.9,
     "rules_version": "0.2.0"
    }
   },
@@ -5503,7 +5503,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -5554,7 +5554,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 61 días: tiempo suficiente"
+      "detail": "cierra en 60 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -5584,7 +5584,7 @@
      "computacion_afectiva": 0.0427,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 61.2,
+    "days_left": 59.9,
     "rules_version": "0.2.0"
    }
   },
@@ -5641,7 +5641,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -5692,7 +5692,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 194 días: vigilar"
+      "detail": "cierra en 193 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -5722,7 +5722,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 194.2,
+    "days_left": 192.9,
     "rules_version": "0.2.0"
    }
   },
@@ -5782,7 +5782,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:26Z",
+    "verified_at": "2026-12-04T17:53:04Z",
     "method": "api",
     "http_status": 200
    },
@@ -5833,7 +5833,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 56 días: tiempo suficiente"
+      "detail": "cierra en 55 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -5863,7 +5863,7 @@
      "ia_industria": 0.0343,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 56.2,
+    "days_left": 54.9,
     "rules_version": "0.2.0"
    }
   },
@@ -5921,7 +5921,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -5972,7 +5972,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 286 días: vigilar"
+      "detail": "cierra en 285 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -6002,7 +6002,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 286.2,
+    "days_left": 284.9,
     "rules_version": "0.2.0"
    }
   },
@@ -6034,7 +6034,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:15Z",
+    "verified_at": "2026-12-04T17:52:54Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -6170,7 +6170,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -6218,7 +6218,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 78 días: tiempo suficiente"
+      "detail": "cierra en 76 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -6248,7 +6248,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 77.7,
+    "days_left": 76.5,
     "rules_version": "0.2.0"
    }
   },
@@ -6303,7 +6303,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -6351,7 +6351,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 71 días: tiempo suficiente"
+      "detail": "cierra en 69 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -6381,7 +6381,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 70.7,
+    "days_left": 69.5,
     "rules_version": "0.2.0"
    }
   },
@@ -6436,7 +6436,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -6484,7 +6484,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 76 días: tiempo suficiente"
+      "detail": "cierra en 74 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -6514,7 +6514,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 75.7,
+    "days_left": 74.5,
     "rules_version": "0.2.0"
    }
   },
@@ -6573,7 +6573,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -6624,7 +6624,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 287 días: vigilar"
+      "detail": "cierra en 286 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -6654,7 +6654,7 @@
      "ia_industria": 0.0546,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 287.2,
+    "days_left": 285.9,
     "rules_version": "0.2.0"
    }
   },
@@ -6711,7 +6711,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -6762,7 +6762,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 42 días: tiempo suficiente"
+      "detail": "cierra en 41 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -6792,7 +6792,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 42.2,
+    "days_left": 40.9,
     "rules_version": "0.2.0"
    }
   },
@@ -6850,7 +6850,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -6901,7 +6901,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 61 días: tiempo suficiente"
+      "detail": "cierra en 60 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -6931,7 +6931,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 61.2,
+    "days_left": 59.9,
     "rules_version": "0.2.0"
    }
   },
@@ -6988,7 +6988,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -7039,7 +7039,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 46 días: tiempo suficiente"
+      "detail": "cierra en 45 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -7069,7 +7069,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 46.2,
+    "days_left": 44.9,
     "rules_version": "0.2.0"
    }
   },
@@ -7102,7 +7102,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:15Z",
+    "verified_at": "2026-12-04T17:52:54Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -7237,7 +7237,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -7285,7 +7285,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 18205 días: vigilar"
+      "detail": "cierra en 18203 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -7315,7 +7315,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18204.7,
+    "days_left": 18203.4,
     "rules_version": "0.2.0"
    }
   },
@@ -7369,7 +7369,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -7417,7 +7417,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 237 días: vigilar"
+      "detail": "cierra en 235 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -7447,7 +7447,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 236.7,
+    "days_left": 235.4,
     "rules_version": "0.2.0"
    }
   },
@@ -7505,7 +7505,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -7556,7 +7556,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 194 días: vigilar"
+      "detail": "cierra en 193 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -7586,7 +7586,7 @@
      "computacion_afectiva": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 194.2,
+    "days_left": 192.9,
     "rules_version": "0.2.0"
    }
   },
@@ -7645,7 +7645,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -7696,7 +7696,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 294 días: vigilar"
+      "detail": "cierra en 293 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -7726,7 +7726,7 @@
      "computacion_afectiva": 0.0508,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 294.2,
+    "days_left": 292.9,
     "rules_version": "0.2.0"
    }
   },
@@ -7738,7 +7738,7 @@
    "cycle": "2026",
    "type": "convocatoria_publica",
    "status": "cerrada",
-   "description": "Impulsar la investigación, el desarrollo y la innovación en salud para fortalecer las capacidades locales y territoriales, ampliar la disponibilidad de conocimientos, tecnologías y servicios innovadores, y consolidar la soberanía sanitaria del país mediante la promoción de soluciones que respondan a · Estado publicado por Minciencias: evaluacion. · Evidencia de cierre: «Cierre: viernes 16 octubre 2026 05:00 pm»",
+   "description": "Impulsar la investigación, el desarrollo y la innovación en salud para fortalecer las capacidades locales y territoriales, ampliar la disponibilidad de conocimientos, tecnologías y servicios innovadores, y consolidar la soberanía sanitaria del país mediante la promoción de soluciones que respondan a · Estado publicado por Minciencias: finalizada. · Evidencia de cierre: «Cierre: viernes 16 octubre 2026 05:00 pm»",
    "topics": [
     "computacion_afectiva"
    ],
@@ -7748,9 +7748,9 @@
     "currency": "COP",
     "usd_min": null,
     "cop_min": null,
-    "usd_max": 31685278.18,
-    "cop_max": 108999999998,
-    "fx_date": "Thu, 03 Dec 2026 00:02:31 +0000",
+    "usd_max": 31414163.62,
+    "cop_max": 109000000003,
+    "fx_date": "Fri, 04 Dec 2026 00:02:32 +0000",
     "fx_source": "open.er-api.com"
    },
    "deadline": {
@@ -7792,7 +7792,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:36Z",
+    "verified_at": "2026-12-04T17:53:14Z",
     "method": "scrape",
     "http_status": 200
    },
@@ -7837,7 +7837,7 @@
       "check": "monto_esfuerzo",
       "points": 9.3,
       "max": 10.0,
-      "detail": "hasta USD 31,685,278 · esfuerzo ×1.2"
+      "detail": "hasta USD 31,414,164 · esfuerzo ×1.2"
      },
      {
       "check": "tiempo_cierre",
@@ -7873,7 +7873,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -47.6,
+    "days_left": -48.8,
     "rules_version": "0.2.0"
    }
   },
@@ -7896,9 +7896,9 @@
     "currency": "COP",
     "usd_min": null,
     "cop_min": null,
-    "usd_max": 203483437.86,
-    "cop_max": 700000000013,
-    "fx_date": "Thu, 03 Dec 2026 00:02:31 +0000",
+    "usd_max": 201742335.17,
+    "cop_max": 700000000001,
+    "fx_date": "Fri, 04 Dec 2026 00:02:32 +0000",
     "fx_source": "open.er-api.com"
    },
    "deadline": {
@@ -7940,7 +7940,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:33Z",
+    "verified_at": "2026-12-04T17:53:11Z",
     "method": "scrape",
     "http_status": 200
    },
@@ -7985,7 +7985,7 @@
       "check": "monto_esfuerzo",
       "points": 10.0,
       "max": 10.0,
-      "detail": "hasta USD 203,483,438 · esfuerzo ×1.2"
+      "detail": "hasta USD 201,742,335 · esfuerzo ×1.2"
      },
      {
       "check": "tiempo_cierre",
@@ -8021,7 +8021,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -29.6,
+    "days_left": -30.9,
     "rules_version": "0.2.0"
    }
   },
@@ -8078,7 +8078,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:24Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "scrape",
     "http_status": 200
    },
@@ -8159,7 +8159,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -19.6,
+    "days_left": -20.9,
     "rules_version": "0.2.0"
    }
   },
@@ -8215,7 +8215,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:27Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "scrape",
     "http_status": 200
    },
@@ -8296,7 +8296,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -19.6,
+    "days_left": -20.9,
     "rules_version": "0.2.0"
    }
   },
@@ -8316,9 +8316,9 @@
     "currency": "COP",
     "usd_min": null,
     "cop_min": null,
-    "usd_max": 8166892.79,
-    "cop_max": 28094792447,
-    "fx_date": "Thu, 03 Dec 2026 00:02:31 +0000",
+    "usd_max": 8097012.91,
+    "cop_max": 28094792460,
+    "fx_date": "Fri, 04 Dec 2026 00:02:32 +0000",
     "fx_source": "open.er-api.com"
    },
    "deadline": {
@@ -8360,7 +8360,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:30Z",
+    "verified_at": "2026-12-04T17:53:09Z",
     "method": "scrape",
     "http_status": 200
    },
@@ -8405,7 +8405,7 @@
       "check": "monto_esfuerzo",
       "points": 8.5,
       "max": 10.0,
-      "detail": "hasta USD 8,166,893 · esfuerzo ×1.2"
+      "detail": "hasta USD 8,097,013 · esfuerzo ×1.2"
      },
      {
       "check": "tiempo_cierre",
@@ -8441,7 +8441,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -40.6,
+    "days_left": -41.9,
     "rules_version": "0.2.0"
    }
   },
@@ -8499,7 +8499,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -8581,7 +8581,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -988.8,
+    "days_left": -990.1,
     "rules_version": "0.2.0"
    }
   },
@@ -8638,7 +8638,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -8720,7 +8720,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1184.8,
+    "days_left": -1186.1,
     "rules_version": "0.2.0"
    }
   },
@@ -8778,7 +8778,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -8860,7 +8860,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1163.8,
+    "days_left": -1165.1,
     "rules_version": "0.2.0"
    }
   },
@@ -8917,7 +8917,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -8999,7 +8999,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -995.8,
+    "days_left": -997.1,
     "rules_version": "0.2.0"
    }
   },
@@ -9054,7 +9054,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -9102,7 +9102,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 336 días: vigilar"
+      "detail": "cierra en 334 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -9132,7 +9132,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 335.7,
+    "days_left": 334.4,
     "rules_version": "0.2.0"
    }
   },
@@ -9190,7 +9190,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -9241,7 +9241,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 292 días: vigilar"
+      "detail": "cierra en 291 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -9271,7 +9271,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 292.2,
+    "days_left": 290.9,
     "rules_version": "0.2.0"
    }
   },
@@ -9328,7 +9328,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:26Z",
+    "verified_at": "2026-12-04T17:53:04Z",
     "method": "api",
     "http_status": 200
    },
@@ -9379,7 +9379,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 187 días: vigilar"
+      "detail": "cierra en 186 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -9409,7 +9409,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 187.2,
+    "days_left": 185.9,
     "rules_version": "0.2.0"
    }
   },
@@ -9467,7 +9467,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -9518,7 +9518,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 61 días: tiempo suficiente"
+      "detail": "cierra en 60 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -9548,7 +9548,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 61.2,
+    "days_left": 59.9,
     "rules_version": "0.2.0"
    }
   },
@@ -9603,7 +9603,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -9651,7 +9651,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 124 días: vigilar"
+      "detail": "cierra en 122 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -9681,7 +9681,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 123.7,
+    "days_left": 122.4,
     "rules_version": "0.2.0"
    }
   },
@@ -9736,7 +9736,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -9784,7 +9784,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 279 días: vigilar"
+      "detail": "cierra en 277 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -9814,7 +9814,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 278.7,
+    "days_left": 277.4,
     "rules_version": "0.2.0"
    }
   },
@@ -9869,7 +9869,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -9917,7 +9917,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 279 días: vigilar"
+      "detail": "cierra en 277 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -9947,7 +9947,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 278.7,
+    "days_left": 277.4,
     "rules_version": "0.2.0"
    }
   },
@@ -10001,7 +10001,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -10049,7 +10049,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 69 días: tiempo suficiente"
+      "detail": "cierra en 67 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -10079,7 +10079,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 68.7,
+    "days_left": 67.5,
     "rules_version": "0.2.0"
    }
   },
@@ -10133,7 +10133,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -10181,7 +10181,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 68 días: tiempo suficiente"
+      "detail": "cierra en 66 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -10211,7 +10211,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 67.7,
+    "days_left": 66.5,
     "rules_version": "0.2.0"
    }
   },
@@ -10269,7 +10269,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -10320,7 +10320,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 287 días: vigilar"
+      "detail": "cierra en 286 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -10350,7 +10350,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 287.2,
+    "days_left": 285.9,
     "rules_version": "0.2.0"
    }
   },
@@ -10408,7 +10408,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -10459,7 +10459,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 293 días: vigilar"
+      "detail": "cierra en 292 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -10489,139 +10489,7 @@
      "computacion_afectiva": 0.0,
      "ia_educacion": 0.0
     },
-    "days_left": 293.2,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
-   "id": "hhs-nih11-ee-uu-9d8046eb5d",
-   "funder": "HHS-NIH11 (EE. UU.)",
-   "program": "PAR-25-227",
-   "title": "Natural History of Disorders Screenable in the Newborn Period (R01 Clinical Trial Optional)",
-   "cycle": "2028",
-   "type": "grant",
-   "status": "abierta",
-   "description": "Natural History of Disorders Screenable in the Newborn Period (R01 Clinical Trial Optional) · None · ALN ",
-   "topics": [
-    "nlp"
-   ],
-   "amount": null,
-   "deadline": {
-    "local": "2028-01-07T23:59",
-    "tz": "America/New_York",
-    "utc": "2028-01-08T04:59:00Z",
-    "colombia": "2028-01-07 23:59 (COT, UTC-5)",
-    "gmt": "2028-01-08 04:59 GMT",
-    "time_assumed": true,
-    "rolling": false
-   },
-   "eligibility": {
-    "countries": [
-     "US"
-    ],
-    "excluded_countries": [],
-    "institution_types": [],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://www.grants.gov/search-results-detail/357010",
-   "source": {
-    "connector": "grants_gov",
-    "cfg_id": "grants_gov",
-    "group": "apis",
-    "source_id": "357010",
-    "fetched_url": "https://api.grants.gov/v1/api/search2"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "funder_hq": {
-    "city": "Washington",
-    "country": "US",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "funder_history": null,
-   "evaluation": {
-    "id": "hhs-nih11-ee-uu-9d8046eb5d",
-    "score": 42,
-    "verdict": "DESCARTAR",
-    "flags": [
-     "REQUIERE_SOCIO_EXTRANJERO"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo US (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 7.5,
-      "max": 15.0,
-      "detail": "tipo de institución no indicado"
-     },
-     {
-      "check": "afinidad",
-      "points": 11.8,
-      "max": 25.0,
-      "detail": "afinidad 0.16 · nlp 0.21, computacion_afectiva 0.00"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 7.0,
-      "max": 10.0,
-      "detail": "cierra en 401 días: vigilar"
-     },
-     {
-      "check": "historial_latam",
-      "points": 5.0,
-      "max": 10.0,
-      "detail": "sin datos de historial"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.157,
-    "topic_sims": {
-     "nlp": 0.2084,
-     "computacion_afectiva": 0.0,
-     "lenguaje_entre_culturas": 0.0,
-     "ia_educacion": 0.0,
-     "ia_industria": 0.0,
-     "ia_general": 0.0
-    },
-    "days_left": 400.7,
+    "days_left": 291.9,
     "rules_version": "0.2.0"
    }
   },
@@ -10679,7 +10547,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -10761,7 +10629,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -995.8,
+    "days_left": -997.1,
     "rules_version": "0.2.0"
    }
   },
@@ -10819,7 +10687,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -10901,7 +10769,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1106.8,
+    "days_left": -1108.1,
     "rules_version": "0.2.0"
    }
   },
@@ -10959,7 +10827,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -11041,7 +10909,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -1106.8,
+    "days_left": -1108.1,
     "rules_version": "0.2.0"
    }
   },
@@ -11096,7 +10964,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -11144,7 +11012,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 70 días: tiempo suficiente"
+      "detail": "cierra en 68 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -11174,7 +11042,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 69.7,
+    "days_left": 68.5,
     "rules_version": "0.2.0"
    }
   },
@@ -11221,7 +11089,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -11350,7 +11218,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -11479,7 +11347,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -11608,7 +11476,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -11746,7 +11614,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -11794,7 +11662,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 79 días: tiempo suficiente"
+      "detail": "cierra en 77 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -11824,7 +11692,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 78.7,
+    "days_left": 77.5,
     "rules_version": "0.2.0"
    }
   },
@@ -11881,7 +11749,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -11963,7 +11831,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1008.8,
+    "days_left": -1010.1,
     "rules_version": "0.2.0"
    }
   },
@@ -12020,7 +11888,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -12102,7 +11970,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1169.8,
+    "days_left": -1171.1,
     "rules_version": "0.2.0"
    }
   },
@@ -12159,7 +12027,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -12241,7 +12109,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -742.8,
+    "days_left": -744.1,
     "rules_version": "0.2.0"
    }
   },
@@ -12298,7 +12166,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -12380,7 +12248,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1163.8,
+    "days_left": -1165.1,
     "rules_version": "0.2.0"
    }
   },
@@ -12438,7 +12306,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -12520,7 +12388,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -1168.8,
+    "days_left": -1170.1,
     "rules_version": "0.2.0"
    }
   },
@@ -12577,7 +12445,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -12659,7 +12527,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1241.8,
+    "days_left": -1243.1,
     "rules_version": "0.2.0"
    }
   },
@@ -12716,7 +12584,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -12798,7 +12666,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1163.8,
+    "days_left": -1165.1,
     "rules_version": "0.2.0"
    }
   },
@@ -12855,7 +12723,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -12937,7 +12805,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -680.8,
+    "days_left": -682.1,
     "rules_version": "0.2.0"
    }
   },
@@ -12994,7 +12862,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -13076,7 +12944,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -958.8,
+    "days_left": -960.1,
     "rules_version": "0.2.0"
    }
   },
@@ -13133,7 +13001,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -13184,7 +13052,7 @@
       "check": "tiempo_cierre",
       "points": 6.0,
       "max": 10.0,
-      "detail": "cierra en 18 días"
+      "detail": "cierra en 17 días"
      },
      {
       "check": "historial_latam",
@@ -13214,7 +13082,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18.2,
+    "days_left": 16.9,
     "rules_version": "0.2.0"
    }
   },
@@ -13260,7 +13128,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -13396,7 +13264,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -13444,7 +13312,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 336 días: vigilar"
+      "detail": "cierra en 334 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -13474,7 +13342,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 335.7,
+    "days_left": 334.4,
     "rules_version": "0.2.0"
    }
   },
@@ -13521,7 +13389,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -13650,7 +13518,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -13786,7 +13654,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -13834,7 +13702,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 62 días: tiempo suficiente"
+      "detail": "cierra en 60 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -13864,7 +13732,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 61.7,
+    "days_left": 60.5,
     "rules_version": "0.2.0"
    }
   },
@@ -13910,7 +13778,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -14046,7 +13914,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -14128,7 +13996,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -1120.8,
+    "days_left": -1122.1,
     "rules_version": "0.2.0"
    }
   },
@@ -14186,7 +14054,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -14268,7 +14136,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -1105.8,
+    "days_left": -1107.1,
     "rules_version": "0.2.0"
    }
   },
@@ -14327,7 +14195,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -14409,7 +14277,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1191.8,
+    "days_left": -1193.1,
     "rules_version": "0.2.0"
    }
   },
@@ -14467,7 +14335,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -14549,7 +14417,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1029.8,
+    "days_left": -1031.1,
     "rules_version": "0.2.0"
    }
   },
@@ -14607,7 +14475,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -14689,7 +14557,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1189.8,
+    "days_left": -1191.1,
     "rules_version": "0.2.0"
    }
   },
@@ -14743,7 +14611,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -14791,7 +14659,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 715 días: vigilar"
+      "detail": "cierra en 713 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -14821,7 +14689,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 714.7,
+    "days_left": 713.5,
     "rules_version": "0.2.0"
    }
   },
@@ -14875,7 +14743,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -14923,7 +14791,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 315 días: vigilar"
+      "detail": "cierra en 313 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -14953,7 +14821,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 314.7,
+    "days_left": 313.4,
     "rules_version": "0.2.0"
    }
   },
@@ -15007,7 +14875,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -15055,7 +14923,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 1080 días: vigilar"
+      "detail": "cierra en 1078 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -15085,7 +14953,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1079.7,
+    "days_left": 1078.5,
     "rules_version": "0.2.0"
    }
   },
@@ -15142,7 +15010,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -15224,7 +15092,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -1239.8,
+    "days_left": -1241.1,
     "rules_version": "0.2.0"
    }
   },
@@ -15282,7 +15150,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -15364,7 +15232,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -988.8,
+    "days_left": -990.1,
     "rules_version": "0.2.0"
    }
   },
@@ -15419,7 +15287,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -15470,7 +15338,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 31 días: tiempo suficiente"
+      "detail": "cierra en 30 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -15500,7 +15368,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 31.2,
+    "days_left": 29.9,
     "rules_version": "0.2.0"
    }
   },
@@ -15559,7 +15427,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -15641,7 +15509,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1281.8,
+    "days_left": -1283.1,
     "rules_version": "0.2.0"
    }
   },
@@ -15699,7 +15567,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -15781,7 +15649,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_educacion": 0.0
     },
-    "days_left": -988.8,
+    "days_left": -990.1,
     "rules_version": "0.2.0"
    }
   },
@@ -15809,7 +15677,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:15Z",
+    "verified_at": "2026-12-04T17:52:54Z",
     "method": "pagina_oficial",
     "http_status": 200
    },
@@ -15946,7 +15814,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -15994,7 +15862,7 @@
       "check": "tiempo_cierre",
       "points": 6.0,
       "max": 10.0,
-      "detail": "cierra en 15 días"
+      "detail": "cierra en 13 días"
      },
      {
       "check": "historial_latam",
@@ -16024,7 +15892,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": 14.7,
+    "days_left": 13.5,
     "rules_version": "0.2.0"
    }
   },
@@ -16078,7 +15946,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -16126,7 +15994,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 132 días: vigilar"
+      "detail": "cierra en 130 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -16156,7 +16024,139 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 131.7,
+    "days_left": 130.4,
+    "rules_version": "0.2.0"
+   }
+  },
+  {
+   "id": "epa-ee-uu-c86a591904",
+   "funder": "EPA (EE. UU.)",
+   "program": "EPA-OA-OASES-26-13",
+   "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
+   "cycle": "2027",
+   "type": "grant",
+   "status": "abierta",
+   "description": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence · None · ALN ",
+   "topics": [
+    "ia_general"
+   ],
+   "amount": null,
+   "deadline": {
+    "local": "2027-02-03T23:59",
+    "tz": "America/New_York",
+    "utc": "2027-02-04T04:59:00Z",
+    "colombia": "2027-02-03 23:59 (COT, UTC-5)",
+    "gmt": "2027-02-04 04:59 GMT",
+    "time_assumed": true,
+    "rolling": false
+   },
+   "eligibility": {
+    "countries": [
+     "US"
+    ],
+    "excluded_countries": [],
+    "institution_types": [],
+    "stage": [],
+    "confidence": "inferida",
+    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
+   },
+   "requirements": {
+    "partner": "extranjero",
+    "cofunding": null,
+    "cofunding_pct": null,
+    "languages": [
+     "en"
+    ]
+   },
+   "url": "https://www.grants.gov/search-results-detail/364346",
+   "source": {
+    "connector": "grants_gov",
+    "cfg_id": "grants_gov",
+    "group": "apis",
+    "source_id": "364346",
+    "fetched_url": "https://api.grants.gov/v1/api/search2"
+   },
+   "verification": {
+    "status": "verificada",
+    "verified_at": "2026-12-04T17:52:55Z",
+    "method": "api",
+    "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "funder_history": null,
+   "evaluation": {
+    "id": "epa-ee-uu-c86a591904",
+    "score": 37,
+    "verdict": "DESCARTAR",
+    "flags": [
+     "REQUIERE_SOCIO_EXTRANJERO"
+    ],
+    "warnings": [],
+    "checks": [
+     {
+      "check": "elegibilidad_geo",
+      "points": 0.0,
+      "max": 20.0,
+      "detail": "probablemente solo US (inferido)"
+     },
+     {
+      "check": "elegibilidad_inst",
+      "points": 7.5,
+      "max": 15.0,
+      "detail": "tipo de institución no indicado"
+     },
+     {
+      "check": "afinidad",
+      "points": 3.1,
+      "max": 25.0,
+      "detail": "afinidad 0.06 · ia_general 0.14, nlp 0.00"
+     },
+     {
+      "check": "monto_esfuerzo",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "monto no publicado"
+     },
+     {
+      "check": "tiempo_cierre",
+      "points": 10.0,
+      "max": 10.0,
+      "detail": "cierra en 61 días: tiempo suficiente"
+     },
+     {
+      "check": "historial_latam",
+      "points": 5.0,
+      "max": 10.0,
+      "detail": "sin datos de historial"
+     },
+     {
+      "check": "idioma",
+      "points": 5.0,
+      "max": 5.0,
+      "detail": "idiomas: en"
+     },
+     {
+      "check": "socio",
+      "points": 2.0,
+      "max": 5.0,
+      "detail": "socio: extranjero"
+     }
+    ],
+    "affinity": 0.0633,
+    "topic_sims": {
+     "ia_general": 0.1401,
+     "nlp": 0.0,
+     "computacion_afectiva": 0.0,
+     "lenguaje_entre_culturas": 0.0,
+     "ia_educacion": 0.0,
+     "ia_industria": 0.0
+    },
+    "days_left": 61.5,
     "rules_version": "0.2.0"
    }
   },
@@ -16203,7 +16203,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -16336,7 +16336,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -16384,7 +16384,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 1032 días: vigilar"
+      "detail": "cierra en 1030 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -16414,7 +16414,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1031.7,
+    "days_left": 1030.4,
     "rules_version": "0.2.0"
    }
   },
@@ -16472,7 +16472,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -16554,7 +16554,7 @@
      "lenguaje_entre_culturas": 0.0,
      "ia_educacion": 0.0
     },
-    "days_left": -1169.8,
+    "days_left": -1171.1,
     "rules_version": "0.2.0"
    }
   },
@@ -16613,7 +16613,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -16695,7 +16695,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1149.8,
+    "days_left": -1151.1,
     "rules_version": "0.2.0"
    }
   },
@@ -16754,7 +16754,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -16836,7 +16836,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1051.8,
+    "days_left": -1053.1,
     "rules_version": "0.2.0"
    }
   },
@@ -16895,7 +16895,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -16977,7 +16977,7 @@
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0
     },
-    "days_left": -1106.8,
+    "days_left": -1108.1,
     "rules_version": "0.2.0"
    }
   },
@@ -17023,7 +17023,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -17039,134 +17039,6 @@
    "funder_history": null,
    "evaluation": {
     "id": "hhs-nih11-ee-uu-5a27a62e84",
-    "score": 36,
-    "verdict": "DESCARTAR",
-    "flags": [
-     "REQUIERE_SOCIO_EXTRANJERO",
-     "SIN_FECHA_DE_CIERRE"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo US (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 7.5,
-      "max": 15.0,
-      "detail": "tipo de institución no indicado"
-     },
-     {
-      "check": "afinidad",
-      "points": 8.2,
-      "max": 25.0,
-      "detail": "afinidad 0.12 · computacion_afectiva 0.16, nlp 0.00"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "sin fecha de cierre publicada"
-     },
-     {
-      "check": "historial_latam",
-      "points": 5.0,
-      "max": 10.0,
-      "detail": "sin datos de historial"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.1185,
-    "topic_sims": {
-     "computacion_afectiva": 0.1572,
-     "nlp": 0.0,
-     "lenguaje_entre_culturas": 0.0,
-     "ia_educacion": 0.0,
-     "ia_industria": 0.0,
-     "ia_general": 0.0
-    },
-    "days_left": null,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
-   "id": "hhs-nih11-ee-uu-576401c6e9",
-   "funder": "HHS-NIH11 (EE. UU.)",
-   "program": "PA-26-085",
-   "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program",
-   "cycle": null,
-   "type": "grant",
-   "status": "proxima",
-   "description": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program · None · ALN ",
-   "topics": [
-    "computacion_afectiva"
-   ],
-   "amount": null,
-   "deadline": null,
-   "eligibility": {
-    "countries": [
-     "US"
-    ],
-    "excluded_countries": [],
-    "institution_types": [],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://www.grants.gov/search-results-detail/360639",
-   "source": {
-    "connector": "grants_gov",
-    "cfg_id": "grants_gov",
-    "group": "apis",
-    "source_id": "360639",
-    "fetched_url": "https://api.grants.gov/v1/api/search2"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "llm": {
-    "error": "HTTP Error 401: Unauthorized"
-   },
-   "funder_hq": {
-    "city": "Washington",
-    "country": "US",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "funder_history": null,
-   "evaluation": {
-    "id": "hhs-nih11-ee-uu-576401c6e9",
     "score": 36,
     "verdict": "DESCARTAR",
     "flags": [
@@ -17279,7 +17151,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -17407,7 +17279,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -17536,7 +17408,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -17672,7 +17544,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -17720,7 +17592,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 202 días: vigilar"
+      "detail": "cierra en 200 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -17750,7 +17622,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 201.7,
+    "days_left": 200.4,
     "rules_version": "0.2.0"
    }
   },
@@ -17796,7 +17668,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -17929,7 +17801,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -17977,7 +17849,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 167 días: vigilar"
+      "detail": "cierra en 165 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -18007,7 +17879,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 166.7,
+    "days_left": 165.4,
     "rules_version": "0.2.0"
    }
   },
@@ -18062,7 +17934,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -18113,7 +17985,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 222 días: vigilar"
+      "detail": "cierra en 221 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -18143,7 +18015,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 222.2,
+    "days_left": 220.9,
     "rules_version": "0.2.0"
    }
   },
@@ -18191,7 +18063,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -18327,7 +18199,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -18409,7 +18281,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1184.8,
+    "days_left": -1186.1,
     "rules_version": "0.2.0"
    }
   },
@@ -18464,7 +18336,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -18515,7 +18387,7 @@
       "check": "tiempo_cierre",
       "points": 6.0,
       "max": 10.0,
-      "detail": "cierra en 11 días"
+      "detail": "cierra en 10 días"
      },
      {
       "check": "historial_latam",
@@ -18545,7 +18417,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 11.2,
+    "days_left": 9.9,
     "rules_version": "0.2.0"
    }
   },
@@ -18602,7 +18474,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -18684,7 +18556,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -799.8,
+    "days_left": -801.1,
     "rules_version": "0.2.0"
    }
   },
@@ -18741,7 +18613,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -18823,7 +18695,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -806.8,
+    "days_left": -808.1,
     "rules_version": "0.2.0"
    }
   },
@@ -18875,7 +18747,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -18923,7 +18795,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 49 días: tiempo suficiente"
+      "detail": "cierra en 47 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -18953,7 +18825,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 48.7,
+    "days_left": 47.5,
     "rules_version": "0.2.0"
    }
   },
@@ -19005,7 +18877,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -19053,7 +18925,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 29 días: tiempo suficiente"
+      "detail": "cierra en 27 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -19083,7 +18955,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 28.7,
+    "days_left": 27.5,
     "rules_version": "0.2.0"
    }
   },
@@ -19135,7 +19007,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -19183,7 +19055,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 90 días: tiempo suficiente"
+      "detail": "cierra en 88 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -19213,7 +19085,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 89.7,
+    "days_left": 88.5,
     "rules_version": "0.2.0"
    }
   },
@@ -19265,7 +19137,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -19313,7 +19185,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 40 días: tiempo suficiente"
+      "detail": "cierra en 38 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -19343,7 +19215,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 39.7,
+    "days_left": 38.5,
     "rules_version": "0.2.0"
    }
   },
@@ -19397,7 +19269,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -19445,7 +19317,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 1721 días: vigilar"
+      "detail": "cierra en 1719 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -19475,7 +19347,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": 1720.7,
+    "days_left": 1719.4,
     "rules_version": "0.2.0"
    }
   },
@@ -19527,7 +19399,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -19575,7 +19447,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 41 días: tiempo suficiente"
+      "detail": "cierra en 39 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -19605,7 +19477,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 40.7,
+    "days_left": 39.5,
     "rules_version": "0.2.0"
    }
   },
@@ -19657,7 +19529,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -19705,7 +19577,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 44 días: tiempo suficiente"
+      "detail": "cierra en 42 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -19735,7 +19607,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 43.7,
+    "days_left": 42.5,
     "rules_version": "0.2.0"
    }
   },
@@ -19787,7 +19659,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -19835,7 +19707,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 28 días: tiempo suficiente"
+      "detail": "cierra en 26 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -19865,7 +19737,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 27.7,
+    "days_left": 26.5,
     "rules_version": "0.2.0"
    }
   },
@@ -19917,7 +19789,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -19965,7 +19837,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 33 días: tiempo suficiente"
+      "detail": "cierra en 31 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -19995,7 +19867,267 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 32.7,
+    "days_left": 31.5,
+    "rules_version": "0.2.0"
+   }
+  },
+  {
+   "id": "dos-tun-ee-uu-57c5d5d82e",
+   "funder": "DOS-TUN (EE. UU.)",
+   "program": "PDS-TUNIS-FY2027-01",
+   "title": "Annual Program Statement (APS) for Fiscal Year 2027",
+   "cycle": "2027",
+   "type": "grant",
+   "status": "abierta",
+   "description": "Annual Program Statement (APS) for Fiscal Year 2027 · None · ALN ",
+   "topics": [],
+   "amount": null,
+   "deadline": {
+    "local": "2027-01-08T23:59",
+    "tz": "America/New_York",
+    "utc": "2027-01-09T04:59:00Z",
+    "colombia": "2027-01-08 23:59 (COT, UTC-5)",
+    "gmt": "2027-01-09 04:59 GMT",
+    "time_assumed": true,
+    "rolling": false
+   },
+   "eligibility": {
+    "countries": [
+     "US"
+    ],
+    "excluded_countries": [],
+    "institution_types": [],
+    "stage": [],
+    "confidence": "inferida",
+    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
+   },
+   "requirements": {
+    "partner": "extranjero",
+    "cofunding": null,
+    "cofunding_pct": null,
+    "languages": [
+     "en"
+    ]
+   },
+   "url": "https://www.grants.gov/search-results-detail/364343",
+   "source": {
+    "connector": "grants_gov",
+    "cfg_id": "grants_gov",
+    "group": "apis",
+    "source_id": "364343",
+    "fetched_url": "https://api.grants.gov/v1/api/search2"
+   },
+   "verification": {
+    "status": "verificada",
+    "verified_at": "2026-12-04T17:52:57Z",
+    "method": "api",
+    "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "funder_history": null,
+   "evaluation": {
+    "id": "dos-tun-ee-uu-57c5d5d82e",
+    "score": 34,
+    "verdict": "DESCARTAR",
+    "flags": [
+     "REQUIERE_SOCIO_EXTRANJERO"
+    ],
+    "warnings": [],
+    "checks": [
+     {
+      "check": "elegibilidad_geo",
+      "points": 0.0,
+      "max": 20.0,
+      "detail": "probablemente solo US (inferido)"
+     },
+     {
+      "check": "elegibilidad_inst",
+      "points": 7.5,
+      "max": 15.0,
+      "detail": "tipo de institución no indicado"
+     },
+     {
+      "check": "afinidad",
+      "points": 0.0,
+      "max": 25.0,
+      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
+     },
+     {
+      "check": "monto_esfuerzo",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "monto no publicado"
+     },
+     {
+      "check": "tiempo_cierre",
+      "points": 10.0,
+      "max": 10.0,
+      "detail": "cierra en 35 días: tiempo suficiente"
+     },
+     {
+      "check": "historial_latam",
+      "points": 5.0,
+      "max": 10.0,
+      "detail": "sin datos de historial"
+     },
+     {
+      "check": "idioma",
+      "points": 5.0,
+      "max": 5.0,
+      "detail": "idiomas: en"
+     },
+     {
+      "check": "socio",
+      "points": 2.0,
+      "max": 5.0,
+      "detail": "socio: extranjero"
+     }
+    ],
+    "affinity": 0.0,
+    "topic_sims": {
+     "nlp": 0.0,
+     "computacion_afectiva": 0.0,
+     "lenguaje_entre_culturas": 0.0,
+     "ia_educacion": 0.0,
+     "ia_industria": 0.0,
+     "ia_general": 0.0
+    },
+    "days_left": 35.5,
+    "rules_version": "0.2.0"
+   }
+  },
+  {
+   "id": "epa-ee-uu-3f8035d793",
+   "funder": "EPA (EE. UU.)",
+   "program": "EPA-OA-OASES-26-12",
+   "title": "Recovery and Recycling of Critical Minerals from Waste Materials",
+   "cycle": "2027",
+   "type": "grant",
+   "status": "abierta",
+   "description": "Recovery and Recycling of Critical Minerals from Waste Materials · None · ALN ",
+   "topics": [],
+   "amount": null,
+   "deadline": {
+    "local": "2027-02-03T23:59",
+    "tz": "America/New_York",
+    "utc": "2027-02-04T04:59:00Z",
+    "colombia": "2027-02-03 23:59 (COT, UTC-5)",
+    "gmt": "2027-02-04 04:59 GMT",
+    "time_assumed": true,
+    "rolling": false
+   },
+   "eligibility": {
+    "countries": [
+     "US"
+    ],
+    "excluded_countries": [],
+    "institution_types": [],
+    "stage": [],
+    "confidence": "inferida",
+    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
+   },
+   "requirements": {
+    "partner": "extranjero",
+    "cofunding": null,
+    "cofunding_pct": null,
+    "languages": [
+     "en"
+    ]
+   },
+   "url": "https://www.grants.gov/search-results-detail/364345",
+   "source": {
+    "connector": "grants_gov",
+    "cfg_id": "grants_gov",
+    "group": "apis",
+    "source_id": "364345",
+    "fetched_url": "https://api.grants.gov/v1/api/search2"
+   },
+   "verification": {
+    "status": "verificada",
+    "verified_at": "2026-12-04T17:52:57Z",
+    "method": "api",
+    "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "funder_history": null,
+   "evaluation": {
+    "id": "epa-ee-uu-3f8035d793",
+    "score": 34,
+    "verdict": "DESCARTAR",
+    "flags": [
+     "REQUIERE_SOCIO_EXTRANJERO"
+    ],
+    "warnings": [],
+    "checks": [
+     {
+      "check": "elegibilidad_geo",
+      "points": 0.0,
+      "max": 20.0,
+      "detail": "probablemente solo US (inferido)"
+     },
+     {
+      "check": "elegibilidad_inst",
+      "points": 7.5,
+      "max": 15.0,
+      "detail": "tipo de institución no indicado"
+     },
+     {
+      "check": "afinidad",
+      "points": 0.0,
+      "max": 25.0,
+      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
+     },
+     {
+      "check": "monto_esfuerzo",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "monto no publicado"
+     },
+     {
+      "check": "tiempo_cierre",
+      "points": 10.0,
+      "max": 10.0,
+      "detail": "cierra en 61 días: tiempo suficiente"
+     },
+     {
+      "check": "historial_latam",
+      "points": 5.0,
+      "max": 10.0,
+      "detail": "sin datos de historial"
+     },
+     {
+      "check": "idioma",
+      "points": 5.0,
+      "max": 5.0,
+      "detail": "idiomas: en"
+     },
+     {
+      "check": "socio",
+      "points": 2.0,
+      "max": 5.0,
+      "detail": "socio: extranjero"
+     }
+    ],
+    "affinity": 0.0,
+    "topic_sims": {
+     "nlp": 0.0,
+     "computacion_afectiva": 0.0,
+     "lenguaje_entre_culturas": 0.0,
+     "ia_educacion": 0.0,
+     "ia_industria": 0.0,
+     "ia_general": 0.0
+    },
+    "days_left": 61.5,
     "rules_version": "0.2.0"
    }
   },
@@ -20047,7 +20179,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -20095,7 +20227,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 71 días: tiempo suficiente"
+      "detail": "cierra en 69 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -20125,7 +20257,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 70.7,
+    "days_left": 69.5,
     "rules_version": "0.2.0"
    }
   },
@@ -20177,7 +20309,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -20225,7 +20357,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 40 días: tiempo suficiente"
+      "detail": "cierra en 38 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -20255,7 +20387,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 39.7,
+    "days_left": 38.5,
     "rules_version": "0.2.0"
    }
   },
@@ -20307,7 +20439,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -20355,7 +20487,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 68 días: tiempo suficiente"
+      "detail": "cierra en 66 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -20385,7 +20517,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 67.7,
+    "days_left": 66.5,
     "rules_version": "0.2.0"
    }
   },
@@ -20437,7 +20569,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -20485,7 +20617,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 61 días: tiempo suficiente"
+      "detail": "cierra en 59 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -20515,137 +20647,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 60.7,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
-   "id": "nsf-ee-uu-83291718c8",
-   "funder": "NSF (EE. UU.)",
-   "program": "24-544",
-   "title": "Developmental Sciences (DS)",
-   "cycle": "2027",
-   "type": "grant",
-   "status": "abierta",
-   "description": "Developmental Sciences (DS) · None · ALN ",
-   "topics": [],
-   "amount": null,
-   "deadline": {
-    "local": "2027-02-01T23:59",
-    "tz": "America/New_York",
-    "utc": "2027-02-02T04:59:00Z",
-    "colombia": "2027-02-01 23:59 (COT, UTC-5)",
-    "gmt": "2027-02-02 04:59 GMT",
-    "time_assumed": true,
-    "rolling": false
-   },
-   "eligibility": {
-    "countries": [
-     "US"
-    ],
-    "excluded_countries": [],
-    "institution_types": [],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://www.grants.gov/search-results-detail/352455",
-   "source": {
-    "connector": "grants_gov",
-    "cfg_id": "grants_gov",
-    "group": "apis",
-    "source_id": "352455",
-    "fetched_url": "https://api.grants.gov/v1/api/search2"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "funder_hq": {
-    "city": "Washington",
-    "country": "US",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "funder_history": null,
-   "evaluation": {
-    "id": "nsf-ee-uu-83291718c8",
-    "score": 34,
-    "verdict": "DESCARTAR",
-    "flags": [
-     "REQUIERE_SOCIO_EXTRANJERO"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo US (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 7.5,
-      "max": 15.0,
-      "detail": "tipo de institución no indicado"
-     },
-     {
-      "check": "afinidad",
-      "points": 0.0,
-      "max": 25.0,
-      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 10.0,
-      "max": 10.0,
-      "detail": "cierra en 61 días: tiempo suficiente"
-     },
-     {
-      "check": "historial_latam",
-      "points": 5.0,
-      "max": 10.0,
-      "detail": "sin datos de historial"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.0,
-    "topic_sims": {
-     "nlp": 0.0,
-     "computacion_afectiva": 0.0,
-     "lenguaje_entre_culturas": 0.0,
-     "ia_educacion": 0.0,
-     "ia_industria": 0.0,
-     "ia_general": 0.0
-    },
-    "days_left": 60.7,
+    "days_left": 59.5,
     "rules_version": "0.2.0"
    }
   },
@@ -20697,7 +20699,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -20745,7 +20747,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 54 días: tiempo suficiente"
+      "detail": "cierra en 52 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -20775,7 +20777,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 53.7,
+    "days_left": 52.5,
     "rules_version": "0.2.0"
    }
   },
@@ -20827,7 +20829,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -20875,7 +20877,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 29 días: tiempo suficiente"
+      "detail": "cierra en 27 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -20905,25 +20907,30 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 28.7,
+    "days_left": 27.5,
     "rules_version": "0.2.0"
    }
   },
   {
-   "id": "hhs-nih11-ee-uu-c38b52af87",
-   "funder": "HHS-NIH11 (EE. UU.)",
-   "program": "RFA-HD-28-006",
-   "title": "Learning Disabilities Research Centers",
-   "cycle": null,
+   "id": "dod-afosr-ee-uu-3ad112c297",
+   "funder": "DOD-AFOSR (EE. UU.)",
+   "program": "FA955027S0001",
+   "title": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
+   "cycle": "2027",
    "type": "grant",
-   "status": "proxima",
-   "description": "Learning Disabilities Research Centers · None · ALN ",
-   "topics": [
-    "ia_educacion",
-    "ia_general"
-   ],
+   "status": "abierta",
+   "description": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity · None · ALN ",
+   "topics": [],
    "amount": null,
-   "deadline": null,
+   "deadline": {
+    "local": "2027-04-02T23:59",
+    "tz": "America/New_York",
+    "utc": "2027-04-03T03:59:00Z",
+    "colombia": "2027-04-02 22:59 (COT, UTC-5)",
+    "gmt": "2027-04-03 03:59 GMT",
+    "time_assumed": true,
+    "rolling": false
+   },
    "eligibility": {
     "countries": [
      "US"
@@ -20942,17 +20949,17 @@
      "en"
     ]
    },
-   "url": "https://www.grants.gov/search-results-detail/364123",
+   "url": "https://www.grants.gov/search-results-detail/364172",
    "source": {
     "connector": "grants_gov",
     "cfg_id": "grants_gov",
     "group": "apis",
-    "source_id": "364123",
+    "source_id": "364172",
     "fetched_url": "https://api.grants.gov/v1/api/search2"
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -20964,12 +20971,11 @@
    },
    "funder_history": null,
    "evaluation": {
-    "id": "hhs-nih11-ee-uu-c38b52af87",
+    "id": "dod-afosr-ee-uu-3ad112c297",
     "score": 34,
     "verdict": "DESCARTAR",
     "flags": [
-     "REQUIERE_SOCIO_EXTRANJERO",
-     "SIN_FECHA_DE_CIERRE"
+     "REQUIERE_SOCIO_EXTRANJERO"
     ],
     "warnings": [],
     "checks": [
@@ -20987,9 +20993,9 @@
      },
      {
       "check": "afinidad",
-      "points": 6.8,
+      "points": 0.0,
       "max": 25.0,
-      "detail": "afinidad 0.10 · ia_general 0.19, ia_educacion 0.13"
+      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
      },
      {
       "check": "monto_esfuerzo",
@@ -20999,9 +21005,9 @@
      },
      {
       "check": "tiempo_cierre",
-      "points": 4.0,
+      "points": 10.0,
       "max": 10.0,
-      "detail": "sin fecha de cierre publicada"
+      "detail": "cierra en 119 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -21022,16 +21028,16 @@
       "detail": "socio: extranjero"
      }
     ],
-    "affinity": 0.1033,
+    "affinity": 0.0,
     "topic_sims": {
-     "ia_general": 0.1945,
-     "ia_educacion": 0.1288,
      "nlp": 0.0,
      "computacion_afectiva": 0.0,
      "lenguaje_entre_culturas": 0.0,
-     "ia_industria": 0.0
+     "ia_educacion": 0.0,
+     "ia_industria": 0.0,
+     "ia_general": 0.0
     },
-    "days_left": null,
+    "days_left": 119.4,
     "rules_version": "0.2.0"
    }
   },
@@ -21077,7 +21083,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -21208,7 +21214,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -21256,7 +21262,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 29 días: tiempo suficiente"
+      "detail": "cierra en 27 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -21286,7 +21292,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 28.7,
+    "days_left": 27.5,
     "rules_version": "0.2.0"
    }
   },
@@ -21338,7 +21344,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -21386,7 +21392,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 29 días: tiempo suficiente"
+      "detail": "cierra en 27 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -21416,7 +21422,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 28.7,
+    "days_left": 27.5,
     "rules_version": "0.2.0"
    }
   },
@@ -21468,7 +21474,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -21516,7 +21522,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 29 días: tiempo suficiente"
+      "detail": "cierra en 27 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -21546,7 +21552,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 28.7,
+    "days_left": 27.5,
     "rules_version": "0.2.0"
    }
   },
@@ -21598,7 +21604,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -21646,7 +21652,7 @@
       "check": "tiempo_cierre",
       "points": 10.0,
       "max": 10.0,
-      "detail": "cierra en 86 días: tiempo suficiente"
+      "detail": "cierra en 84 días: tiempo suficiente"
      },
      {
       "check": "historial_latam",
@@ -21676,7 +21682,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 85.7,
+    "days_left": 84.5,
     "rules_version": "0.2.0"
    }
   },
@@ -21733,7 +21739,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -21815,7 +21821,7 @@
      "ia_educacion": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1029.8,
+    "days_left": -1031.1,
     "rules_version": "0.2.0"
    }
   },
@@ -21861,7 +21867,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -21989,7 +21995,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -22118,7 +22124,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -22254,7 +22260,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -22336,7 +22342,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -988.8,
+    "days_left": -990.1,
     "rules_version": "0.2.0"
    }
   },
@@ -22393,7 +22399,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -22475,7 +22481,7 @@
      "ia_educacion": 0.0,
      "ia_industria": 0.0
     },
-    "days_left": -680.8,
+    "days_left": -682.1,
     "rules_version": "0.2.0"
    }
   },
@@ -22522,7 +22528,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -22653,7 +22659,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -22701,7 +22707,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 300 días: vigilar"
+      "detail": "cierra en 298 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -22731,7 +22737,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 299.7,
+    "days_left": 298.4,
     "rules_version": "0.2.0"
    }
   },
@@ -22783,7 +22789,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -22831,7 +22837,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 850 días: vigilar"
+      "detail": "cierra en 848 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -22861,7 +22867,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 849.7,
+    "days_left": 848.4,
     "rules_version": "0.2.0"
    }
   },
@@ -22913,7 +22919,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -22961,7 +22967,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 824 días: vigilar"
+      "detail": "cierra en 822 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -22991,7 +22997,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 823.7,
+    "days_left": 822.5,
     "rules_version": "0.2.0"
    }
   },
@@ -23043,7 +23049,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -23091,7 +23097,7 @@
       "check": "tiempo_cierre",
       "points": 6.0,
       "max": 10.0,
-      "detail": "cierra en 12 días"
+      "detail": "cierra en 10 días"
      },
      {
       "check": "historial_latam",
@@ -23121,7 +23127,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 11.7,
+    "days_left": 10.5,
     "rules_version": "0.2.0"
    }
   },
@@ -23173,7 +23179,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -23221,7 +23227,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 820 días: vigilar"
+      "detail": "cierra en 818 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -23251,7 +23257,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 819.7,
+    "days_left": 818.5,
     "rules_version": "0.2.0"
    }
   },
@@ -23303,7 +23309,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -23351,7 +23357,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 18159 días: vigilar"
+      "detail": "cierra en 18157 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -23381,7 +23387,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18158.7,
+    "days_left": 18157.4,
     "rules_version": "0.2.0"
    }
   },
@@ -23433,7 +23439,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -23481,7 +23487,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 18241 días: vigilar"
+      "detail": "cierra en 18239 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -23511,7 +23517,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18240.7,
+    "days_left": 18239.5,
     "rules_version": "0.2.0"
    }
   },
@@ -23563,7 +23569,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -23611,7 +23617,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 18241 días: vigilar"
+      "detail": "cierra en 18239 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -23641,7 +23647,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18240.7,
+    "days_left": 18239.5,
     "rules_version": "0.2.0"
    }
   },
@@ -23693,7 +23699,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -23741,7 +23747,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 237 días: vigilar"
+      "detail": "cierra en 235 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -23771,7 +23777,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 236.7,
+    "days_left": 235.4,
     "rules_version": "0.2.0"
    }
   },
@@ -23823,7 +23829,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -23871,7 +23877,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 18262 días: vigilar"
+      "detail": "cierra en 18260 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -23901,7 +23907,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18261.7,
+    "days_left": 18260.5,
     "rules_version": "0.2.0"
    }
   },
@@ -23953,7 +23959,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -24001,7 +24007,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 149 días: vigilar"
+      "detail": "cierra en 147 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -24031,7 +24037,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 148.7,
+    "days_left": 147.4,
     "rules_version": "0.2.0"
    }
   },
@@ -24083,7 +24089,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -24131,7 +24137,7 @@
       "check": "tiempo_cierre",
       "points": 6.0,
       "max": 10.0,
-      "detail": "cierra en 12 días"
+      "detail": "cierra en 10 días"
      },
      {
       "check": "historial_latam",
@@ -24161,7 +24167,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 11.7,
+    "days_left": 10.5,
     "rules_version": "0.2.0"
    }
   },
@@ -24213,7 +24219,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -24226,266 +24232,6 @@
    "funder_history": null,
    "evaluation": {
     "id": "hhs-nih11-ee-uu-fda2411766",
-    "score": 30,
-    "verdict": "DESCARTAR",
-    "flags": [
-     "REQUIERE_SOCIO_EXTRANJERO"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo US (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 7.5,
-      "max": 15.0,
-      "detail": "tipo de institución no indicado"
-     },
-     {
-      "check": "afinidad",
-      "points": 0.0,
-      "max": 25.0,
-      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 7.0,
-      "max": 10.0,
-      "detail": "cierra en 282 días: vigilar"
-     },
-     {
-      "check": "historial_latam",
-      "points": 5.0,
-      "max": 10.0,
-      "detail": "sin datos de historial"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.0,
-    "topic_sims": {
-     "nlp": 0.0,
-     "computacion_afectiva": 0.0,
-     "lenguaje_entre_culturas": 0.0,
-     "ia_educacion": 0.0,
-     "ia_industria": 0.0,
-     "ia_general": 0.0
-    },
-    "days_left": 281.7,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
-   "id": "hhs-nih11-ee-uu-db28736f8b",
-   "funder": "HHS-NIH11 (EE. UU.)",
-   "program": "RFA-DC-26-001",
-   "title": "Early-Stage Dissemination and Implementation Research in Communication Disorders (R21 Clinical Trial Optional)",
-   "cycle": "2027",
-   "type": "grant",
-   "status": "abierta",
-   "description": "Early-Stage Dissemination and Implementation Research in Communication Disorders (R21 Clinical Trial Optional) · None · ALN ",
-   "topics": [],
-   "amount": null,
-   "deadline": {
-    "local": "2027-06-17T23:59",
-    "tz": "America/New_York",
-    "utc": "2027-06-18T03:59:00Z",
-    "colombia": "2027-06-17 22:59 (COT, UTC-5)",
-    "gmt": "2027-06-18 03:59 GMT",
-    "time_assumed": true,
-    "rolling": false
-   },
-   "eligibility": {
-    "countries": [
-     "US"
-    ],
-    "excluded_countries": [],
-    "institution_types": [],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://www.grants.gov/search-results-detail/359274",
-   "source": {
-    "connector": "grants_gov",
-    "cfg_id": "grants_gov",
-    "group": "apis",
-    "source_id": "359274",
-    "fetched_url": "https://api.grants.gov/v1/api/search2"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "funder_hq": {
-    "city": "Washington",
-    "country": "US",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "funder_history": null,
-   "evaluation": {
-    "id": "hhs-nih11-ee-uu-db28736f8b",
-    "score": 30,
-    "verdict": "DESCARTAR",
-    "flags": [
-     "REQUIERE_SOCIO_EXTRANJERO"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo US (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 7.5,
-      "max": 15.0,
-      "detail": "tipo de institución no indicado"
-     },
-     {
-      "check": "afinidad",
-      "points": 0.0,
-      "max": 25.0,
-      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 7.0,
-      "max": 10.0,
-      "detail": "cierra en 197 días: vigilar"
-     },
-     {
-      "check": "historial_latam",
-      "points": 5.0,
-      "max": 10.0,
-      "detail": "sin datos de historial"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.0,
-    "topic_sims": {
-     "nlp": 0.0,
-     "computacion_afectiva": 0.0,
-     "lenguaje_entre_culturas": 0.0,
-     "ia_educacion": 0.0,
-     "ia_industria": 0.0,
-     "ia_general": 0.0
-    },
-    "days_left": 196.7,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
-   "id": "doi-bor-ee-uu-1277240425",
-   "funder": "DOI-BOR (EE. UU.)",
-   "program": "R26AS00017",
-   "title": "WaterSMART Enhancing Water Resources Projects",
-   "cycle": "2027",
-   "type": "grant",
-   "status": "abierta",
-   "description": "WaterSMART Enhancing Water Resources Projects · None · ALN ",
-   "topics": [],
-   "amount": null,
-   "deadline": {
-    "local": "2027-09-08T23:59",
-    "tz": "America/New_York",
-    "utc": "2027-09-09T03:59:00Z",
-    "colombia": "2027-09-08 22:59 (COT, UTC-5)",
-    "gmt": "2027-09-09 03:59 GMT",
-    "time_assumed": true,
-    "rolling": false
-   },
-   "eligibility": {
-    "countries": [
-     "US"
-    ],
-    "excluded_countries": [],
-    "institution_types": [],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://www.grants.gov/search-results-detail/362394",
-   "source": {
-    "connector": "grants_gov",
-    "cfg_id": "grants_gov",
-    "group": "apis",
-    "source_id": "362394",
-    "fetched_url": "https://api.grants.gov/v1/api/search2"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "funder_hq": {
-    "city": "Washington",
-    "country": "US",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "funder_history": null,
-   "evaluation": {
-    "id": "doi-bor-ee-uu-1277240425",
     "score": 30,
     "verdict": "DESCARTAR",
     "flags": [
@@ -24551,7 +24297,267 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 279.7,
+    "days_left": 280.4,
+    "rules_version": "0.2.0"
+   }
+  },
+  {
+   "id": "hhs-nih11-ee-uu-db28736f8b",
+   "funder": "HHS-NIH11 (EE. UU.)",
+   "program": "RFA-DC-26-001",
+   "title": "Early-Stage Dissemination and Implementation Research in Communication Disorders (R21 Clinical Trial Optional)",
+   "cycle": "2027",
+   "type": "grant",
+   "status": "abierta",
+   "description": "Early-Stage Dissemination and Implementation Research in Communication Disorders (R21 Clinical Trial Optional) · None · ALN ",
+   "topics": [],
+   "amount": null,
+   "deadline": {
+    "local": "2027-06-17T23:59",
+    "tz": "America/New_York",
+    "utc": "2027-06-18T03:59:00Z",
+    "colombia": "2027-06-17 22:59 (COT, UTC-5)",
+    "gmt": "2027-06-18 03:59 GMT",
+    "time_assumed": true,
+    "rolling": false
+   },
+   "eligibility": {
+    "countries": [
+     "US"
+    ],
+    "excluded_countries": [],
+    "institution_types": [],
+    "stage": [],
+    "confidence": "inferida",
+    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
+   },
+   "requirements": {
+    "partner": "extranjero",
+    "cofunding": null,
+    "cofunding_pct": null,
+    "languages": [
+     "en"
+    ]
+   },
+   "url": "https://www.grants.gov/search-results-detail/359274",
+   "source": {
+    "connector": "grants_gov",
+    "cfg_id": "grants_gov",
+    "group": "apis",
+    "source_id": "359274",
+    "fetched_url": "https://api.grants.gov/v1/api/search2"
+   },
+   "verification": {
+    "status": "verificada",
+    "verified_at": "2026-12-04T17:52:57Z",
+    "method": "api",
+    "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "funder_history": null,
+   "evaluation": {
+    "id": "hhs-nih11-ee-uu-db28736f8b",
+    "score": 30,
+    "verdict": "DESCARTAR",
+    "flags": [
+     "REQUIERE_SOCIO_EXTRANJERO"
+    ],
+    "warnings": [],
+    "checks": [
+     {
+      "check": "elegibilidad_geo",
+      "points": 0.0,
+      "max": 20.0,
+      "detail": "probablemente solo US (inferido)"
+     },
+     {
+      "check": "elegibilidad_inst",
+      "points": 7.5,
+      "max": 15.0,
+      "detail": "tipo de institución no indicado"
+     },
+     {
+      "check": "afinidad",
+      "points": 0.0,
+      "max": 25.0,
+      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
+     },
+     {
+      "check": "monto_esfuerzo",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "monto no publicado"
+     },
+     {
+      "check": "tiempo_cierre",
+      "points": 7.0,
+      "max": 10.0,
+      "detail": "cierra en 195 días: vigilar"
+     },
+     {
+      "check": "historial_latam",
+      "points": 5.0,
+      "max": 10.0,
+      "detail": "sin datos de historial"
+     },
+     {
+      "check": "idioma",
+      "points": 5.0,
+      "max": 5.0,
+      "detail": "idiomas: en"
+     },
+     {
+      "check": "socio",
+      "points": 2.0,
+      "max": 5.0,
+      "detail": "socio: extranjero"
+     }
+    ],
+    "affinity": 0.0,
+    "topic_sims": {
+     "nlp": 0.0,
+     "computacion_afectiva": 0.0,
+     "lenguaje_entre_culturas": 0.0,
+     "ia_educacion": 0.0,
+     "ia_industria": 0.0,
+     "ia_general": 0.0
+    },
+    "days_left": 195.4,
+    "rules_version": "0.2.0"
+   }
+  },
+  {
+   "id": "doi-bor-ee-uu-1277240425",
+   "funder": "DOI-BOR (EE. UU.)",
+   "program": "R26AS00017",
+   "title": "WaterSMART Enhancing Water Resources Projects",
+   "cycle": "2027",
+   "type": "grant",
+   "status": "abierta",
+   "description": "WaterSMART Enhancing Water Resources Projects · None · ALN ",
+   "topics": [],
+   "amount": null,
+   "deadline": {
+    "local": "2027-09-08T23:59",
+    "tz": "America/New_York",
+    "utc": "2027-09-09T03:59:00Z",
+    "colombia": "2027-09-08 22:59 (COT, UTC-5)",
+    "gmt": "2027-09-09 03:59 GMT",
+    "time_assumed": true,
+    "rolling": false
+   },
+   "eligibility": {
+    "countries": [
+     "US"
+    ],
+    "excluded_countries": [],
+    "institution_types": [],
+    "stage": [],
+    "confidence": "inferida",
+    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
+   },
+   "requirements": {
+    "partner": "extranjero",
+    "cofunding": null,
+    "cofunding_pct": null,
+    "languages": [
+     "en"
+    ]
+   },
+   "url": "https://www.grants.gov/search-results-detail/362394",
+   "source": {
+    "connector": "grants_gov",
+    "cfg_id": "grants_gov",
+    "group": "apis",
+    "source_id": "362394",
+    "fetched_url": "https://api.grants.gov/v1/api/search2"
+   },
+   "verification": {
+    "status": "verificada",
+    "verified_at": "2026-12-04T17:52:57Z",
+    "method": "api",
+    "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "funder_history": null,
+   "evaluation": {
+    "id": "doi-bor-ee-uu-1277240425",
+    "score": 30,
+    "verdict": "DESCARTAR",
+    "flags": [
+     "REQUIERE_SOCIO_EXTRANJERO"
+    ],
+    "warnings": [],
+    "checks": [
+     {
+      "check": "elegibilidad_geo",
+      "points": 0.0,
+      "max": 20.0,
+      "detail": "probablemente solo US (inferido)"
+     },
+     {
+      "check": "elegibilidad_inst",
+      "points": 7.5,
+      "max": 15.0,
+      "detail": "tipo de institución no indicado"
+     },
+     {
+      "check": "afinidad",
+      "points": 0.0,
+      "max": 25.0,
+      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
+     },
+     {
+      "check": "monto_esfuerzo",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "monto no publicado"
+     },
+     {
+      "check": "tiempo_cierre",
+      "points": 7.0,
+      "max": 10.0,
+      "detail": "cierra en 278 días: vigilar"
+     },
+     {
+      "check": "historial_latam",
+      "points": 5.0,
+      "max": 10.0,
+      "detail": "sin datos de historial"
+     },
+     {
+      "check": "idioma",
+      "points": 5.0,
+      "max": 5.0,
+      "detail": "idiomas: en"
+     },
+     {
+      "check": "socio",
+      "points": 2.0,
+      "max": 5.0,
+      "detail": "socio: extranjero"
+     }
+    ],
+    "affinity": 0.0,
+    "topic_sims": {
+     "nlp": 0.0,
+     "computacion_afectiva": 0.0,
+     "lenguaje_entre_culturas": 0.0,
+     "ia_educacion": 0.0,
+     "ia_industria": 0.0,
+     "ia_general": 0.0
+    },
+    "days_left": 278.4,
     "rules_version": "0.2.0"
    }
   },
@@ -24603,7 +24609,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -24651,7 +24657,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 156 días: vigilar"
+      "detail": "cierra en 154 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -24681,7 +24687,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 155.7,
+    "days_left": 154.4,
     "rules_version": "0.2.0"
    }
   },
@@ -24733,7 +24739,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -24781,7 +24787,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 156 días: vigilar"
+      "detail": "cierra en 154 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -24811,7 +24817,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 155.7,
+    "days_left": 154.4,
     "rules_version": "0.2.0"
    }
   },
@@ -24863,7 +24869,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -24911,7 +24917,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 26328 días: vigilar"
+      "detail": "cierra en 26326 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -24941,7 +24947,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 26327.7,
+    "days_left": 26326.5,
     "rules_version": "0.2.0"
    }
   },
@@ -24993,7 +24999,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -25041,7 +25047,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 317 días: vigilar"
+      "detail": "cierra en 315 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -25071,7 +25077,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 316.7,
+    "days_left": 315.4,
     "rules_version": "0.2.0"
    }
   },
@@ -25123,7 +25129,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -25171,7 +25177,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 156 días: vigilar"
+      "detail": "cierra en 154 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -25201,7 +25207,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 155.7,
+    "days_left": 154.4,
     "rules_version": "0.2.0"
    }
   },
@@ -25253,7 +25259,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -25301,7 +25307,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 156 días: vigilar"
+      "detail": "cierra en 154 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -25331,7 +25337,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 155.7,
+    "days_left": 154.4,
     "rules_version": "0.2.0"
    }
   },
@@ -25383,7 +25389,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -25431,7 +25437,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 302 días: vigilar"
+      "detail": "cierra en 300 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -25461,7 +25467,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 301.7,
+    "days_left": 300.4,
     "rules_version": "0.2.0"
    }
   },
@@ -25513,7 +25519,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -25561,7 +25567,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 282 días: vigilar"
+      "detail": "cierra en 280 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -25591,7 +25597,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 281.7,
+    "days_left": 280.4,
     "rules_version": "0.2.0"
    }
   },
@@ -25643,7 +25649,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -25691,7 +25697,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 607 días: vigilar"
+      "detail": "cierra en 605 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -25721,7 +25727,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 606.7,
+    "days_left": 605.4,
     "rules_version": "0.2.0"
    }
   },
@@ -25773,7 +25779,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -25821,7 +25827,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 353 días: vigilar"
+      "detail": "cierra en 351 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -25851,7 +25857,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 352.7,
+    "days_left": 351.5,
     "rules_version": "0.2.0"
    }
   },
@@ -25903,7 +25909,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -25951,7 +25957,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 835 días: vigilar"
+      "detail": "cierra en 833 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -25981,7 +25987,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 834.7,
+    "days_left": 833.4,
     "rules_version": "0.2.0"
    }
   },
@@ -26033,7 +26039,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -26081,7 +26087,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 515 días: vigilar"
+      "detail": "cierra en 513 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -26111,7 +26117,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 514.7,
+    "days_left": 513.4,
     "rules_version": "0.2.0"
    }
   },
@@ -26163,7 +26169,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -26211,7 +26217,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 569 días: vigilar"
+      "detail": "cierra en 567 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -26241,7 +26247,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 568.7,
+    "days_left": 567.4,
     "rules_version": "0.2.0"
    }
   },
@@ -26293,7 +26299,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -26341,7 +26347,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 124 días: vigilar"
+      "detail": "cierra en 122 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -26371,7 +26377,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 123.7,
+    "days_left": 122.4,
     "rules_version": "0.2.0"
    }
   },
@@ -26423,7 +26429,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -26471,7 +26477,7 @@
       "check": "tiempo_cierre",
       "points": 6.0,
       "max": 10.0,
-      "detail": "cierra en 9 días"
+      "detail": "cierra en 7 días"
      },
      {
       "check": "historial_latam",
@@ -26501,7 +26507,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 8.7,
+    "days_left": 7.5,
     "rules_version": "0.2.0"
    }
   },
@@ -26553,7 +26559,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -26601,7 +26607,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 26328 días: vigilar"
+      "detail": "cierra en 26326 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -26631,7 +26637,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 26327.7,
+    "days_left": 26326.5,
     "rules_version": "0.2.0"
    }
   },
@@ -26683,7 +26689,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -26731,7 +26737,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 1003 días: vigilar"
+      "detail": "cierra en 1001 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -26761,7 +26767,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1002.7,
+    "days_left": 1001.4,
     "rules_version": "0.2.0"
    }
   },
@@ -26813,7 +26819,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -26861,7 +26867,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 2859 días: vigilar"
+      "detail": "cierra en 2857 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -26891,7 +26897,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 2858.7,
+    "days_left": 2857.4,
     "rules_version": "0.2.0"
    }
   },
@@ -26943,7 +26949,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -26991,7 +26997,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 26328 días: vigilar"
+      "detail": "cierra en 26326 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -27021,137 +27027,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 26327.7,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
-   "id": "dod-afosr-ee-uu-3ad112c297",
-   "funder": "DOD-AFOSR (EE. UU.)",
-   "program": "FA955027S0001",
-   "title": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
-   "cycle": "2027",
-   "type": "grant",
-   "status": "abierta",
-   "description": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity · None · ALN ",
-   "topics": [],
-   "amount": null,
-   "deadline": {
-    "local": "2027-04-02T23:59",
-    "tz": "America/New_York",
-    "utc": "2027-04-03T03:59:00Z",
-    "colombia": "2027-04-02 22:59 (COT, UTC-5)",
-    "gmt": "2027-04-03 03:59 GMT",
-    "time_assumed": true,
-    "rolling": false
-   },
-   "eligibility": {
-    "countries": [
-     "US"
-    ],
-    "excluded_countries": [],
-    "institution_types": [],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://www.grants.gov/search-results-detail/364172",
-   "source": {
-    "connector": "grants_gov",
-    "cfg_id": "grants_gov",
-    "group": "apis",
-    "source_id": "364172",
-    "fetched_url": "https://api.grants.gov/v1/api/search2"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "funder_hq": {
-    "city": "Washington",
-    "country": "US",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "funder_history": null,
-   "evaluation": {
-    "id": "dod-afosr-ee-uu-3ad112c297",
-    "score": 30,
-    "verdict": "DESCARTAR",
-    "flags": [
-     "REQUIERE_SOCIO_EXTRANJERO"
-    ],
-    "warnings": [],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo US (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 7.5,
-      "max": 15.0,
-      "detail": "tipo de institución no indicado"
-     },
-     {
-      "check": "afinidad",
-      "points": 0.0,
-      "max": 25.0,
-      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 7.0,
-      "max": 10.0,
-      "detail": "cierra en 121 días: vigilar"
-     },
-     {
-      "check": "historial_latam",
-      "points": 5.0,
-      "max": 10.0,
-      "detail": "sin datos de historial"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.0,
-    "topic_sims": {
-     "nlp": 0.0,
-     "computacion_afectiva": 0.0,
-     "lenguaje_entre_culturas": 0.0,
-     "ia_educacion": 0.0,
-     "ia_industria": 0.0,
-     "ia_general": 0.0
-    },
-    "days_left": 120.7,
+    "days_left": 26326.5,
     "rules_version": "0.2.0"
    }
   },
@@ -27203,7 +27079,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -27251,7 +27127,7 @@
       "check": "tiempo_cierre",
       "points": 6.0,
       "max": 10.0,
-      "detail": "cierra en 9 días"
+      "detail": "cierra en 7 días"
      },
      {
       "check": "historial_latam",
@@ -27281,7 +27157,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 8.7,
+    "days_left": 7.5,
     "rules_version": "0.2.0"
    }
   },
@@ -27333,7 +27209,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -27381,7 +27257,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 433 días: vigilar"
+      "detail": "cierra en 431 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -27411,7 +27287,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 432.7,
+    "days_left": 431.5,
     "rules_version": "0.2.0"
    }
   },
@@ -27463,7 +27339,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -27511,7 +27387,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 128 días: vigilar"
+      "detail": "cierra en 126 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -27541,7 +27417,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 127.7,
+    "days_left": 126.4,
     "rules_version": "0.2.0"
    }
   },
@@ -27593,7 +27469,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -27641,7 +27517,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 128 días: vigilar"
+      "detail": "cierra en 126 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -27671,7 +27547,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 127.7,
+    "days_left": 126.4,
     "rules_version": "0.2.0"
    }
   },
@@ -27723,7 +27599,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -27771,7 +27647,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 128 días: vigilar"
+      "detail": "cierra en 126 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -27801,7 +27677,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 127.7,
+    "days_left": 126.4,
     "rules_version": "0.2.0"
    }
   },
@@ -27853,7 +27729,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -27901,7 +27777,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 26328 días: vigilar"
+      "detail": "cierra en 26326 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -27931,7 +27807,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 26327.7,
+    "days_left": 26326.5,
     "rules_version": "0.2.0"
    }
   },
@@ -27983,7 +27859,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -28031,7 +27907,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 1069 días: vigilar"
+      "detail": "cierra en 1067 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -28061,7 +27937,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1068.7,
+    "days_left": 1067.5,
     "rules_version": "0.2.0"
    }
   },
@@ -28113,7 +27989,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -28161,7 +28037,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 18206 días: vigilar"
+      "detail": "cierra en 18204 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -28191,7 +28067,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18205.7,
+    "days_left": 18204.4,
     "rules_version": "0.2.0"
    }
   },
@@ -28243,7 +28119,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -28291,7 +28167,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 18207 días: vigilar"
+      "detail": "cierra en 18205 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -28321,7 +28197,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18206.7,
+    "days_left": 18205.4,
     "rules_version": "0.2.0"
    }
   },
@@ -28373,7 +28249,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -28421,7 +28297,7 @@
       "check": "tiempo_cierre",
       "points": 6.0,
       "max": 10.0,
-      "detail": "cierra en 15 días"
+      "detail": "cierra en 13 días"
      },
      {
       "check": "historial_latam",
@@ -28451,7 +28327,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 14.7,
+    "days_left": 13.5,
     "rules_version": "0.2.0"
    }
   },
@@ -28503,7 +28379,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -28551,7 +28427,7 @@
       "check": "tiempo_cierre",
       "points": 6.0,
       "max": 10.0,
-      "detail": "cierra en 14 días"
+      "detail": "cierra en 12 días"
      },
      {
       "check": "historial_latam",
@@ -28581,7 +28457,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 13.7,
+    "days_left": 12.5,
     "rules_version": "0.2.0"
    }
   },
@@ -28633,7 +28509,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -28681,7 +28557,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 18206 días: vigilar"
+      "detail": "cierra en 18204 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -28711,7 +28587,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 18205.7,
+    "days_left": 18204.4,
     "rules_version": "0.2.0"
    }
   },
@@ -28763,7 +28639,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -28811,7 +28687,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 1412 días: vigilar"
+      "detail": "cierra en 1410 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -28841,7 +28717,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 1411.7,
+    "days_left": 1410.4,
     "rules_version": "0.2.0"
    }
   },
@@ -28893,7 +28769,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -28941,7 +28817,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 302 días: vigilar"
+      "detail": "cierra en 300 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -28971,7 +28847,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 301.7,
+    "days_left": 300.4,
     "rules_version": "0.2.0"
    }
   },
@@ -29023,7 +28899,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -29071,7 +28947,7 @@
       "check": "tiempo_cierre",
       "points": 7.0,
       "max": 10.0,
-      "detail": "cierra en 523 días: vigilar"
+      "detail": "cierra en 521 días: vigilar"
      },
      {
       "check": "historial_latam",
@@ -29101,7 +28977,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 522.7,
+    "days_left": 521.4,
     "rules_version": "0.2.0"
    }
   },
@@ -29156,7 +29032,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:26Z",
+    "verified_at": "2026-12-04T17:53:04Z",
     "method": "api",
     "http_status": 200
    },
@@ -29238,7 +29114,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1029.8,
+    "days_left": -1031.1,
     "rules_version": "0.2.0"
    }
   },
@@ -29293,7 +29169,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -29375,7 +29251,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1155.8,
+    "days_left": -1157.1,
     "rules_version": "0.2.0"
    }
   },
@@ -29430,7 +29306,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -29512,7 +29388,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1247.8,
+    "days_left": -1249.1,
     "rules_version": "0.2.0"
    }
   },
@@ -29567,7 +29443,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -29649,7 +29525,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1162.8,
+    "days_left": -1164.1,
     "rules_version": "0.2.0"
    }
   },
@@ -29704,7 +29580,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:17Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -29786,7 +29662,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1016.8,
+    "days_left": -1018.1,
     "rules_version": "0.2.0"
    }
   },
@@ -29841,7 +29717,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -29923,7 +29799,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1014.8,
+    "days_left": -1016.1,
     "rules_version": "0.2.0"
    }
   },
@@ -29978,7 +29854,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -30060,7 +29936,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1183.8,
+    "days_left": -1185.1,
     "rules_version": "0.2.0"
    }
   },
@@ -30115,7 +29991,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -30197,7 +30073,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1014.8,
+    "days_left": -1016.1,
     "rules_version": "0.2.0"
    }
   },
@@ -30252,7 +30128,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -30334,7 +30210,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1014.8,
+    "days_left": -1016.1,
     "rules_version": "0.2.0"
    }
   },
@@ -30389,7 +30265,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -30471,7 +30347,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -806.8,
+    "days_left": -808.1,
     "rules_version": "0.2.0"
    }
   },
@@ -30526,7 +30402,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -30608,7 +30484,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1029.8,
+    "days_left": -1031.1,
     "rules_version": "0.2.0"
    }
   },
@@ -30663,7 +30539,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -30745,7 +30621,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1280.8,
+    "days_left": -1282.1,
     "rules_version": "0.2.0"
    }
   },
@@ -30800,7 +30676,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -30882,7 +30758,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1035.8,
+    "days_left": -1037.1,
     "rules_version": "0.2.0"
    }
   },
@@ -30937,7 +30813,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -31019,7 +30895,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1182.8,
+    "days_left": -1184.1,
     "rules_version": "0.2.0"
    }
   },
@@ -31074,7 +30950,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -31156,7 +31032,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1002.8,
+    "days_left": -1004.1,
     "rules_version": "0.2.0"
    }
   },
@@ -31211,7 +31087,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:20Z",
+    "verified_at": "2026-12-04T17:52:58Z",
     "method": "api",
     "http_status": 200
    },
@@ -31293,7 +31169,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -806.8,
+    "days_left": -808.1,
     "rules_version": "0.2.0"
    }
   },
@@ -31348,7 +31224,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -31430,7 +31306,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1169.8,
+    "days_left": -1171.1,
     "rules_version": "0.2.0"
    }
   },
@@ -31485,7 +31361,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -31567,7 +31443,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1273.8,
+    "days_left": -1275.1,
     "rules_version": "0.2.0"
    }
   },
@@ -31622,7 +31498,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -31704,7 +31580,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1029.8,
+    "days_left": -1031.1,
     "rules_version": "0.2.0"
    }
   },
@@ -31759,7 +31635,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -31841,7 +31717,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1170.8,
+    "days_left": -1172.1,
     "rules_version": "0.2.0"
    }
   },
@@ -31896,7 +31772,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:23Z",
+    "verified_at": "2026-12-04T17:53:01Z",
     "method": "api",
     "http_status": 200
    },
@@ -31978,7 +31854,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -806.8,
+    "days_left": -808.1,
     "rules_version": "0.2.0"
    }
   },
@@ -32033,7 +31909,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:26Z",
+    "verified_at": "2026-12-04T17:53:04Z",
     "method": "api",
     "http_status": 200
    },
@@ -32115,7 +31991,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1161.8,
+    "days_left": -1163.1,
     "rules_version": "0.2.0"
    }
   },
@@ -32170,7 +32046,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -32252,7 +32128,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -1170.8,
+    "days_left": -1172.1,
     "rules_version": "0.2.0"
    }
   },
@@ -32307,7 +32183,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:29Z",
+    "verified_at": "2026-12-04T17:53:07Z",
     "method": "api",
     "http_status": 200
    },
@@ -32389,7 +32265,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": -806.8,
+    "days_left": -808.1,
     "rules_version": "0.2.0"
    }
   },
@@ -32433,7 +32309,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -32559,7 +32435,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -32685,7 +32561,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -32811,7 +32687,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -32937,7 +32813,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -33063,7 +32939,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -33189,7 +33065,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -33315,7 +33191,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -33441,7 +33317,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -33567,7 +33443,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -33693,7 +33569,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -33819,7 +33695,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:16Z",
+    "verified_at": "2026-12-04T17:52:55Z",
     "method": "api",
     "http_status": 200
    },
@@ -33945,7 +33821,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -34071,7 +33947,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -34197,7 +34073,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -34323,7 +34199,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -34449,7 +34325,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -34575,7 +34451,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -34701,7 +34577,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -34827,7 +34703,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -34953,9 +34829,12 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
+   },
+   "llm": {
+    "error": "HTTP Error 401: Unauthorized"
    },
    "funder_hq": {
     "city": "Washington",
@@ -35076,7 +34955,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -35199,7 +35078,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -35322,7 +35201,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -35445,7 +35324,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -35568,7 +35447,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -35691,7 +35570,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -35814,7 +35693,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -35937,7 +35816,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -36060,7 +35939,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -36183,7 +36062,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:22Z",
+    "verified_at": "2026-12-04T17:53:00Z",
     "method": "api",
     "http_status": 200
    },
@@ -36306,7 +36185,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -36429,7 +36308,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -36552,7 +36431,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -36675,7 +36554,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -36798,7 +36677,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -36921,7 +36800,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -37044,7 +36923,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -37167,7 +37046,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -37290,7 +37169,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -37413,7 +37292,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -37536,7 +37415,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -37659,7 +37538,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
+    "verified_at": "2026-12-04T17:53:03Z",
     "method": "api",
     "http_status": 200
    },
@@ -37782,7 +37661,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -37905,7 +37784,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -38028,7 +37907,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -38151,7 +38030,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -38274,7 +38153,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:28Z",
+    "verified_at": "2026-12-04T17:53:06Z",
     "method": "api",
     "http_status": 200
    },
@@ -38405,7 +38284,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -38456,7 +38335,7 @@
       "check": "tiempo_cierre",
       "points": 2.0,
       "max": 10.0,
-      "detail": "cierra en 5 días: muy justo"
+      "detail": "cierra en 3 días: muy justo"
      },
      {
       "check": "historial_latam",
@@ -38486,7 +38365,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 4.7,
+    "days_left": 3.5,
     "rules_version": "0.2.0"
    }
   },
@@ -38538,7 +38417,7 @@
    },
    "verification": {
     "status": "verificada",
-    "verified_at": "2026-12-03T11:19:19Z",
+    "verified_at": "2026-12-04T17:52:57Z",
     "method": "api",
     "http_status": 200
    },
@@ -38551,6 +38430,139 @@
    "funder_history": null,
    "evaluation": {
     "id": "doi-usgs1-ee-uu-f58d99371e",
+    "score": 26,
+    "verdict": "DESCARTAR",
+    "flags": [
+     "REQUIERE_SOCIO_EXTRANJERO",
+     "CIERRA_EN_MENOS_DE_7_DIAS"
+    ],
+    "warnings": [
+     "CIERRA_EN_MENOS_DE_7_DIAS"
+    ],
+    "checks": [
+     {
+      "check": "elegibilidad_geo",
+      "points": 0.0,
+      "max": 20.0,
+      "detail": "probablemente solo US (inferido)"
+     },
+     {
+      "check": "elegibilidad_inst",
+      "points": 7.5,
+      "max": 15.0,
+      "detail": "tipo de institución no indicado"
+     },
+     {
+      "check": "afinidad",
+      "points": 0.0,
+      "max": 25.0,
+      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
+     },
+     {
+      "check": "monto_esfuerzo",
+      "points": 4.0,
+      "max": 10.0,
+      "detail": "monto no publicado"
+     },
+     {
+      "check": "tiempo_cierre",
+      "points": 2.0,
+      "max": 10.0,
+      "detail": "cierra en 3 días: muy justo"
+     },
+     {
+      "check": "historial_latam",
+      "points": 5.0,
+      "max": 10.0,
+      "detail": "sin datos de historial"
+     },
+     {
+      "check": "idioma",
+      "points": 5.0,
+      "max": 5.0,
+      "detail": "idiomas: en"
+     },
+     {
+      "check": "socio",
+      "points": 2.0,
+      "max": 5.0,
+      "detail": "socio: extranjero"
+     }
+    ],
+    "affinity": 0.0,
+    "topic_sims": {
+     "nlp": 0.0,
+     "computacion_afectiva": 0.0,
+     "lenguaje_entre_culturas": 0.0,
+     "ia_educacion": 0.0,
+     "ia_industria": 0.0,
+     "ia_general": 0.0
+    },
+    "days_left": 3.5,
+    "rules_version": "0.2.0"
+   }
+  },
+  {
+   "id": "neh-ee-uu-a77bb264a3",
+   "funder": "NEH (EE. UU.)",
+   "program": "20261209-EDK-EDU",
+   "title": "Landmarks of History and Culture and Summer Institutes",
+   "cycle": "2026",
+   "type": "grant",
+   "status": "abierta",
+   "description": "Landmarks of History and Culture and Summer Institutes · None · ALN ",
+   "topics": [],
+   "amount": null,
+   "deadline": {
+    "local": "2026-12-09T23:59",
+    "tz": "America/New_York",
+    "utc": "2026-12-10T04:59:00Z",
+    "colombia": "2026-12-09 23:59 (COT, UTC-5)",
+    "gmt": "2026-12-10 04:59 GMT",
+    "time_assumed": true,
+    "rolling": false
+   },
+   "eligibility": {
+    "countries": [
+     "US"
+    ],
+    "excluded_countries": [],
+    "institution_types": [],
+    "stage": [],
+    "confidence": "inferida",
+    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
+   },
+   "requirements": {
+    "partner": "extranjero",
+    "cofunding": null,
+    "cofunding_pct": null,
+    "languages": [
+     "en"
+    ]
+   },
+   "url": "https://www.grants.gov/search-results-detail/363880",
+   "source": {
+    "connector": "grants_gov",
+    "cfg_id": "grants_gov",
+    "group": "apis",
+    "source_id": "363880",
+    "fetched_url": "https://api.grants.gov/v1/api/search2"
+   },
+   "verification": {
+    "status": "verificada",
+    "verified_at": "2026-12-04T17:53:03Z",
+    "method": "api",
+    "http_status": 200
+   },
+   "funder_hq": {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "funder_history": null,
+   "evaluation": {
+    "id": "neh-ee-uu-a77bb264a3",
     "score": 26,
     "verdict": "DESCARTAR",
     "flags": [
@@ -38619,140 +38631,7 @@
      "ia_industria": 0.0,
      "ia_general": 0.0
     },
-    "days_left": 4.7,
-    "rules_version": "0.2.0"
-   }
-  },
-  {
-   "id": "neh-ee-uu-a77bb264a3",
-   "funder": "NEH (EE. UU.)",
-   "program": "20261209-EDK-EDU",
-   "title": "Landmarks of History and Culture and Summer Institutes",
-   "cycle": "2026",
-   "type": "grant",
-   "status": "abierta",
-   "description": "Landmarks of History and Culture and Summer Institutes · None · ALN ",
-   "topics": [],
-   "amount": null,
-   "deadline": {
-    "local": "2026-12-09T23:59",
-    "tz": "America/New_York",
-    "utc": "2026-12-10T04:59:00Z",
-    "colombia": "2026-12-09 23:59 (COT, UTC-5)",
-    "gmt": "2026-12-10 04:59 GMT",
-    "time_assumed": true,
-    "rolling": false
-   },
-   "eligibility": {
-    "countries": [
-     "US"
-    ],
-    "excluded_countries": [],
-    "institution_types": [],
-    "stage": [],
-    "confidence": "inferida",
-    "notes": "Grants.gov: la mayoría exige entidad de EE. UU.; revisar 'Eligible Applicants' en la ficha."
-   },
-   "requirements": {
-    "partner": "extranjero",
-    "cofunding": null,
-    "cofunding_pct": null,
-    "languages": [
-     "en"
-    ]
-   },
-   "url": "https://www.grants.gov/search-results-detail/363880",
-   "source": {
-    "connector": "grants_gov",
-    "cfg_id": "grants_gov",
-    "group": "apis",
-    "source_id": "363880",
-    "fetched_url": "https://api.grants.gov/v1/api/search2"
-   },
-   "verification": {
-    "status": "verificada",
-    "verified_at": "2026-12-03T11:19:25Z",
-    "method": "api",
-    "http_status": 200
-   },
-   "funder_hq": {
-    "city": "Washington",
-    "country": "US",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "funder_history": null,
-   "evaluation": {
-    "id": "neh-ee-uu-a77bb264a3",
-    "score": 26,
-    "verdict": "DESCARTAR",
-    "flags": [
-     "REQUIERE_SOCIO_EXTRANJERO",
-     "CIERRA_EN_MENOS_DE_7_DIAS"
-    ],
-    "warnings": [
-     "CIERRA_EN_MENOS_DE_7_DIAS"
-    ],
-    "checks": [
-     {
-      "check": "elegibilidad_geo",
-      "points": 0.0,
-      "max": 20.0,
-      "detail": "probablemente solo US (inferido)"
-     },
-     {
-      "check": "elegibilidad_inst",
-      "points": 7.5,
-      "max": 15.0,
-      "detail": "tipo de institución no indicado"
-     },
-     {
-      "check": "afinidad",
-      "points": 0.0,
-      "max": 25.0,
-      "detail": "afinidad 0.00 · nlp 0.00, computacion_afectiva 0.00"
-     },
-     {
-      "check": "monto_esfuerzo",
-      "points": 4.0,
-      "max": 10.0,
-      "detail": "monto no publicado"
-     },
-     {
-      "check": "tiempo_cierre",
-      "points": 2.0,
-      "max": 10.0,
-      "detail": "cierra en 7 días: muy justo"
-     },
-     {
-      "check": "historial_latam",
-      "points": 5.0,
-      "max": 10.0,
-      "detail": "sin datos de historial"
-     },
-     {
-      "check": "idioma",
-      "points": 5.0,
-      "max": 5.0,
-      "detail": "idiomas: en"
-     },
-     {
-      "check": "socio",
-      "points": 2.0,
-      "max": 5.0,
-      "detail": "socio: extranjero"
-     }
-    ],
-    "affinity": 0.0,
-    "topic_sims": {
-     "nlp": 0.0,
-     "computacion_afectiva": 0.0,
-     "lenguaje_entre_culturas": 0.0,
-     "ia_educacion": 0.0,
-     "ia_industria": 0.0,
-     "ia_general": 0.0
-    },
-    "days_left": 6.7,
+    "days_left": 5.5,
     "rules_version": "0.2.0"
    }
   }

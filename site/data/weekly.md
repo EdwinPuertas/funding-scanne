@@ -1,6 +1,6 @@
-## Oportunidades de financiación IA · 2026-12-03
+## Oportunidades de financiación IA · 2026-12-04
 
-**294** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 51 · DESCARTAR 236 · duplicados quitados 95
+**293** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 51 · DESCARTAR 235 · duplicados quitados 95
 
 ### Para actuar
 
@@ -23,7 +23,7 @@
 
 | Fuente | Grupo | Estado | Ítems | Detalle |
 |---|---|---|---|---|
-| grants_gov | apis | ok | 177 |  |
+| grants_gov | apis | ok | 176 |  |
 | grants_gov_rss | apis | omitida | 0 | no respondió en 'Probar fuentes': robots.txt no lo permite |
 | eu_sedia | apis | ok | 196 |  |
 | nsf_awards | apis | ok | 1 |  |
