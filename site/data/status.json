@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T17:53:24Z",
- "seconds": 0.7,
+ "generated_at": "2026-12-05T17:54:28Z",
+ "seconds": 1.1,
  "rules_version": "0.2.0",
  "kpis": {
   "total": 293,
@@ -13,9 +13,9 @@
  },
  "fx": {
   "source": "open.er-api.com",
-  "date": "Fri, 04 Dec 2026 00:02:32 +0000",
-  "COP": 3469.772467,
-  "EUR": 0.924132
+  "date": "Sat, 05 Dec 2026 00:02:31 +0000",
+  "COP": 3466.397837,
+  "EUR": 0.923803
  },
  "llm": {
   "enabled": true,
@@ -35,7 +35,7 @@
    "status": "ok",
    "records": 176,
    "invalid": 0,
-   "seconds": 12.16,
+   "seconds": 12.11,
    "detail": ""
   },
   {
@@ -57,7 +57,7 @@
    "status": "ok",
    "records": 196,
    "invalid": 0,
-   "seconds": 12.95,
+   "seconds": 12.72,
    "detail": ""
   },
   {
@@ -68,7 +68,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 15.24,
+   "seconds": 15.2,
    "detail": ""
   },
   {
@@ -79,7 +79,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.46,
+   "seconds": 8.02,
    "detail": ""
   },
   {
@@ -90,7 +90,7 @@
    "status": "ok",
    "records": 3,
    "invalid": 0,
-   "seconds": 19.56,
+   "seconds": 19.81,
    "detail": ""
   },
   {
@@ -101,7 +101,7 @@
    "status": "ok",
    "records": 2,
    "invalid": 0,
-   "seconds": 16.48,
+   "seconds": 16.82,
    "detail": ""
   },
   {
@@ -112,7 +112,7 @@
    "status": "error",
    "records": 0,
    "invalid": 0,
-   "seconds": 0.18,
+   "seconds": 0.26,
    "detail": "RuntimeError: HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
   },
   {
@@ -123,7 +123,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.16,
+   "seconds": 0.15,
    "detail": ""
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.48,
+   "seconds": 0.46,
    "detail": ""
   },
   {
@@ -156,7 +156,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.31,
+   "seconds": 0.26,
    "detail": ""
   },
   {
@@ -167,7 +167,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 1.94,
+   "seconds": 1.98,
    "detail": ""
   },
   {
@@ -178,7 +178,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.52,
+   "seconds": 0.46,
    "detail": ""
   },
   {
@@ -189,7 +189,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.47,
+   "seconds": 0.4,
    "detail": ""
   },
   {
@@ -222,7 +222,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.36,
+   "seconds": 0.34,
    "detail": ""
   },
   {
@@ -233,7 +233,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.42,
+   "seconds": 0.19,
    "detail": ""
   },
   {
@@ -244,7 +244,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.47,
+   "seconds": 0.58,
    "detail": ""
   },
   {
@@ -255,7 +255,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 4.27,
+   "seconds": 4.06,
    "detail": ""
   },
   {
@@ -266,7 +266,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.59,
+   "seconds": 0.45,
    "detail": ""
   },
   {
@@ -299,7 +299,7 @@
    "status": "parcial",
    "records": 19,
    "invalid": 21,
-   "seconds": 0.2,
+   "seconds": 0.6,
    "detail": "19 ítems enriquecidos con claude-haiku-5-5, 21 fallaron"
   }
  ],
@@ -341,6 +341,11 @@
   },
   {
    "level": "info",
+   "source": "ed-ee-uu-0ee00a7b69",
+   "message": "Cierra pronto: ED (EE. UU.) – ED-GRANTS-101526-001 (2026-12-11 23:59 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
    "source": "usda-rbcs-ee-uu-43d27bdd97",
    "message": "Cierra pronto: USDA-RBCS (EE. UU.) – RD-RBS-26-03-MPPEP (2026-12-07 23:59 (COT, UTC-5))"
   },
@@ -348,6 +353,16 @@
    "level": "info",
    "source": "doi-usgs1-ee-uu-f58d99371e",
    "message": "Cierra pronto: DOI-USGS1 (EE. UU.) – G27AS00055 (2026-12-07 23:59 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
+   "source": "dod-afosr-ee-uu-583eee0c10",
+   "message": "Cierra pronto: DOD-AFOSR (EE. UU.) – FA955026S0003 (2026-12-11 23:59 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
+   "source": "dod-onr-ee-uu-477afdfeb0",
+   "message": "Cierra pronto: DOD-ONR (EE. UU.) – N0001426SF001 (2026-12-11 23:59 (COT, UTC-5))"
   },
   {
    "level": "info",
