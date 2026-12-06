@@ -1,4 +1,4 @@
-## Oportunidades de financiación IA · 2026-12-05
+## Oportunidades de financiación IA · 2026-12-06
 
 **293** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 51 · DESCARTAR 235 · duplicados quitados 95
 
@@ -30,7 +30,7 @@
 | cordis | apis | ok | 1 |  |
 | minciencias | colombia | ok | 3 |  |
 | sgr | colombia | ok | 2 |  |
-| innpulsa | colombia | error | 0 | RuntimeError: HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/ |
+| innpulsa | colombia | vacía | 0 | la fuente respondió sin oportunidades |
 | aws_research | corporativos | ok | 1 |  |
 | gcp_research | corporativos | ok | 1 |  |
 | msft_afmr | corporativos | omitida | 0 | no respondió en 'Probar fuentes': HTTP 400 en https://www.microsoft.com/en-us/research/collaboration/accelerating-foundation-models-research/ |

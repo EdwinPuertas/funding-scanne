@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T17:54:28Z",
- "seconds": 1.1,
+ "generated_at": "2026-12-06T17:48:22Z",
+ "seconds": 1.3,
  "rules_version": "0.2.0",
  "kpis": {
   "total": 293,
@@ -13,9 +13,9 @@
  },
  "fx": {
   "source": "open.er-api.com",
-  "date": "Sat, 05 Dec 2026 00:02:31 +0000",
-  "COP": 3466.397837,
-  "EUR": 0.923803
+  "date": "Sun, 06 Dec 2026 00:02:31 +0000",
+  "COP": 3466.8307,
+  "EUR": 0.923851
  },
  "llm": {
   "enabled": true,
@@ -35,7 +35,7 @@
    "status": "ok",
    "records": 176,
    "invalid": 0,
-   "seconds": 12.11,
+   "seconds": 12.27,
    "detail": ""
   },
   {
@@ -57,7 +57,7 @@
    "status": "ok",
    "records": 196,
    "invalid": 0,
-   "seconds": 12.72,
+   "seconds": 12.94,
    "detail": ""
   },
   {
@@ -68,7 +68,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 15.2,
+   "seconds": 15.53,
    "detail": ""
   },
   {
@@ -79,7 +79,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 8.02,
+   "seconds": 0.65,
    "detail": ""
   },
   {
@@ -90,7 +90,7 @@
    "status": "ok",
    "records": 3,
    "invalid": 0,
-   "seconds": 19.81,
+   "seconds": 20.08,
    "detail": ""
   },
   {
@@ -101,7 +101,7 @@
    "status": "ok",
    "records": 2,
    "invalid": 0,
-   "seconds": 16.82,
+   "seconds": 14.12,
    "detail": ""
   },
   {
@@ -109,11 +109,11 @@
    "group": "colombia",
    "connector": "innpulsa",
    "role": "items",
-   "status": "error",
+   "status": "vacía",
    "records": 0,
    "invalid": 0,
-   "seconds": 0.26,
-   "detail": "RuntimeError: HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
+   "seconds": 3.8,
+   "detail": "la fuente respondió sin oportunidades"
   },
   {
    "id": "aws_research",
@@ -123,7 +123,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.15,
+   "seconds": 0.25,
    "detail": ""
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.46,
+   "seconds": 0.57,
    "detail": ""
   },
   {
@@ -156,7 +156,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.26,
+   "seconds": 0.23,
    "detail": ""
   },
   {
@@ -167,7 +167,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 1.98,
+   "seconds": 2.04,
    "detail": ""
   },
   {
@@ -178,7 +178,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.46,
+   "seconds": 0.53,
    "detail": ""
   },
   {
@@ -189,7 +189,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.4,
+   "seconds": 0.75,
    "detail": ""
   },
   {
@@ -222,7 +222,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.34,
+   "seconds": 0.46,
    "detail": ""
   },
   {
@@ -233,7 +233,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.19,
+   "seconds": 0.34,
    "detail": ""
   },
   {
@@ -244,7 +244,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.58,
+   "seconds": 0.65,
    "detail": ""
   },
   {
@@ -255,7 +255,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 4.06,
+   "seconds": 4.81,
    "detail": ""
   },
   {
@@ -266,7 +266,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.45,
+   "seconds": 0.51,
    "detail": ""
   },
   {
@@ -310,9 +310,9 @@
    "message": "grants_gov_rss: omitida – no respondió en 'Probar fuentes': robots.txt no lo permite"
   },
   {
-   "level": "error",
+   "level": "warn",
    "source": "innpulsa",
-   "message": "innpulsa: error – RuntimeError: HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
+   "message": "innpulsa: vacía – la fuente respondió sin oportunidades"
   },
   {
    "level": "warn",
