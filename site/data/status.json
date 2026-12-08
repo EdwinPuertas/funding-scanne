@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T22:45:46Z",
- "seconds": 42.4,
+ "generated_at": "2026-12-08T21:18:49Z",
+ "seconds": 1.1,
  "rules_version": "0.2.0",
  "kpis": {
   "total": 293,
@@ -8,14 +8,14 @@
   "carried_over": 0,
   "APLICAR YA": 0,
   "PREPARAR": 7,
-  "VIGILAR": 52,
-  "DESCARTAR": 234
+  "VIGILAR": 51,
+  "DESCARTAR": 235
  },
  "fx": {
   "source": "open.er-api.com",
-  "date": "Mon, 07 Dec 2026 00:02:31 +0000",
-  "COP": 3528.28128,
-  "EUR": 0.924166
+  "date": "Tue, 08 Dec 2026 00:02:31 +0000",
+  "COP": 3498.011862,
+  "EUR": 0.920296
  },
  "llm": {
   "enabled": true,
@@ -43,11 +43,11 @@
    "group": "apis",
    "connector": "rss",
    "role": "items",
-   "status": "omitida",
+   "status": "error",
    "records": 0,
    "invalid": 0,
-   "seconds": 0.0,
-   "detail": "no respondió en 'Probar fuentes': robots.txt no lo permite"
+   "seconds": 0.27,
+   "detail": "ParseError: not well-formed (invalid token): line 4, column 97"
   },
   {
    "id": "eu_sedia",
@@ -57,7 +57,7 @@
    "status": "ok",
    "records": 196,
    "invalid": 0,
-   "seconds": 13.42,
+   "seconds": 13.32,
    "detail": ""
   },
   {
@@ -68,7 +68,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 15.98,
+   "seconds": 16.02,
    "detail": ""
   },
   {
@@ -79,7 +79,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.88,
+   "seconds": 0.83,
    "detail": ""
   },
   {
@@ -90,7 +90,7 @@
    "status": "ok",
    "records": 3,
    "invalid": 0,
-   "seconds": 20.14,
+   "seconds": 20.18,
    "detail": ""
   },
   {
@@ -109,11 +109,11 @@
    "group": "colombia",
    "connector": "innpulsa",
    "role": "items",
-   "status": "error",
+   "status": "omitida",
    "records": 0,
    "invalid": 0,
-   "seconds": 0.66,
-   "detail": "RuntimeError: HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
+   "seconds": 0.0,
+   "detail": "no respondió en 'Probar fuentes': HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
   },
   {
    "id": "aws_research",
@@ -123,7 +123,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.26,
+   "seconds": 0.25,
    "detail": ""
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.47,
+   "seconds": 0.52,
    "detail": ""
   },
   {
@@ -156,7 +156,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.37,
+   "seconds": 0.28,
    "detail": ""
   },
   {
@@ -167,7 +167,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 1.81,
+   "seconds": 1.62,
    "detail": ""
   },
   {
@@ -178,7 +178,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.48,
+   "seconds": 0.54,
    "detail": ""
   },
   {
@@ -189,7 +189,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.61,
+   "seconds": 0.46,
    "detail": ""
   },
   {
@@ -222,7 +222,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.57,
+   "seconds": 0.66,
    "detail": ""
   },
   {
@@ -233,7 +233,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.25,
+   "seconds": 0.51,
    "detail": ""
   },
   {
@@ -244,7 +244,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.5,
+   "seconds": 0.67,
    "detail": ""
   },
   {
@@ -255,7 +255,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 4.48,
+   "seconds": 4.66,
    "detail": ""
   },
   {
@@ -266,7 +266,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.78,
+   "seconds": 0.52,
    "detail": ""
   },
   {
@@ -299,20 +299,20 @@
    "status": "parcial",
    "records": 20,
    "invalid": 20,
-   "seconds": 41.7,
+   "seconds": 0.5,
    "detail": "20 ítems enriquecidos con claude-haiku-5-5, 20 fallaron"
   }
  ],
  "alerts": [
   {
-   "level": "warn",
+   "level": "error",
    "source": "grants_gov_rss",
-   "message": "grants_gov_rss: omitida – no respondió en 'Probar fuentes': robots.txt no lo permite"
+   "message": "grants_gov_rss: error – ParseError: not well-formed (invalid token): line 4, column 97"
   },
   {
-   "level": "error",
+   "level": "warn",
    "source": "innpulsa",
-   "message": "innpulsa: error – RuntimeError: HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
+   "message": "innpulsa: omitida – no respondió en 'Probar fuentes': HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
   },
   {
    "level": "warn",
@@ -346,18 +346,23 @@
   },
   {
    "level": "info",
+   "source": "comision-europea-funding-3a5f9d1cce",
+   "message": "Cierra pronto: Comisión Europea – Funding & Tenders – DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY (2026-12-15 11:00 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
    "source": "comision-europea-funding-df82bb30a2",
    "message": "Cierra pronto: Comisión Europea – Funding & Tenders – HORIZON-WIDERA-2025-06-ERA-01 (2026-12-14 11:00 (COT, UTC-5))"
   },
   {
    "level": "info",
-   "source": "usda-rbcs-ee-uu-43d27bdd97",
-   "message": "Cierra pronto: USDA-RBCS (EE. UU.) – RD-RBS-26-03-MPPEP (2026-12-07 23:59 (COT, UTC-5))"
+   "source": "dod-ngia-ee-uu-fc0e68786a",
+   "message": "Cierra pronto: DOD-NGIA (EE. UU.) – HM047623BAA0001 (2026-12-14 23:59 (COT, UTC-5))"
   },
   {
    "level": "info",
-   "source": "doi-usgs1-ee-uu-f58d99371e",
-   "message": "Cierra pronto: DOI-USGS1 (EE. UU.) – G27AS00055 (2026-12-07 23:59 (COT, UTC-5))"
+   "source": "hhs-nih11-ee-uu-ffda21b8f5",
+   "message": "Cierra pronto: HHS-NIH11 (EE. UU.) – RFA-HG-27-007 (2026-12-14 23:59 (COT, UTC-5))"
   },
   {
    "level": "info",
