@@ -86,5 +86,16 @@
   "auc_cv": null,
   "accepted": false,
   "reason": "pocas marcas"
+ },
+ {
+  "at": "2026-12-09T23:59:51Z",
+  "until": "2026-12-09",
+  "n": 3,
+  "positives": 3,
+  "wrong_data": 0,
+  "auc_before": null,
+  "auc_cv": null,
+  "accepted": false,
+  "reason": "pocas marcas"
  }
 ]
