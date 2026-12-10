@@ -1,6 +1,6 @@
-## Oportunidades de financiación IA · 2026-12-08
+## Oportunidades de financiación IA · 2026-12-10
 
-**293** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 51 · DESCARTAR 235 · duplicados quitados 95
+**293** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 51 · DESCARTAR 235 · duplicados quitados 94
 
 ### Para actuar
 
@@ -24,7 +24,7 @@
 |---|---|---|---|---|
 | grants_gov | apis | ok | 176 |  |
 | grants_gov_rss | apis | error | 0 | ParseError: not well-formed (invalid token): line 4, column 97 |
-| eu_sedia | apis | ok | 196 |  |
+| eu_sedia | apis | ok | 195 |  |
 | nsf_awards | apis | ok | 1 |  |
 | cordis | apis | ok | 1 |  |
 | minciencias | colombia | ok | 3 |  |
