@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-10T00:00:47Z",
- "seconds": 0.9,
+ "generated_at": "2026-12-11T02:32:35Z",
+ "seconds": 1.0,
  "rules_version": "0.2.0",
  "kpis": {
-  "total": 293,
-  "duplicates_removed": 94,
+  "total": 292,
+  "duplicates_removed": 95,
   "carried_over": 0,
   "APLICAR YA": 0,
   "PREPARAR": 7,
   "VIGILAR": 51,
-  "DESCARTAR": 235
+  "DESCARTAR": 234
  },
  "fx": {
   "source": "open.er-api.com",
-  "date": "Wed, 09 Dec 2026 00:02:32 +0000",
-  "COP": 3509.311257,
-  "EUR": 0.920685
+  "date": "Fri, 11 Dec 2026 00:02:31 +0000",
+  "COP": 3511.155037,
+  "EUR": 0.925379
  },
  "llm": {
   "enabled": true,
@@ -33,9 +33,9 @@
    "connector": "grants_gov",
    "role": "items",
    "status": "ok",
-   "records": 176,
+   "records": 174,
    "invalid": 0,
-   "seconds": 12.16,
+   "seconds": 12.35,
    "detail": ""
   },
   {
@@ -46,7 +46,7 @@
    "status": "error",
    "records": 0,
    "invalid": 0,
-   "seconds": 0.34,
+   "seconds": 0.52,
    "detail": "ParseError: not well-formed (invalid token): line 4, column 97"
   },
   {
@@ -55,9 +55,9 @@
    "connector": "eu_sedia",
    "role": "items",
    "status": "ok",
-   "records": 195,
+   "records": 197,
    "invalid": 0,
-   "seconds": 12.88,
+   "seconds": 13.05,
    "detail": ""
   },
   {
@@ -68,7 +68,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 15.25,
+   "seconds": 16.12,
    "detail": ""
   },
   {
@@ -79,7 +79,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.57,
+   "seconds": 0.88,
    "detail": ""
   },
   {
@@ -90,7 +90,7 @@
    "status": "ok",
    "records": 3,
    "invalid": 0,
-   "seconds": 20.1,
+   "seconds": 20.09,
    "detail": ""
   },
   {
@@ -101,7 +101,7 @@
    "status": "ok",
    "records": 2,
    "invalid": 0,
-   "seconds": 14.11,
+   "seconds": 17.17,
    "detail": ""
   },
   {
@@ -123,7 +123,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.4,
+   "seconds": 0.24,
    "detail": ""
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.69,
+   "seconds": 0.5,
    "detail": ""
   },
   {
@@ -156,7 +156,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.37,
+   "seconds": 0.4,
    "detail": ""
   },
   {
@@ -167,7 +167,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 1.56,
+   "seconds": 2.12,
    "detail": ""
   },
   {
@@ -189,7 +189,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.17,
+   "seconds": 0.46,
    "detail": ""
   },
   {
@@ -222,7 +222,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.41,
+   "seconds": 0.34,
    "detail": ""
   },
   {
@@ -233,7 +233,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.06,
+   "seconds": 0.26,
    "detail": ""
   },
   {
@@ -244,7 +244,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.24,
+   "seconds": 0.62,
    "detail": ""
   },
   {
@@ -255,7 +255,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 4.47,
+   "seconds": 4.55,
    "detail": ""
   },
   {
@@ -266,7 +266,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.38,
+   "seconds": 0.61,
    "detail": ""
   },
   {
@@ -299,7 +299,7 @@
    "status": "parcial",
    "records": 20,
    "invalid": 20,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "detail": "20 ítems enriquecidos con claude-haiku-5-5, 20 fallaron"
   }
  ],
@@ -376,8 +376,8 @@
   },
   {
    "level": "info",
-   "source": "neh-ee-uu-a77bb264a3",
-   "message": "Cierra pronto: NEH (EE. UU.) – 20261209-EDK-EDU (2026-12-09 23:59 (COT, UTC-5))"
+   "source": "neh-ee-uu-f365f897f0",
+   "message": "Cierra pronto: NEH (EE. UU.) – 20261209-GE-GI-BP-BR-GGX (2026-12-16 23:59 (COT, UTC-5))"
   }
  ]
 }

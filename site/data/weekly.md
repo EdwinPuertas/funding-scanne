@@ -1,12 +1,12 @@
-## Oportunidades de financiación IA · 2026-12-10
+## Oportunidades de financiación IA · 2026-12-11
 
-**293** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 51 · DESCARTAR 235 · duplicados quitados 94
+**292** oportunidades · APLICAR YA **0** · PREPARAR **7** · VIGILAR 51 · DESCARTAR 234 · duplicados quitados 95
 
 ### Para actuar
 
 | Veredicto | Puntaje | Oportunidad | Cierre (Colombia) | Monto | Banderas |
 |---|---|---|---|---|---|
-| PREPARAR | 68 | [NVIDIA – Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) | sin fecha | — | SIN_FECHA_DE_CIERRE |
+| PREPARAR | 69 | [NVIDIA – Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) | sin fecha | — | SIN_FECHA_DE_CIERRE |
 | PREPARAR | 66 | [IDRC (Canadá) – Funding opportunities](https://idrc-crdi.ca/en/funding) | sin fecha | — | SIN_FECHA_DE_CIERRE |
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-JMO-2027-OFET-LEARNING-EU](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu) | 2027-02-03 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2026-EUED](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-eued) | 2027-02-18 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
@@ -22,9 +22,9 @@
 
 | Fuente | Grupo | Estado | Ítems | Detalle |
 |---|---|---|---|---|
-| grants_gov | apis | ok | 176 |  |
+| grants_gov | apis | ok | 174 |  |
 | grants_gov_rss | apis | error | 0 | ParseError: not well-formed (invalid token): line 4, column 97 |
-| eu_sedia | apis | ok | 195 |  |
+| eu_sedia | apis | ok | 197 |  |
 | nsf_awards | apis | ok | 1 |  |
 | cordis | apis | ok | 1 |  |
 | minciencias | colombia | ok | 3 |  |
