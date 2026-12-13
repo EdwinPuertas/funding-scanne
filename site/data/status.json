@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-12T02:23:22Z",
- "seconds": 1.2,
+ "generated_at": "2026-12-13T01:06:01Z",
+ "seconds": 1.0,
  "rules_version": "0.2.0",
  "kpis": {
   "total": 291,
-  "duplicates_removed": 96,
+  "duplicates_removed": 95,
   "carried_over": 0,
   "APLICAR YA": 0,
   "PREPARAR": 8,
-  "VIGILAR": 51,
-  "DESCARTAR": 232
+  "VIGILAR": 50,
+  "DESCARTAR": 233
  },
  "fx": {
   "source": "open.er-api.com",
-  "date": "Sat, 12 Dec 2026 00:02:32 +0000",
-  "COP": 3505.652065,
-  "EUR": 0.926505
+  "date": "Sun, 13 Dec 2026 00:02:32 +0000",
+  "COP": 3505.89134,
+  "EUR": 0.926458
  },
  "llm": {
   "enabled": true,
@@ -35,7 +35,7 @@
    "status": "ok",
    "records": 173,
    "invalid": 0,
-   "seconds": 12.59,
+   "seconds": 12.13,
    "detail": ""
   },
   {
@@ -46,7 +46,7 @@
    "status": "error",
    "records": 0,
    "invalid": 0,
-   "seconds": 0.3,
+   "seconds": 0.45,
    "detail": "ParseError: not well-formed (invalid token): line 4, column 97"
   },
   {
@@ -55,9 +55,9 @@
    "connector": "eu_sedia",
    "role": "items",
    "status": "ok",
-   "records": 198,
+   "records": 197,
    "invalid": 0,
-   "seconds": 12.87,
+   "seconds": 12.79,
    "detail": ""
   },
   {
@@ -79,7 +79,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.73,
+   "seconds": 0.49,
    "detail": ""
   },
   {
@@ -90,7 +90,7 @@
    "status": "ok",
    "records": 3,
    "invalid": 0,
-   "seconds": 20.24,
+   "seconds": 20.06,
    "detail": ""
   },
   {
@@ -101,7 +101,7 @@
    "status": "ok",
    "records": 2,
    "invalid": 0,
-   "seconds": 14.1,
+   "seconds": 16.89,
    "detail": ""
   },
   {
@@ -123,7 +123,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.13,
+   "seconds": 0.28,
    "detail": ""
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.57,
+   "seconds": 0.43,
    "detail": ""
   },
   {
@@ -156,7 +156,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.26,
+   "seconds": 0.37,
    "detail": ""
   },
   {
@@ -167,7 +167,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 1.28,
+   "seconds": 2.15,
    "detail": ""
   },
   {
@@ -178,7 +178,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.44,
+   "seconds": 0.4,
    "detail": ""
   },
   {
@@ -189,7 +189,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.29,
+   "seconds": 0.56,
    "detail": ""
   },
   {
@@ -222,7 +222,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.26,
+   "seconds": 0.69,
    "detail": ""
   },
   {
@@ -233,7 +233,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.31,
+   "seconds": 0.23,
    "detail": ""
   },
   {
@@ -244,7 +244,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.68,
+   "seconds": 0.66,
    "detail": ""
   },
   {
@@ -255,7 +255,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 4.92,
+   "seconds": 5.04,
    "detail": ""
   },
   {
@@ -266,7 +266,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.56,
+   "seconds": 0.4,
    "detail": ""
   },
   {
@@ -341,11 +341,6 @@
   },
   {
    "level": "info",
-   "source": "ed-ee-uu-0ee00a7b69",
-   "message": "Cierra pronto: ED (EE. UU.) – ED-GRANTS-101526-001 (2026-12-11 23:59 (COT, UTC-5))"
-  },
-  {
-   "level": "info",
    "source": "comision-europea-funding-3a5f9d1cce",
    "message": "Cierra pronto: Comisión Europea – Funding & Tenders – DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY (2026-12-15 11:00 (COT, UTC-5))"
   },
@@ -368,16 +363,6 @@
    "level": "info",
    "source": "hhs-nih11-ee-uu-ffda21b8f5",
    "message": "Cierra pronto: HHS-NIH11 (EE. UU.) – RFA-HG-27-007 (2026-12-14 23:59 (COT, UTC-5))"
-  },
-  {
-   "level": "info",
-   "source": "dod-afosr-ee-uu-583eee0c10",
-   "message": "Cierra pronto: DOD-AFOSR (EE. UU.) – FA955026S0003 (2026-12-11 23:59 (COT, UTC-5))"
-  },
-  {
-   "level": "info",
-   "source": "dod-onr-ee-uu-477afdfeb0",
-   "message": "Cierra pronto: DOD-ONR (EE. UU.) – N0001426SF001 (2026-12-11 23:59 (COT, UTC-5))"
   },
   {
    "level": "info",

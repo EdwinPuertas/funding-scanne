@@ -1,6 +1,6 @@
-## Oportunidades de financiación IA · 2026-12-12
+## Oportunidades de financiación IA · 2026-12-13
 
-**291** oportunidades · APLICAR YA **0** · PREPARAR **8** · VIGILAR 51 · DESCARTAR 232 · duplicados quitados 96
+**291** oportunidades · APLICAR YA **0** · PREPARAR **8** · VIGILAR 50 · DESCARTAR 233 · duplicados quitados 95
 
 ### Para actuar
 
@@ -15,17 +15,13 @@
 | PREPARAR | 60 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-CBHE](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-cross-regional) | 2027-02-09 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 60 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-CB-VET](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cb-vet-wb) | 2027-05-12 10:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 
-### Cierran en los próximos 14 días
-
-- ED (EE. UU.) – ED-GRANTS-101526-001: 2026-12-11 23:59 (COT, UTC-5) · 2026-12-12 04:59 GMT
-
 ### Agentes
 
 | Fuente | Grupo | Estado | Ítems | Detalle |
 |---|---|---|---|---|
 | grants_gov | apis | ok | 173 |  |
 | grants_gov_rss | apis | error | 0 | ParseError: not well-formed (invalid token): line 4, column 97 |
-| eu_sedia | apis | ok | 198 |  |
+| eu_sedia | apis | ok | 197 |  |
 | nsf_awards | apis | ok | 1 |  |
 | cordis | apis | ok | 1 |  |
 | minciencias | colombia | ok | 3 |  |
