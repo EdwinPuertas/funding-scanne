@@ -1,5 +1,5 @@
 {
-  "probed_at": "2026-12-07T23:59:29Z",
+  "probed_at": "2026-12-15T07:54:50Z",
   "sources": {
     "grants_gov": {
       "id": "grants_gov",
@@ -7,10 +7,10 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "http_status": 200,
-      "bytes": 8889,
+      "bytes": 9033,
       "robots": null,
       "detail": "responde",
-      "seconds": 0.39
+      "seconds": 0.23
     },
     "grants_gov_rss": {
       "id": "grants_gov_rss",
@@ -21,7 +21,7 @@
       "bytes": 27144,
       "robots": true,
       "detail": "responde",
-      "seconds": 0.39
+      "seconds": 0.3
     },
     "eu_sedia": {
       "id": "eu_sedia",
@@ -32,7 +32,7 @@
       "bytes": 33153,
       "robots": null,
       "detail": "responde",
-      "seconds": 2.18
+      "seconds": 0.76
     },
     "nsf_awards": {
       "id": "nsf_awards",
@@ -40,10 +40,10 @@
       "url": "https://api.nsf.gov/services/v1/awards.json",
       "ok": true,
       "http_status": 200,
-      "bytes": 6439,
+      "bytes": 6720,
       "robots": null,
       "detail": "responde",
-      "seconds": 0.42
+      "seconds": 0.45
     },
     "cordis": {
       "id": "cordis",
@@ -51,10 +51,10 @@
       "url": "https://cordis.europa.eu/search",
       "ok": true,
       "http_status": 200,
-      "bytes": 11353,
+      "bytes": 29060,
       "robots": null,
       "detail": "responde",
-      "seconds": 2.16
+      "seconds": 0.65
     },
     "minciencias": {
       "id": "minciencias",
@@ -62,10 +62,10 @@
       "url": "https://minciencias.gov.co/convocatorias/todas",
       "ok": true,
       "http_status": 200,
-      "bytes": 54919,
+      "bytes": 54920,
       "robots": true,
       "detail": "responde",
-      "seconds": 1.42
+      "seconds": 4.4
     },
     "sgr": {
       "id": "sgr",
@@ -73,21 +73,21 @@
       "url": "https://minciencias.gov.co/convocatorias/todas",
       "ok": true,
       "http_status": 200,
-      "bytes": 54919,
+      "bytes": 54920,
       "robots": true,
       "detail": "responde",
-      "seconds": 4.32
+      "seconds": 1.37
     },
     "innpulsa": {
       "id": "innpulsa",
       "group": "colombia",
       "url": "https://www.innpulsacolombia.com/oportunidades-para-emprender/",
-      "ok": false,
-      "http_status": null,
-      "bytes": 0,
+      "ok": true,
+      "http_status": 200,
+      "bytes": 221828,
       "robots": true,
-      "detail": "HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/",
-      "seconds": 0.5
+      "detail": "responde",
+      "seconds": 2.02
     },
     "schmidt_ai2050": {
       "id": "schmidt_ai2050",
@@ -95,10 +95,10 @@
       "url": "https://www.schmidtsciences.org/ai2050/",
       "ok": true,
       "http_status": 200,
-      "bytes": 101578,
+      "bytes": 101827,
       "robots": true,
       "detail": "responde",
-      "seconds": 1.81
+      "seconds": 1.41
     },
     "google_org": {
       "id": "google_org",
@@ -106,10 +106,10 @@
       "url": "https://www.google.org/opportunities/",
       "ok": true,
       "http_status": 200,
-      "bytes": 32456,
+      "bytes": 32883,
       "robots": true,
       "detail": "responde",
-      "seconds": 0.32
+      "seconds": 0.44
     },
     "mcgovern": {
       "id": "mcgovern",
@@ -117,7 +117,7 @@
       "url": "https://www.mcgovern.org/",
       "ok": true,
       "http_status": 200,
-      "bytes": 37920,
+      "bytes": 37028,
       "robots": true,
       "detail": "responde",
       "seconds": 0.44
@@ -131,7 +131,7 @@
       "bytes": 0,
       "robots": true,
       "detail": "HTTP 403 en https://www.mozillafoundation.org/en/",
-      "seconds": 3.23
+      "seconds": 3.08
     },
     "gates_gc": {
       "id": "gates_gc",
@@ -142,7 +142,7 @@
       "bytes": 0,
       "robots": true,
       "detail": "HTTP 403 en https://gcgh.grandchallenges.org/",
-      "seconds": 3.2
+      "seconds": 3.11
     },
     "coefficient": {
       "id": "coefficient",
@@ -153,7 +153,7 @@
       "bytes": 88308,
       "robots": true,
       "detail": "responde",
-      "seconds": 0.48
+      "seconds": 0.26
     },
     "wellcome": {
       "id": "wellcome",
@@ -164,7 +164,7 @@
       "bytes": 180888,
       "robots": true,
       "detail": "responde",
-      "seconds": 0.27
+      "seconds": 0.09
     },
     "idrc": {
       "id": "idrc",
@@ -172,10 +172,10 @@
       "url": "https://idrc-crdi.ca/en/funding",
       "ok": true,
       "http_status": 200,
-      "bytes": 56589,
+      "bytes": 56593,
       "robots": true,
       "detail": "responde",
-      "seconds": 0.61
+      "seconds": 0.71
     },
     "botin": {
       "id": "botin",
@@ -186,7 +186,7 @@
       "bytes": 141831,
       "robots": true,
       "detail": "responde",
-      "seconds": 4.73
+      "seconds": 4.03
     },
     "fbbva": {
       "id": "fbbva",
@@ -194,10 +194,10 @@
       "url": "https://www.fbbva.es/convocatorias/",
       "ok": true,
       "http_status": 200,
-      "bytes": 32919,
+      "bytes": 33193,
       "robots": true,
       "detail": "responde",
-      "seconds": 0.59
+      "seconds": 0.51
     },
     "caf": {
       "id": "caf",
@@ -208,7 +208,7 @@
       "bytes": 0,
       "robots": false,
       "detail": "robots.txt no lo permite",
-      "seconds": 0.06
+      "seconds": 0.04
     },
     "idb_lab": {
       "id": "idb_lab",
@@ -219,7 +219,7 @@
       "bytes": 0,
       "robots": true,
       "detail": "HTTP 403 en https://bidlab.org/es",
-      "seconds": 0.45
+      "seconds": 0.24
     },
     "aws_research": {
       "id": "aws_research",
@@ -227,10 +227,10 @@
       "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
       "ok": true,
       "http_status": 200,
-      "bytes": 349466,
+      "bytes": 357424,
       "robots": true,
       "detail": "responde",
-      "seconds": 0.31
+      "seconds": 0.12
     },
     "gcp_research": {
       "id": "gcp_research",
@@ -238,10 +238,10 @@
       "url": "https://cloud.google.com/edu/researchers",
       "ok": true,
       "http_status": 200,
-      "bytes": 807748,
+      "bytes": 808034,
       "robots": true,
       "detail": "responde",
-      "seconds": 0.49
+      "seconds": 0.33
     },
     "msft_afmr": {
       "id": "msft_afmr",
@@ -252,7 +252,7 @@
       "bytes": 0,
       "robots": true,
       "detail": "HTTP 400 en https://www.microsoft.com/en-us/research/collaboration/accelerating-foundation-models-research/",
-      "seconds": 0.41
+      "seconds": 0.42
     },
     "nvidia_academic": {
       "id": "nvidia_academic",
@@ -260,10 +260,10 @@
       "url": "https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/",
       "ok": true,
       "http_status": 200,
-      "bytes": 658441,
+      "bytes": 649249,
       "robots": true,
       "detail": "responde",
-      "seconds": 0.38
+      "seconds": 0.2
     },
     "fx_live": {
       "id": "fx_live",
@@ -271,10 +271,10 @@
       "url": "https://open.er-api.com/v6/latest/USD",
       "ok": true,
       "http_status": 200,
-      "bytes": 2962,
+      "bytes": 2972,
       "robots": null,
       "detail": "responde",
-      "seconds": 0.46
+      "seconds": 0.52
     },
     "anthropic": {
       "id": "anthropic",
@@ -285,7 +285,7 @@
       "bytes": 0,
       "robots": null,
       "detail": "alcanzable",
-      "seconds": 0.07
+      "seconds": 0.04
     }
   }
 }
