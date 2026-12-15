@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-14T00:46:15Z",
- "seconds": 0.9,
+ "generated_at": "2026-12-15T06:31:05Z",
+ "seconds": 1.0,
  "rules_version": "0.2.0",
  "kpis": {
-  "total": 291,
-  "duplicates_removed": 95,
+  "total": 289,
+  "duplicates_removed": 96,
   "carried_over": 0,
   "APLICAR YA": 0,
   "PREPARAR": 8,
   "VIGILAR": 50,
-  "DESCARTAR": 233
+  "DESCARTAR": 231
  },
  "fx": {
   "source": "open.er-api.com",
-  "date": "Mon, 14 Dec 2026 00:02:31 +0000",
-  "COP": 3520.447521,
-  "EUR": 0.926923
+  "date": "Tue, 15 Dec 2026 00:02:31 +0000",
+  "COP": 3494.215747,
+  "EUR": 0.929898
  },
  "llm": {
   "enabled": true,
@@ -33,9 +33,9 @@
    "connector": "grants_gov",
    "role": "items",
    "status": "ok",
-   "records": 173,
+   "records": 172,
    "invalid": 0,
-   "seconds": 12.35,
+   "seconds": 12.2,
    "detail": ""
   },
   {
@@ -46,7 +46,7 @@
    "status": "error",
    "records": 0,
    "invalid": 0,
-   "seconds": 0.44,
+   "seconds": 0.33,
    "detail": "ParseError: not well-formed (invalid token): line 4, column 97"
   },
   {
@@ -57,7 +57,7 @@
    "status": "ok",
    "records": 197,
    "invalid": 0,
-   "seconds": 13.24,
+   "seconds": 17.03,
    "detail": ""
   },
   {
@@ -68,7 +68,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 15.98,
+   "seconds": 15.34,
    "detail": ""
   },
   {
@@ -79,7 +79,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.84,
+   "seconds": 0.77,
    "detail": ""
   },
   {
@@ -90,7 +90,7 @@
    "status": "ok",
    "records": 3,
    "invalid": 0,
-   "seconds": 20.26,
+   "seconds": 19.69,
    "detail": ""
   },
   {
@@ -101,7 +101,7 @@
    "status": "ok",
    "records": 2,
    "invalid": 0,
-   "seconds": 14.17,
+   "seconds": 16.57,
    "detail": ""
   },
   {
@@ -123,7 +123,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.21,
+   "seconds": 0.2,
    "detail": ""
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.84,
+   "seconds": 0.75,
    "detail": ""
   },
   {
@@ -156,7 +156,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.17,
+   "seconds": 0.25,
    "detail": ""
   },
   {
@@ -167,7 +167,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 1.33,
+   "seconds": 1.7,
    "detail": ""
   },
   {
@@ -178,7 +178,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.36,
+   "seconds": 0.49,
    "detail": ""
   },
   {
@@ -189,7 +189,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.87,
+   "seconds": 0.62,
    "detail": ""
   },
   {
@@ -222,7 +222,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.49,
+   "seconds": 0.45,
    "detail": ""
   },
   {
@@ -233,7 +233,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.34,
+   "seconds": 0.31,
    "detail": ""
   },
   {
@@ -244,7 +244,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.61,
+   "seconds": 0.68,
    "detail": ""
   },
   {
@@ -255,7 +255,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 5.47,
+   "seconds": 4.92,
    "detail": ""
   },
   {
@@ -266,7 +266,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.91,
+   "seconds": 0.69,
    "detail": ""
   },
   {
@@ -346,23 +346,13 @@
   },
   {
    "level": "info",
+   "source": "comision-europea-funding-2d60ec373a",
+   "message": "Cierra pronto: Comisión Europea – Funding & Tenders – LIFE-2025-CET-EUCF (2026-12-21 11:00 (COT, UTC-5))"
+  },
+  {
+   "level": "info",
    "source": "pams-sc-ee-uu-57c8c20f58",
    "message": "Cierra pronto: PAMS-SC (EE. UU.) – DE-FOA-0003612 (2026-12-17 23:59 (COT, UTC-5))"
-  },
-  {
-   "level": "info",
-   "source": "comision-europea-funding-df82bb30a2",
-   "message": "Cierra pronto: Comisión Europea – Funding & Tenders – HORIZON-WIDERA-2025-06-ERA-01 (2026-12-14 11:00 (COT, UTC-5))"
-  },
-  {
-   "level": "info",
-   "source": "dod-ngia-ee-uu-fc0e68786a",
-   "message": "Cierra pronto: DOD-NGIA (EE. UU.) – HM047623BAA0001 (2026-12-14 23:59 (COT, UTC-5))"
-  },
-  {
-   "level": "info",
-   "source": "hhs-nih11-ee-uu-ffda21b8f5",
-   "message": "Cierra pronto: HHS-NIH11 (EE. UU.) – RFA-HG-27-007 (2026-12-14 23:59 (COT, UTC-5))"
   },
   {
    "level": "info",
