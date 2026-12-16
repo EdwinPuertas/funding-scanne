@@ -1,6 +1,6 @@
 ## Oportunidades de financiación IA · 2026-12-16
 
-**290** oportunidades · APLICAR YA **0** · PREPARAR **8** · VIGILAR 52 · DESCARTAR 230 · duplicados quitados 96
+**291** oportunidades · APLICAR YA **0** · PREPARAR **9** · VIGILAR 52 · DESCARTAR 230 · duplicados quitados 95
 
 ### Para actuar
 
@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|
 | PREPARAR | 69 | [NVIDIA – Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) | sin fecha | — | SIN_FECHA_DE_CIERRE |
 | PREPARAR | 66 | [IDRC (Canadá) – Funding opportunities](https://idrc-crdi.ca/en/funding) | sin fecha | — | SIN_FECHA_DE_CIERRE |
+| PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-POL-EXP](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-t02-ai) | 2027-03-11 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-JMO-2027-OFET-LEARNING-EU](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu) | 2027-02-03 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2026-EUED](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-eued) | 2027-02-18 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 62 | [Amazon Web Services – Cloud Credit for Research](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/) | permanente | — | — |
