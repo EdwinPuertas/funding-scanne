@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-15T06:31:05Z",
+ "generated_at": "2026-12-16T04:16:29Z",
  "seconds": 1.0,
  "rules_version": "0.2.0",
  "kpis": {
-  "total": 289,
+  "total": 290,
   "duplicates_removed": 96,
   "carried_over": 0,
   "APLICAR YA": 0,
   "PREPARAR": 8,
-  "VIGILAR": 50,
-  "DESCARTAR": 231
+  "VIGILAR": 52,
+  "DESCARTAR": 230
  },
  "fx": {
   "source": "open.er-api.com",
-  "date": "Tue, 15 Dec 2026 00:02:31 +0000",
-  "COP": 3494.215747,
-  "EUR": 0.929898
+  "date": "Wed, 16 Dec 2026 00:02:31 +0000",
+  "COP": 3520.785716,
+  "EUR": 0.929738
  },
  "llm": {
   "enabled": true,
@@ -33,9 +33,9 @@
    "connector": "grants_gov",
    "role": "items",
    "status": "ok",
-   "records": 172,
+   "records": 173,
    "invalid": 0,
-   "seconds": 12.2,
+   "seconds": 12.38,
    "detail": ""
   },
   {
@@ -46,7 +46,7 @@
    "status": "error",
    "records": 0,
    "invalid": 0,
-   "seconds": 0.33,
+   "seconds": 0.62,
    "detail": "ParseError: not well-formed (invalid token): line 4, column 97"
   },
   {
@@ -57,7 +57,7 @@
    "status": "ok",
    "records": 197,
    "invalid": 0,
-   "seconds": 17.03,
+   "seconds": 13.04,
    "detail": ""
   },
   {
@@ -68,7 +68,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 15.34,
+   "seconds": 16.05,
    "detail": ""
   },
   {
@@ -79,7 +79,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.77,
+   "seconds": 10.2,
    "detail": ""
   },
   {
@@ -90,7 +90,7 @@
    "status": "ok",
    "records": 3,
    "invalid": 0,
-   "seconds": 19.69,
+   "seconds": 19.97,
    "detail": ""
   },
   {
@@ -101,7 +101,7 @@
    "status": "ok",
    "records": 2,
    "invalid": 0,
-   "seconds": 16.57,
+   "seconds": 13.86,
    "detail": ""
   },
   {
@@ -109,11 +109,11 @@
    "group": "colombia",
    "connector": "innpulsa",
    "role": "items",
-   "status": "omitida",
+   "status": "error",
    "records": 0,
    "invalid": 0,
-   "seconds": 0.0,
-   "detail": "no respondió en 'Probar fuentes': HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
+   "seconds": 0.37,
+   "detail": "RuntimeError: HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
   },
   {
    "id": "aws_research",
@@ -123,7 +123,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.2,
+   "seconds": 0.28,
    "detail": ""
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.75,
+   "seconds": 0.48,
    "detail": ""
   },
   {
@@ -156,7 +156,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.25,
+   "seconds": 0.2,
    "detail": ""
   },
   {
@@ -167,7 +167,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 1.7,
+   "seconds": 1.62,
    "detail": ""
   },
   {
@@ -178,7 +178,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.49,
+   "seconds": 0.3,
    "detail": ""
   },
   {
@@ -189,7 +189,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.62,
+   "seconds": 0.16,
    "detail": ""
   },
   {
@@ -222,7 +222,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.45,
+   "seconds": 0.48,
    "detail": ""
   },
   {
@@ -233,7 +233,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.31,
+   "seconds": 0.24,
    "detail": ""
   },
   {
@@ -244,7 +244,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.68,
+   "seconds": 0.43,
    "detail": ""
   },
   {
@@ -255,7 +255,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 4.92,
+   "seconds": 4.24,
    "detail": ""
   },
   {
@@ -266,7 +266,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.69,
+   "seconds": 0.59,
    "detail": ""
   },
   {
@@ -299,7 +299,7 @@
    "status": "parcial",
    "records": 20,
    "invalid": 20,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "detail": "20 ítems enriquecidos con claude-haiku-5-5, 20 fallaron"
   }
  ],
@@ -310,9 +310,9 @@
    "message": "grants_gov_rss: error – ParseError: not well-formed (invalid token): line 4, column 97"
   },
   {
-   "level": "warn",
+   "level": "error",
    "source": "innpulsa",
-   "message": "innpulsa: omitida – no respondió en 'Probar fuentes': HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
+   "message": "innpulsa: error – RuntimeError: HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
   },
   {
    "level": "warn",
@@ -338,11 +338,6 @@
    "level": "warn",
    "source": "idb_lab",
    "message": "idb_lab: omitida – no respondió en 'Probar fuentes': HTTP 403 en https://bidlab.org/es"
-  },
-  {
-   "level": "info",
-   "source": "comision-europea-funding-3a5f9d1cce",
-   "message": "Cierra pronto: Comisión Europea – Funding & Tenders – DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY (2026-12-15 11:00 (COT, UTC-5))"
   },
   {
    "level": "info",

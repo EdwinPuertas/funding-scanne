@@ -1,6 +1,6 @@
-## Oportunidades de financiación IA · 2026-12-15
+## Oportunidades de financiación IA · 2026-12-16
 
-**289** oportunidades · APLICAR YA **0** · PREPARAR **8** · VIGILAR 50 · DESCARTAR 231 · duplicados quitados 96
+**290** oportunidades · APLICAR YA **0** · PREPARAR **8** · VIGILAR 52 · DESCARTAR 230 · duplicados quitados 96
 
 ### Para actuar
 
@@ -10,23 +10,23 @@
 | PREPARAR | 66 | [IDRC (Canadá) – Funding opportunities](https://idrc-crdi.ca/en/funding) | sin fecha | — | SIN_FECHA_DE_CIERRE |
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-JMO-2027-OFET-LEARNING-EU](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu) | 2027-02-03 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2026-EUED](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-eued) | 2027-02-18 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
-| PREPARAR | 63 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-CBHE](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-10) | 2027-02-09 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 62 | [Amazon Web Services – Cloud Credit for Research](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/) | permanente | — | — |
 | PREPARAR | 61 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2026-NARIC-EHEA](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-naric-ehea-topic-ehea) | 2027-07-15 10:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
+| PREPARAR | 60 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-CBHE](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-cross-regional) | 2027-02-09 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 60 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-CB-VET](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cb-vet-wb) | 2027-05-12 10:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 
 ### Agentes
 
 | Fuente | Grupo | Estado | Ítems | Detalle |
 |---|---|---|---|---|
-| grants_gov | apis | ok | 172 |  |
+| grants_gov | apis | ok | 173 |  |
 | grants_gov_rss | apis | error | 0 | ParseError: not well-formed (invalid token): line 4, column 97 |
 | eu_sedia | apis | ok | 197 |  |
 | nsf_awards | apis | ok | 1 |  |
 | cordis | apis | ok | 1 |  |
 | minciencias | colombia | ok | 3 |  |
 | sgr | colombia | ok | 2 |  |
-| innpulsa | colombia | omitida | 0 | no respondió en 'Probar fuentes': HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/ |
+| innpulsa | colombia | error | 0 | RuntimeError: HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/ |
 | aws_research | corporativos | ok | 1 |  |
 | gcp_research | corporativos | ok | 1 |  |
 | msft_afmr | corporativos | omitida | 0 | no respondió en 'Probar fuentes': HTTP 400 en https://www.microsoft.com/en-us/research/collaboration/accelerating-foundation-models-research/ |
