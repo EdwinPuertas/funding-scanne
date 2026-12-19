@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T15:42:57Z",
- "seconds": 0.7,
+ "generated_at": "2026-12-19T14:57:31Z",
+ "seconds": 1.2,
  "rules_version": "0.2.0",
  "kpis": {
   "total": 292,
@@ -8,14 +8,14 @@
   "carried_over": 0,
   "APLICAR YA": 0,
   "PREPARAR": 9,
-  "VIGILAR": 55,
-  "DESCARTAR": 228
+  "VIGILAR": 54,
+  "DESCARTAR": 229
  },
  "fx": {
   "source": "open.er-api.com",
-  "date": "Fri, 18 Dec 2026 00:02:31 +0000",
-  "COP": 3457.213285,
-  "EUR": 0.93337
+  "date": "Sat, 19 Dec 2026 00:02:31 +0000",
+  "COP": 3470.817003,
+  "EUR": 0.935268
  },
  "llm": {
   "enabled": true,
@@ -35,7 +35,7 @@
    "status": "ok",
    "records": 173,
    "invalid": 0,
-   "seconds": 12.38,
+   "seconds": 12.14,
    "detail": ""
   },
   {
@@ -46,7 +46,7 @@
    "status": "error",
    "records": 0,
    "invalid": 0,
-   "seconds": 0.2,
+   "seconds": 0.21,
    "detail": "ParseError: not well-formed (invalid token): line 4, column 97"
   },
   {
@@ -57,7 +57,7 @@
    "status": "ok",
    "records": 198,
    "invalid": 0,
-   "seconds": 13.07,
+   "seconds": 12.74,
    "detail": ""
   },
   {
@@ -68,7 +68,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 16.12,
+   "seconds": 15.21,
    "detail": ""
   },
   {
@@ -79,7 +79,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 1.15,
+   "seconds": 0.53,
    "detail": ""
   },
   {
@@ -90,7 +90,7 @@
    "status": "ok",
    "records": 3,
    "invalid": 0,
-   "seconds": 20.16,
+   "seconds": 17.18,
    "detail": ""
   },
   {
@@ -101,7 +101,7 @@
    "status": "ok",
    "records": 2,
    "invalid": 0,
-   "seconds": 14.43,
+   "seconds": 27.92,
    "detail": ""
   },
   {
@@ -112,7 +112,7 @@
    "status": "error",
    "records": 0,
    "invalid": 0,
-   "seconds": 0.48,
+   "seconds": 0.71,
    "detail": "RuntimeError: HTTP 403 en https://www.innpulsacolombia.com/oportunidades-para-emprender/"
   },
   {
@@ -123,7 +123,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.14,
+   "seconds": 0.12,
    "detail": ""
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.49,
+   "seconds": 0.41,
    "detail": ""
   },
   {
@@ -156,7 +156,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.22,
+   "seconds": 0.15,
    "detail": ""
   },
   {
@@ -167,7 +167,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 2.61,
+   "seconds": 1.12,
    "detail": ""
   },
   {
@@ -178,7 +178,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.29,
+   "seconds": 0.46,
    "detail": ""
   },
   {
@@ -189,7 +189,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.37,
+   "seconds": 0.67,
    "detail": ""
   },
   {
@@ -222,7 +222,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.49,
+   "seconds": 0.29,
    "detail": ""
   },
   {
@@ -233,7 +233,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.27,
+   "seconds": 0.33,
    "detail": ""
   },
   {
@@ -244,7 +244,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.36,
+   "seconds": 0.66,
    "detail": ""
   },
   {
@@ -255,7 +255,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 4.47,
+   "seconds": 4.79,
    "detail": ""
   },
   {
@@ -266,7 +266,7 @@
    "status": "ok",
    "records": 1,
    "invalid": 0,
-   "seconds": 0.69,
+   "seconds": 0.54,
    "detail": ""
   },
   {
@@ -297,10 +297,10 @@
    "connector": "anthropic",
    "role": "enriquecer",
    "status": "parcial",
-   "records": 21,
-   "invalid": 19,
-   "seconds": 0.3,
-   "detail": "21 ítems enriquecidos con claude-haiku-5-5, 19 fallaron"
+   "records": 20,
+   "invalid": 20,
+   "seconds": 0.6,
+   "detail": "20 ítems enriquecidos con claude-haiku-5-5, 20 fallaron"
   }
  ],
  "alerts": [

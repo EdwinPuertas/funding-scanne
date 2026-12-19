@@ -1,6 +1,6 @@
-## Oportunidades de financiación IA · 2026-12-18
+## Oportunidades de financiación IA · 2026-12-19
 
-**292** oportunidades · APLICAR YA **0** · PREPARAR **9** · VIGILAR 55 · DESCARTAR 228 · duplicados quitados 95
+**292** oportunidades · APLICAR YA **0** · PREPARAR **9** · VIGILAR 54 · DESCARTAR 229 · duplicados quitados 95
 
 ### Para actuar
 
@@ -11,9 +11,9 @@
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-POL-EXP](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-t02-ai) | 2027-03-11 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-JMO-2027-OFET-LEARNING-EU](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu) | 2027-02-03 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 64 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2026-EUED](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-eued) | 2027-02-18 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
+| PREPARAR | 63 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-CBHE](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-10) | 2027-02-09 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 62 | [Amazon Web Services – Cloud Credit for Research](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/) | permanente | — | — |
 | PREPARAR | 61 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2026-NARIC-EHEA](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-naric-ehea-topic-ehea) | 2027-07-15 10:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
-| PREPARAR | 60 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-CBHE](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-cross-regional) | 2027-02-09 11:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 | PREPARAR | 60 | [Comisión Europea – Funding & Tenders – ERASMUS-EDU-2027-CB-VET](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cb-vet-wb) | 2027-05-12 10:00 (COT, UTC-5) | — | REQUIERE_SOCIO_EXTRANJERO |
 
 ### Agentes
@@ -44,6 +44,6 @@
 | fbbva | fundaciones | ok | 1 |  |
 | caf | fundaciones | omitida | 0 | no respondió en 'Probar fuentes': robots.txt no lo permite |
 | idb_lab | fundaciones | omitida | 0 | no respondió en 'Probar fuentes': HTTP 403 en https://bidlab.org/es |
-| llm_extractor | consolidar | parcial | 21 | 21 ítems enriquecidos con claude-haiku-5-5, 19 fallaron |
+| llm_extractor | consolidar | parcial | 20 | 20 ítems enriquecidos con claude-haiku-5-5, 20 fallaron |
 
 ⚠️ 7 fuentes con problemas.
